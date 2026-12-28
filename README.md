@@ -1,4 +1,4 @@
-<p align="center"><img src="Bilder/title.png" alt="FPS-Overlay: FPS, temperatures and load on top of your game"></p>
+<p align="center"><img src="images/title.png" alt="FPS-Overlay: FPS, temperatures and load on top of your game"></p>
 
 <p align="center">
   <b>FPS, temperatures, clock speeds, power and load, right on top of your game.</b><br>
@@ -27,21 +27,21 @@
 
 ## Designs
 
-![Twelve of the 52 designs](Bilder/designs.png)
+![Twelve of the 52 designs](images/designs.png)
 
 ## Pick one and play
 
-![The Presets page with a live preview](Bilder/presets.png)
+![The Presets page with a live preview](images/presets.png)
 
 ## See how the round went
 
 After each game you get a report that opens in your browser. It stays on your PC.
 
-![Report with FPS, stutters and temperatures](Bilder/report.png)
+![Report with FPS, stutters and temperatures](images/report.png)
 
 ## GPU tuning
 
-![GPU tuning page](Bilder/gpu-tuning.png)
+![GPU tuning page](images/gpu-tuning.png)
 
 > **At your own risk.** Wrong values can crash the PC. The card returns to normal values after a restart unless you switch on "Apply again when Windows starts".
 
@@ -49,7 +49,7 @@ After each game you get a report that opens in your browser. It stays on your PC
 
 The program follows the language of Windows. You can change it any time under **General**.
 
-![The program in six languages](Bilder/languages.png)
+![The program in six languages](images/languages.png)
 
 <sub>The numbers in the pictures are examples, not benchmark results.</sub>
 
@@ -90,14 +90,14 @@ Only a ping to `1.1.1.1` (Cloudflare) to show your latency. It is on by default.
 You need the .NET SDK (only for its compiler) and .NET Framework 4.8.
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File bauen.ps1
+powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
-All texts are in [`Quellcode/Sprachen.txt`](Quellcode/Sprachen.txt), one line per text, separated by tabs. Corrections from native speakers are welcome.
+All texts are in [`src/Sprachen.txt`](src/Sprachen.txt), one line per text, separated by tabs. Corrections from native speakers are welcome.
 
 ## Third-party parts
 
-FPS measuring by [PresentMon](https://github.com/GameTechDev/PresentMon) (MIT), sensors by [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL 2.0), sensor driver PawnIO (GPL 2.0 or later with exception). The full list is in [LIZENZEN.txt](Quellcode/LIZENZEN.txt).
+FPS measuring by [PresentMon](https://github.com/GameTechDev/PresentMon) (MIT), sensors by [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL 2.0), sensor driver PawnIO (GPL 2.0 or later with exception). The full list is in [LIZENZEN.txt](src/LIZENZEN.txt).
 
 ---
 

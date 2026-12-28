@@ -1,4 +1,4 @@
-Zwischenstand/
+build/
 *.exe
-!Treiber/*.exe
-!Bausteine/*.exe
+!driver/*.exe
+!lib/*.exe
