@@ -1,4 +1,4 @@
-<p align="center"><img src="images/title.png" alt="FPS-Overlay: FPS, temperatures and load on top of your game"></p>
+<p align="center"><img src="images/title.png" width="620" alt="FPS-Overlay: FPS, temperatures and load on top of your game"></p>
 
 <p align="center">
   <b>FPS, temperatures, clock speeds, power and load, right on top of your game.</b><br>
@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/juergen2025sys/FPS-Overlay/releases/latest"><b>⬇ Download FPS-Overlay 3.4</b></a>
+  &nbsp;·&nbsp; <a href="#why-this-tool-exists">Why</a>
   &nbsp;·&nbsp; <a href="#install">Install</a>
   &nbsp;·&nbsp; <a href="#questions-and-answers">Questions</a>
   &nbsp;·&nbsp; <a href="#deutsch">Deutsch</a>
@@ -14,45 +15,83 @@
 
 ---
 
-## What it does
+## Why this tool exists
 
-| | |
-|---|---|
-| **In-game overlay** | FPS, 1 % low, 0.1 % low, frametime, GPU, CPU, RAM, SSD, fans, network and ping |
-| **52 finished designs** | One click sets values, colors, size and position. Names, colors and values can be changed |
-| **Report after every game** | Charts, stutters, temperatures and a comparison with your earlier rounds |
-| **A profile for each game** | The overlay switches by itself when a game starts |
-| **GPU tuning** | Optional, for NVIDIA cards: undervolting search, clocks and power limit |
-| **Private** | No account, no telemetry, no update check |
+It started with a simple problem: the overlay I had been using no longer showed up in Battlefield 6 on my PC. I only wanted to see my FPS and temperatures while playing, so this became its own small program.
 
-## Designs
+A few things bothered me about overlays, and they shaped this one:
 
-![Twelve of the 52 designs](images/designs.png)
+- **Readable on a 4K screen.** Small gray numbers in a corner are no help in the middle of a fight. The designs use large, clear digits, and the size can be changed while you play.
+- **It must not cover the game.** The background is transparent, and you decide how much of it you see.
+- **It should look good right away.** I did not want to spend an evening building a layout. You pick a finished design with one click and change only what you like.
+- **Show the values I care about.** For example the SSD the game is really installed on, the clock speed of the cores, or the fans.
+- **Explain what happened.** A number on the screen is gone after a second. That is why there is a report after each game: how smooth it was, when it stuttered and how warm the PC got.
+- **Leave the game alone.** The program does not hook into the game. It only reads what Windows and the hardware report.
 
-## Pick one and play
+What began as a few numbers on the screen has grown into 52 designs, six languages, game profiles and a tuning page. It is a hobby project, it is free, and it is here because others may have the same problem.
 
-![The Presets page with a live preview](images/presets.png)
+## What you get
 
-## See how the round went
+<table>
+<tr>
+<td width="46%"><a href="images/designs.png"><img src="images/designs.png" alt="Twelve of the 52 designs"></a></td>
+<td>
 
-After each game you get a report that opens in your browser. It stays on your PC.
+**52 finished designs**
 
-![Report with FPS, stutters and temperatures](images/report.png)
+From a single FPS number to gauges, a radar or a tube radio. One click sets values, colors, size and position. Names, colors and values can be changed afterwards.
 
-## GPU tuning
+Available values: FPS, 1 % low, 0.1 % low, frametime, GPU, CPU, RAM, SSD, fans, network and ping.
 
-![GPU tuning page](images/gpu-tuning.png)
+</td>
+</tr>
+<tr>
+<td><a href="images/presets.png"><img src="images/presets.png" alt="The Presets page with a live preview"></a></td>
+<td>
 
-> **At your own risk.** Wrong values can crash the PC. The card returns to normal values after a restart unless you switch on "Apply again when Windows starts".
+**Live preview and game profiles**
 
-## Six languages
+You see every change at once on the right. You can also give each game its own profile. The overlay then switches by itself when that game starts.
+
+</td>
+</tr>
+<tr>
+<td><a href="images/report.png"><img src="images/report.png" alt="Report with FPS, stutters and temperatures"></a></td>
+<td>
+
+**A report after every game**
+
+It opens in your browser and stays on your PC. You get charts, stutters with a likely cause, temperatures and a comparison with your earlier rounds.
+
+</td>
+</tr>
+<tr>
+<td><a href="images/gpu-tuning.png"><img src="images/gpu-tuning.png" alt="GPU tuning page"></a></td>
+<td>
+
+**GPU tuning (optional)**
+
+For NVIDIA cards: undervolting search, clocks and power limit.
+
+**At your own risk.** Wrong values can crash the PC. The card returns to normal values after a restart unless you switch on "Apply again when Windows starts".
+
+</td>
+</tr>
+<tr>
+<td><a href="images/languages.png"><img src="images/languages.png" alt="The program in six languages"></a></td>
+<td>
+
+**Six languages**
 
 The program follows the language of Windows. You can change it any time under **General**.
 
-![The program in six languages](images/languages.png)
+</td>
+</tr>
+</table>
 
-<sub>The numbers in the pictures are examples, not benchmark results.</sub>
+<sub>Click a picture to enlarge it. The numbers in the pictures are examples, not benchmark results.</sub>
 
+**Private:** no account, no telemetry, no update check.
 ## Install
 
 1. Download `FPS-Overlay-Setup-3.4.exe` from [Releases](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) and run it.
@@ -97,13 +136,24 @@ All texts are in [`src/Sprachen.txt`](src/Sprachen.txt), one line per text, sepa
 
 ## Third-party parts
 
-FPS measuring by [PresentMon](https://github.com/GameTechDev/PresentMon) (MIT), sensors by [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL 2.0), sensor driver PawnIO (GPL 2.0 or later with exception). The full list is in [LIZENZEN.txt](src/LIZENZEN.txt).
+| Part | License |
+|---|---|
+| [PresentMon](https://github.com/GameTechDev/PresentMon) 2.6.1, Intel Corporation | MIT |
+| [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 0.9.6 | [MPL 2.0](licenses/MPL-2.0.txt) |
+| [RAMSPDToolkit](https://github.com/Blacktempel/RAMSPDToolkit), [DiskInfoToolkit](https://github.com/Blacktempel/DiskInfoToolkit), [BlackSharp.Core](https://github.com/Blacktempel/BlackSharp), Florian K. | [MPL 2.0](licenses/MPL-2.0.txt) |
+| [HidSharp](https://software.seekye.com/hidsharp) 2.6.4, James F. Bellinger | [Apache 2.0](licenses/Apache-2.0.txt) |
+| [PawnIO](https://github.com/namazso/PawnIO) 2.2.0, namazso | [GPL 2.0 or later](driver/PawnIO-Lizenz.txt) with [exception](licenses/PawnIO-notice-and-exception.txt) |
+| [PawnIO.Modules](https://github.com/namazso/PawnIO.Modules) 0.2.12 (`Nvidia.bin`), namazso | [LGPL 2.1 or later](driver/PawnIO-Module-Lizenz.txt) |
+| System.* libraries, Microsoft Corporation | MIT |
 
+All parts are unmodified. The source code of PawnIO and PawnIO.Modules is attached to the [release](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) as `Third-party-sources-3.4.zip`. Copyright notices and the MIT text are in [LIZENZEN.txt](src/LIZENZEN.txt).
 ---
 
 ## Deutsch
 
 FPS-Overlay zeigt FPS, Temperaturen, Takt, Leistung und Auslastung direkt im Spiel.
+
+**Warum es das Tool gibt:** Mein bisheriges Overlay erschien auf meinem PC in Battlefield 6 nicht mehr. Ich wollte beim Spielen nur meine FPS und Temperaturen sehen: gut lesbar in 4K, durchsichtig, damit nichts vom Spiel verdeckt wird, und ohne erst lange ein Layout zu bauen. Daraus ist dieses Hobbyprojekt entstanden.
 
 1. `FPS-Overlay-Setup-3.4.exe` unter [Releases](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) laden und starten.
 2. Das Spiel auf **Randlos** oder **Rahmenloses Fenster** stellen.
