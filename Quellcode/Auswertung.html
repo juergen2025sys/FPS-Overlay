@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Auswertung</title>
+<style>
+:root{color-scheme:light;--bg:#f4f5f7;--fl:#fff;--tx:#191919;--tx2:#666;--li:#e3e5e9;--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--gut:#0aac23;--warn:#fbb315;--rot:#dc3c3d;--band:#8a93a322}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101113;--fl:#191919;--tx:#efefef;--tx2:#9c9c9c;--li:#2c2e32;--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--band:#8a93a32e}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 "Segoe UI Variable Text","Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:32px 20px 64px}h1{font-size:30px;line-height:1.2;margin:0 0 4px;font-weight:600}h2{font-size:18px;font-weight:600;margin:36px 0 12px}
+.leise{color:var(--tx2)}.kopf{margin-bottom:24px}.kopf p{margin:0}
+.karte{background:var(--fl);border:1px solid var(--li);border-radius:12px;padding:16px 18px}
+.zahlen{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.zahlen b{display:block;font-size:32px;line-height:1.15;font-weight:600}.zahlen span{color:var(--tx2);font-size:13px}
+.urteil{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}.urteil h3{font-size:15px;margin:0 0 4px;font-weight:600;display:flex;gap:8px;align-items:center}.urteil p{margin:0;color:var(--tx2);font-size:14px}
+.zei{flex:none;width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;font-size:12px;font-weight:700;color:#fff;background:var(--s1)}.zei.gut{background:var(--gut)}.zei.warn{background:var(--warn);color:#191919}.zei.rot{background:var(--rot)}
+.leiste{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px;font-size:13px}button{font:inherit;color:var(--tx);background:var(--fl);border:1px solid var(--li);border-radius:8px;padding:6px 14px;cursor:pointer}button:disabled{opacity:.45;cursor:default}
+.bilder{display:grid;gap:12px}.bilder h3{font-size:14px;font-weight:600;margin:0}.leg{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:13px;color:var(--tx2);margin:2px 0 6px}.leg i{display:inline-block;width:16px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}.leg i.p{width:8px;height:8px;border-radius:50%}
+svg{display:block;width:100%;touch-action:pan-y;outline-offset:4px}svg text{fill:var(--tx2);font-size:11px}
+#tip{position:fixed;pointer-events:none;background:var(--fl);border:1px solid var(--li);border-radius:8px;box-shadow:0 6px 20px #0003;padding:8px 12px;font-size:13px;display:none;z-index:9;min-width:150px}#tip div{display:flex;gap:8px;align-items:center}#tip b{font-weight:600}#tip i{width:12px;height:3px;border-radius:2px;flex:none}#tip span{color:var(--tx2)}
+.tab{overflow-x:auto}.tab+.tab,h3+.tab{margin-top:14px}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th{font-weight:500;color:var(--tx2);font-size:13px}th,td{text-align:right;padding:6px 10px;border-bottom:1px solid var(--li);white-space:nowrap}th:first-child,td:first-child,.l{text-align:left}tr.ich td{font-weight:600}
+details{margin-top:12px}summary{cursor:pointer;font-weight:600}details .tab{margin-top:10px;max-height:460px;overflow:auto}
+</style></head><body><main>
+<div class="kopf"><h1 id="name"></h1><p id="wann"></p><p class="leise" id="pc"></p></div>
+<div class="zahlen" id="zahlen"></div>
+<h2>Kurz gesagt</h2><div class="urteil" id="urteil"></div>
+<h2>Verlauf der Runde</h2>
+<div class="leiste"><button id="ganz" disabled>Ganze Runde</button><span class="leise">Bereich mit gedrückter Maustaste ziehen, um hineinzuzoomen.</span></div>
+<div class="bilder" id="bilder"></div>
+<h2>Ruckler über 50 ms</h2><div class="karte" id="ruck"></div>
+<h2>Vergleich mit früheren Runden</h2><div class="karte" id="runden"></div>
+<h2>Kühlung über die Zeit</h2><div class="karte" id="kuehl"></div>
+<h2>Alle Werte</h2><div class="karte" id="tabellen"></div>
+</main><div id="tip"></div>
+<script>
+"use strict";
+// Uebersetzung: genaue Texte und Muster mit Platzhaltern; auf Deutsch sind beide leer
+const WO=/*WORTE*/{},MU=/*MUSTER*/[].map(([v,n])=>[new RegExp("^"+v.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/\\\{\d\\\}/g,"([\\s\\S]+?)")+"$"),n]);
+const T=x=>{if(typeof x!="string")return x;const k=x.trim();if(!k||!MU.length)return x;let r=Object.hasOwn(WO,k)?WO[k]:null;if(r==null)for(const [m,n] of MU){const t=k.match(m);if(t){r=n.replace(/\{(\d)\}/g,(_,i)=>T(t[+i+1]));break}}return r==null?x:x.replace(k,()=>r)},TX=x=>document.createTextNode(T(x));
+const D=/*DATEN*/null,$=i=>document.getElementById(i),NS="http://www.w3.org/2000/svg";
+const E=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=T(x);return e},S=(t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e};
+const N=(v,s=0)=>v==null?"–":v.toLocaleString(D.sprache,{minimumFractionDigits:s,maximumFractionDigits:s}),uhr=(t,s)=>{let x=Math.floor((D.start+t)%86400);const z=n=>String(n).padStart(2,"0");return z(Math.floor(x/3600))+":"+z(Math.floor(x/60)%60)+(s?":"+z(x%60):"")};
+document.querySelectorAll("h2,button,.leiste span").forEach(e=>e.textContent=T(e.textContent));document.title=D.name+" – "+T("Auswertung");$("name").textContent=D.name;$("wann").textContent=D.tag+", "+T(D.von+" bis "+D.bis+" Uhr, "+D.dauer+" gemessen")+(D.laden?" "+T("(davon "+D.laden+" Laden und Menüs, nicht mitgezählt)"):"");
+$("pc").textContent=[D.pc,D.treiber&&T("Treiber")+" "+D.treiber,D.bild,D.tuning&&T("GPU-Tuning")+": "+T(D.tuning)].filter(Boolean).join(" · ");
+[["FPS im Schnitt",N(D.fps)],["1 % Low",N(D.low)],["0,1 % Low",N(D.low01)],["Ruckler über 50 ms",N(D.ruck)],["Längstes Bild",N(D.lang)+" ms"]].forEach(([n,w])=>{const k=E("div","karte");k.append(E("b","",w),E("span","",n));$("zahlen").append(k)});
+D.urteil.forEach(u=>{const k=E("div","karte"),h=E("h3");h.append(E("span","zei "+u.art,{gut:"✓",info:"i",warn:"!",rot:"✕"}[u.art]),TX(u.titel));k.append(h,E("p","",u.text));$("urteil").append(k)});
+
+const sp=q=>{const i=D.reihen.indexOf(q);return i<0?-1:i+4},P=D.p,ende=P.length?P[P.length-1][0]:1;let A=0,B=ende;
+const defs=[
+ {t:"Bilder pro Sekunde",e:"FPS",r:[[1,"FPS",1]],mark:1},
+ {t:"Längstes Bild je Sekunde",e:"ms",r:[[2,"Frametime",1]],hoch:1,deckel:1},
+ {t:"Temperaturen",e:"°C",r:[["gpu.temp","GPU Kern",1],["gpu.hotspot","GPU Hotspot",2],["gpu.vramtemp","VRAM",3],["cpu.temp","CPU",4]]},
+ {t:"Leistung",e:"W",r:[["gpu.watt","GPU",1],["cpu.watt","CPU",2]]},
+ {t:"Auslastung",e:"%",max:100,r:[["gpu.last","GPU",1],["cpu.last","CPU",2],["cpu.kernmax","Stärkster CPU-Kern",3]]},
+ {t:"GPU-Takt",e:"MHz",r:[["gpu.takt","GPU-Takt",1]]},
+ {t:"Speicher belegt",e:"%",max:100,r:[["gpu.vramp","Grafikspeicher",1],["ram.prozent","RAM",2]]}];
+const bilder=[];
+defs.forEach(d=>{d.r=d.r.map(([q,n,s])=>({i:typeof q=="number"?q:sp(q),n,f:"var(--s"+s+")"})).filter(r=>r.i>0&&P.some(p=>p[r.i]!=null));if(!d.r.length)return;
+ const k=E("div","karte"),leg=E("div","leg"),v=S("svg",{height:170,tabindex:0,role:"img","aria-label":T(d.t)+". "+T("Verlauf. Zahlen stehen unten in der Tabelle.")});k.append(E("h3","",T(d.t)+" ("+d.e+")"),leg,v);$("bilder").append(k);bilder.push({d,leg,v})});
+const schritt=(m,n=4)=>{const r=m/n,p=10**Math.floor(Math.log10(r||1)),x=r/p;return(x<=1?1:x<=2?2:x<=5?5:10)*p};
+function male(b){const{d,v,leg}=b,W=v.clientWidth||800,H=170,L=44,R=10,O=8,U=22;v.setAttribute("viewBox",`0 0 ${W} ${H}`);v.replaceChildren();leg.replaceChildren();
+ const Q=P.filter(p=>p[0]>=A&&p[0]<=B),X=t=>L+(t-A)/(B-A||1)*(W-L-R);b.X=X;b.L=L;b.W=W;b.R=R;let m=d.max||0;
+ d.r.forEach(r=>{let s=0,n=0,g=-1e9;Q.forEach(p=>{const y=p[r.i];if(y!=null){s+=y;n++;if(y>g)g=y}});if(!d.max&&n)m=Math.max(m,g);const l=E("span"),i=E("i");i.style.background=r.f;l.append(i,TX(n?T(r.n)+"  Ø "+N(s/n)+", max "+N(g):r.n));leg.append(l)});
+ if(d.deckel&&m>300){m=300;leg.append(E("span","","Spitzen über 300 ms sind oben abgeschnitten"))}
+ const st=schritt(m||1);m=Math.ceil((m||1)/st)*st;const Y=y=>O+(1-Math.min(y,m)/m)*(H-O-U);
+ for(let i=0,a=-1;i<=Q.length;i++){const w=i<Q.length&&Q[i][3];if(w&&a<0)a=i;if(!w&&a>=0){const x=X(Q[a][0]-1);v.append(S("rect",{x:Math.max(L,x),y:O,width:Math.max(1,X(Q[i-1][0])-Math.max(L,x)),height:H-O-U,fill:"var(--band)"}));a=-1}}
+ for(let y=0;y<=m+1e-9;y+=st){v.append(S("line",{x1:L,x2:W-R,y1:Y(y),y2:Y(y),stroke:"var(--li)"}),S("text",{x:L-8,y:Y(y)+4,"text-anchor":"end"},N(y)))}
+ const zs=[1,2,5,10,15,30,60,120,300,600,900,1800,3600].find(z=>(B-A)/z<=W/90)||7200;for(let t=Math.ceil((D.start+A)/zs)*zs-D.start;t<=B;t+=zs)if(X(t)<W-30&&X(t)>L+8)v.append(S("text",{x:X(t),y:H-5,"text-anchor":"middle"},uhr(t,zs<60)));
+ const br=(B-A)/(W-L-R);d.r.forEach(r=>{let s="",a=null,z=null,f=null;const raus=()=>{if(f){s+=(z==null||f.t-z>Math.max(5,br*3)?"M":"L")+X(f.t).toFixed(1)+" "+Y(d.hoch?f.g:f.s/f.n).toFixed(1);z=f.t}};Q.forEach(p=>{const y=p[r.i];if(y==null)return;const c=Math.floor((p[0]-A)/(br||1));if(c!==a){raus();a=c;f={t:p[0],s:0,n:0,g:-1e9}}f.s+=y;f.n++;f.g=Math.max(f.g,y)});raus();v.append(S("path",{d:s||"M0 0",fill:"none",stroke:r.f,"stroke-width":2,"stroke-linejoin":"round"}))});
+ if(d.mark&&D.r.length){D.r.filter(r=>r[0]>=A&&r[0]<=B).forEach(r=>v.append(S("circle",{cx:X(r[0]),cy:Y(0)-5,r:4,fill:"var(--rot)",stroke:"var(--fl)","stroke-width":2})));const l=E("span"),i=E("i","p");i.style.background="var(--rot)";l.append(i,TX("Ruckler"));leg.append(l)}
+ if(Q.some(p=>p[3])){const l=E("span"),i=E("i");i.style.cssText="background:var(--band);height:10px";l.append(i,TX("Laden oder Menü"));leg.append(l)}
+ b.kreuz=S("line",{y1:O,y2:H-U,stroke:"var(--tx2)",visibility:"hidden"});b.wahl=S("rect",{y:O,height:H-O-U,fill:"var(--s1)","fill-opacity":.18,visibility:"hidden"});v.append(b.kreuz,b.wahl)}
+const alle=()=>{bilder.forEach(male);$("ganz").disabled=A===0&&B===ende},naechst=t=>{let a=0,b=P.length-1;while(b-a>1){const m=a+b>>1;P[m][0]<t?a=m:b=m}return Math.abs(P[a][0]-t)<Math.abs(P[b][0]-t)?a:b};
+const tip=$("tip"),zeig=(b,n,x,y)=>{const p=P[n];bilder.forEach(o=>{o.kreuz.setAttribute("x1",o.X(p[0]));o.kreuz.setAttribute("x2",o.X(p[0]));o.kreuz.setAttribute("visibility","visible")});tip.replaceChildren(E("span","",uhr(p[0],1)+(p[3]?", "+T("Laden oder Menü"):"")));b.d.r.forEach(r=>{const z=E("div"),i=E("i");i.style.background=r.f;z.append(i,E("b","",N(p[r.i])+" "+b.d.e),E("span","",r.n));tip.append(z)});if(b.d.mark)D.r.filter(r=>Math.abs(r[0]-p[0])<1).slice(0,3).forEach(r=>{const z=E("div");z.append(E("b","",r[1]+" ms"),E("span","",T("Ruckler")+", "+r[2]));tip.append(z)});tip.style.display="block";tip.style.left=Math.min(x+16,innerWidth-tip.offsetWidth-8)+"px";tip.style.top=Math.min(y+16,innerHeight-tip.offsetHeight-8)+"px"},weg=()=>{tip.style.display="none";bilder.forEach(o=>o.kreuz&&o.kreuz.setAttribute("visibility","hidden"))};
+if(P.length>1)bilder.forEach(b=>{const v=b.v,T=e=>{const x=e.clientX-v.getBoundingClientRect().left;return Math.max(A,Math.min(B,A+(x-b.L)/(b.W-b.L-b.R)*(B-A)))};let zug=null,fokus=0;
+ v.addEventListener("pointerdown",e=>{if(e.button||e.pointerType==="touch")return;zug=T(e);v.setPointerCapture(e.pointerId)});
+ v.addEventListener("pointermove",e=>{const t=T(e);fokus=naechst(t);zeig(b,fokus,e.clientX,e.clientY);if(zug!=null){const a=b.X(Math.min(zug,t)),z=b.X(Math.max(zug,t));b.wahl.setAttribute("x",a);b.wahl.setAttribute("width",z-a);b.wahl.setAttribute("visibility","visible")}});
+ v.addEventListener("pointerup",e=>{if(zug==null)return;const t=T(e),a=Math.min(zug,t),z=Math.max(zug,t);zug=null;if(z-a>=5){A=a;B=z}weg();alle()});
+ v.addEventListener("pointercancel",()=>{zug=null;weg();alle()});v.addEventListener("pointerleave",()=>{if(zug==null)weg()});v.addEventListener("blur",weg);
+ v.addEventListener("keydown",e=>{const s={ArrowLeft:-1,ArrowRight:1}[e.key];if(!s)return;e.preventDefault();fokus=Math.max(0,Math.min(P.length-1,fokus+s*Math.max(1,Math.round((B-A)/200))));if(P[fokus][0]<A||P[fokus][0]>B)fokus=naechst(A);const r=v.getBoundingClientRect();zeig(b,fokus,r.left+b.X(P[fokus][0]),r.top)})});
+$("ganz").onclick=()=>{A=0;B=ende;alle()};let zt,br0=0;new ResizeObserver(()=>{const w=$("bilder").clientWidth;if(w===br0)return;br0=w;clearTimeout(zt);zt=setTimeout(()=>{alle();rund()},60)}).observe($("bilder"));
+
+function tabelle(kopf,zeilen,links=[0],ich){const h=E("div","tab"),t=E("table"),r=E("tr");kopf.forEach((k,i)=>r.append(E("th",links.includes(i)?"l":"",k)));t.append(r);zeilen.forEach((z,n)=>{const r=E("tr",ich&&ich(n)?"ich":"");z.forEach((x,i)=>r.append(E("td",links.includes(i)?"l":"",x)));t.append(r)});h.append(t);return h}
+const auf=(titel,inhalt)=>{const d=E("details");d.append(E("summary","",titel),inhalt);return d};
+// Ruckler
+if(D.ruckweg)$("ruck").append(E("p","leise",N(D.ruckweg)+(D.ruckweg==1?" weiterer lag":" weitere lagen")+" in Ladezeiten oder Menüs und zählt nicht mit.".replace("zählt",D.ruckweg==1?"zählt":"zählen")));
+if(!D.r.length)$("ruck").append(E("div","leise","Keine. Sauber."));else{const g={};D.r.forEach(r=>(g[r[2]]=g[r[2]]||[]).push(r[1]));$("ruck").append(tabelle(["Was dabei auffiel","Anzahl","Längster"],Object.entries(g).sort((a,b)=>b[1].length-a[1].length).map(([n,l])=>[n[0].toLocaleUpperCase(D.sprache)+n.slice(1),N(l.length),N(Math.max(...l))+" ms"])),auf("Alle Ruckler mit Uhrzeit",tabelle(["Uhrzeit","Dauer","Auffällig"],D.r.map(r=>[uhr(r[0],1),N(r[1])+" ms",r[2]]),[0,2])),E("p","leise","Geschätzt: Die Sensoren melden nur etwa einmal je Sekunde. Es zeigt, was gleichzeitig auffiel, nicht sicher die Ursache."))}
+// Runden
+let rl=[];function linie(ziel,punkte,reihen,einheit,st){const leg=E("div","leg"),v=S("svg",{height:190,role:"img","aria-label":T("Vergleich der Runden, Zahlen in der Tabelle")});reihen.forEach(r=>{const l=E("span"),i=E("i");i.style.background=r.f;l.append(i,TX(r.n));leg.append(l)});if(reihen.length>1)ziel.append(leg);ziel.append(v);
+ rl.push(()=>{const W=v.clientWidth||800,H=190,L=44,R=30,O=14,U=24;v.setAttribute("viewBox",`0 0 ${W} ${H}`);v.replaceChildren();let m=Math.max(...punkte.flatMap(p=>reihen.map(r=>p[r.k]||0)),st?1:10);const s=schritt(m);m=Math.ceil(m/s)*s;const X=i=>L+(punkte.length<2?.5:i/(punkte.length-1))*(W-L-R),Y=y=>O+(1-y/m)*(H-O-U);for(let y=0;y<=m+1e-9;y+=s)v.append(S("line",{x1:L,x2:W-R,y1:Y(y),y2:Y(y),stroke:"var(--li)"}),S("text",{x:L-8,y:Y(y)+4,"text-anchor":"end"},N(y,s<1?1:0)));
+ const je=Math.ceil(punkte.length/(W/80));punkte.forEach((p,i)=>{if(i%je===0)v.append(S("text",{x:X(i),y:H-6,"text-anchor":"middle"},p.t.slice(0,5)))});
+ reihen.forEach(r=>{const q=punkte.map((p,i)=>[i,p[r.k]]).filter(x=>x[1]!=null);v.append(S("path",{d:q.map((x,i)=>(i?"L":"M")+X(x[0])+" "+Y(x[1])).join("")||"M0 0",fill:"none",stroke:r.f,"stroke-width":2}));q.forEach(x=>{const p=punkte[x[0]],c=S("circle",{cx:X(x[0]),cy:Y(x[1]),r:p.ich?6:4,fill:r.f,stroke:"var(--fl)","stroke-width":2}),f=S("circle",{cx:X(x[0]),cy:Y(x[1]),r:13,fill:"transparent"});f.onpointermove=e=>{tip.replaceChildren(E("span","",p.t+(p.z?", "+p.z:"")));const z=E("div");z.append(E("b","",N(x[1],st)+" "+einheit),E("span","",r.n));tip.append(z);tip.style.display="block";tip.style.left=Math.min(e.clientX+16,innerWidth-tip.offsetWidth-8)+"px";tip.style.top=e.clientY+16+"px"};f.onpointerleave=weg;v.append(c,f)})});
+ if(punkte.length){const l=punkte.length-1;reihen.forEach(r=>{if(punkte[l][r.k]!=null)v.append(S("text",{x:X(l)+(punkte.length<2?10:9),y:Y(punkte[l][r.k])+4},N(punkte[l][r.k],st)))})}})}
+const rund=()=>rl.forEach(f=>f());
+const RU=D.runden,rz=$("runden");if(RU.length<2)rz.append(E("div","leise","Das ist die erste Runde in diesem Spiel. Ab der nächsten steht hier der Vergleich."));else{
+ linie(rz,RU,[{k:"fps",n:"FPS im Schnitt",f:"var(--s1)"},{k:"low",n:"1 % Low",f:"var(--s2)"}],"FPS",0);
+ const gl=RU.filter(r=>!r.ganz),schnitt=(l,k)=>{const x=l.map(r=>r[k]).filter(y=>y!=null);return x.length?x.reduce((a,b)=>a+b)/x.length:null};
+ [["treiber","GPU-Treiber"],["tuning","GPU-Tuning"]].forEach(([k,n])=>{const g=new Map;gl.filter(r=>r[k]).forEach(r=>g.has(r[k])?g.get(r[k]).push(r):g.set(r[k],[r]));if(g.size<2)return;rz.append(E("h3","",T(n)+" "+T("im Vergleich")),tabelle([n,"Runden","FPS","1 % Low","GPU W"],[...g].map(([t,l])=>[t,N(l.length),N(schnitt(l,"fps")),N(schnitt(l,"low")),N(schnitt(l,"watt"))])))});
+ const um=[...RU].reverse();rz.append(tabelle(["Wann","Dauer","FPS","1 % Low","GPU max","CPU max","GPU W","Treiber","GPU-Tuning"],um.map(r=>[r.t,r.dauer,N(r.fps),N(r.low??r.lowalt)+(r.lowalt!=null?" ¹":"")+(r.ganz?" *":""),r.gpu==null?"–":N(r.gpu)+" °C",r.cpu==null?"–":N(r.cpu)+" °C",N(r.watt),r.treiber||"–",r.tuning||"–"]),[0,7,8],n=>um[n].ich));if(RU.some(r=>r.ganz))rz.append(E("p","leise","* Laden und Menüs sind eingerechnet, diese Runden sind nur grob vergleichbar."));if(RU.some(r=>r.lowalt!=null))rz.append(E("p","leise","¹ Alter Rechenweg für 1 % Low (vor Version 3.3.1). Nicht mit den neuen Werten vergleichbar, darum fehlt er in Kurve und Schnitt."))}
+// Kuehlung
+const kz=$("kuehl");if(!D.kuehl.length)kz.append(E("div","leise","Noch keine Werte. Dafür braucht es den Hotspot und mindestens 30 Sekunden unter Last."));else{kz.append(E("p","leise","Abstand zwischen Hotspot und Kern, umgerechnet auf 100 W, aus allen Spielen. Steigt die Linie über Wochen, leitet die Wärmeleitpaste vielleicht schlechter."));const k=D.kuehl.map(x=>({t:x[0],w:x[1],z:x[2]}));linie(kz,k,[{k:"w",n:"°C je 100 W",f:"var(--s1)"}],"°C je 100 W",1);kz.append(auf("Als Tabelle",tabelle(["Wann","Spiel","°C je 100 W"],[...k].reverse().map(x=>[x.t,x.z,N(x.w,1)]),[0,1])))}
+// Tabellen
+$("tabellen").append(tabelle(["Hardware, ganze Zeit","Min","Schnitt","Max",""],D.hw.map(h=>h),[0,4]));
+{const sch=Math.max(10,Math.ceil(ende/600)*10),spal=defs.flatMap(d=>d.r.map(r=>({...r,e:d.e,h:d.hoch}))),z=[];for(let t=0,i=0;t<=ende&&P.length;t+=sch){const l=[];while(i<P.length&&P[i][0]<t+sch)l.push(P[i++]);if(l.length)z.push([uhr(t,1),...spal.map(s=>{const y=l.map(p=>p[s.i]).filter(x=>x!=null);return y.length?N(s.h?Math.max(...y):y.reduce((a,b)=>a+b)/y.length):"–"})])}$("tabellen").append(auf("Verlauf als Tabelle (alle "+N(sch)+" Sekunden)",tabelle(["Uhrzeit",...spal.map(s=>T(s.n)+" "+s.e)],z)))}
+alle();rund();
+</script></body></html>

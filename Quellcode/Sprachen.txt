@@ -1,0 +1,933 @@
+# Deutsch, Englisch, Franzoesisch, Spanisch, Italienisch, Tuerkisch; mit Tabulator getrennt, {0} ist ein Platzhalter
+# Fenster: Seiten und Knoepfe
+Start	Home	Accueil	Inicio	Home	Giriş
+Fertige Anzeigen	Presets	Affichages prêts	Pantallas listas	Schermate pronte	Hazır ekranlar
+Werte	Values	Valeurs	Valores	Valori	Değerler
+Aussehen	Appearance	Apparence	Aspecto	Aspetto	Görünüm
+Position	Position	Position	Posición	Posizione	Konum
+Spiele	Games	Jeux	Juegos	Giochi	Oyunlar
+Aufzeichnung	Recording	Enregistrement	Grabación	Registrazione	Kayıt
+Vergleich	Comparison	Comparaison	Comparación	Confronto	Karşılaştırma
+Tasten	Hotkeys	Raccourcis	Teclas	Tasti	Kısayollar
+GPU-Tuning	GPU tuning	Réglage GPU	Ajuste de GPU	Tuning GPU	GPU ayarı
+Hardware	Hardware	Matériel	Hardware	Hardware	Donanım
+Allgemein	General	Général	General	Generale	Genel
+So groß ist sie auf deinem Bildschirm, etwa {0} % vom Bild	This is its size on your screen, about {0} % of the picture	Voici sa taille sur votre écran, environ {0} % de l’image	Este es su tamaño en tu pantalla, un {0} % de la imagen	Questa è la dimensione sul tuo schermo, circa {0} % dell’immagine	Ekranındaki boyutu bu, görüntünün yaklaşık %{0} kadarı
+Eigene Farbe, z. B. #FF8800	Custom color, e.g. #FF8800	Couleur personnalisée, p. ex. #FF8800	Color propio, p. ej. #FF8800	Colore personalizzato, es. #FF8800	Özel renk, örn. #FF8800
+Profil	Profile	Profil	Perfil	Profilo	Profil
+Neues Profil	New profile	Nouveau profil	Perfil nuevo	Nuovo profilo	Yeni profil
+Profil kopieren	Copy profile	Copier le profil	Copiar perfil	Copia profilo	Profili kopyala
+Profil umbenennen	Rename profile	Renommer le profil	Cambiar nombre del perfil	Rinomina profilo	Profili yeniden adlandır
+Profil löschen	Delete profile	Supprimer le profil	Eliminar perfil	Elimina profilo	Profili sil
+Das letzte Profil kann nicht gelöscht werden.	The last profile cannot be deleted.	Le dernier profil ne peut pas être supprimé.	El último perfil no se puede eliminar.	L’ultimo profilo non può essere eliminato.	Son profil silinemez.
+Profil „{0}“ löschen?	Delete profile “{0}”?	Supprimer le profil « {0} » ?	¿Eliminar el perfil «{0}»?	Eliminare il profilo «{0}»?	“{0}” profili silinsin mi?
+Mehr als 30 Profile gehen nicht.	No more than 30 profiles are possible.	30 profils au maximum.	No puede haber más de 30 perfiles.	Non sono possibili più di 30 profili.	En fazla 30 profil olabilir.
+Womit möchtest du anfangen?	What do you want to start with?	Par quoi voulez-vous commencer ?	¿Con qué quieres empezar?	Con cosa vuoi iniziare?	Neyle başlamak istersin?
+Vorlage: {0}	Template: {0}	Modèle : {0}	Plantilla: {0}	Modello: {0}	Şablon: {0}
+Leeres Profil	Empty profile	Profil vide	Perfil vacío	Profilo vuoto	Boş profil
+Übernehmen	Apply	Appliquer	Aplicar	Applica	Uygula
+Diesen Namen gibt es schon.	This name already exists.	Ce nom existe déjà.	Ese nombre ya existe.	Questo nome esiste già.	Bu ad zaten var.
+Mein Profil	My profile	Mon profil	Mi perfil	Il mio profilo	Profilim
+Wert tauschen: {0}	Swap value: {0}	Remplacer la valeur : {0}	Cambiar valor: {0}	Sostituisci valore: {0}	Değeri değiştir: {0}
+Wert hinzufügen	Add value	Ajouter une valeur	Añadir valor	Aggiungi valore	Değer ekle
++ Wert hinzufügen	+ Add value	+ Ajouter une valeur	+ Añadir valor	+ Aggiungi valore	+ Değer ekle
+Durchsichtig (100 % = kein Hintergrund)	Transparency (100 % = no background)	Transparence (100 % = sans fond)	Transparencia (100 % = sin fondo)	Trasparenza (100 % = nessuno sfondo)	Saydamlık (%100 = arka plan yok)
+verbunden, {0} Sensoren	connected, {0} sensors	connecté, {0} capteurs	conectado, {0} sensores	connesso, {0} sensori	bağlı, {0} sensör
+verbunden, liest Geräte …	connected, reading devices …	connecté, lecture des appareils …	conectado, leyendo dispositivos …	connesso, lettura dispositivi …	bağlı, aygıtlar okunuyor …
+nicht verbunden	not connected	non connecté	sin conexión	non connesso	bağlı değil
+noch keins	none yet	aucun pour l’instant	ninguno aún	ancora nessuno	henüz yok
+{0} (läuft)	{0} (running)	{0} (en cours)	{0} (en marcha)	{0} (in corso)	{0} (çalışıyor)
+Anzeige	Overlay	Affichage	Pantalla	Overlay	Gösterge
+Anzeige im Spiel	In-game overlay	Affichage en jeu	Indicador en el juego	Overlay nel gioco	Oyun içi gösterge
+Taste: {0}	Key: {0}	Touche : {0}	Tecla: {0}	Tasto: {0}	Tuş: {0}
+Größe	Size	Taille	Tamaño	Dimensione	Boyut
+Nur in Spielen zeigen	Show only in games	Afficher seulement en jeu	Mostrar solo en juegos	Mostra solo nei giochi	Yalnızca oyunlarda göster
+Aus: Die Anzeige bleibt auch auf dem Desktop stehen, gut zum Einstellen.	Off: the overlay also stays on the desktop, handy for setting it up.	Désactivé : l’affichage reste aussi sur le bureau, pratique pour le régler.	Desactivado: el indicador también queda en el escritorio, útil para ajustarlo.	Off: l’overlay resta anche sul desktop, comodo per regolarlo.	Kapalı: Gösterge masaüstünde de kalır, ayarlamak için uygundur.
+Stand	Status	État	Estado	Stato	Durum
+Messdienst	Measuring service	Service de mesure	Servicio de medición	Servizio di misura	Ölçüm hizmeti
+Letztes Spiel	Last game	Dernier jeu	Último juego	Ultimo gioco	Son oyun
+Bilder pro Sekunde	Frames per second	Images par seconde	Imágenes por segundo	Fotogrammi al secondo	Saniyedeki kare
+Sensor-Treiber fehlt	Sensor driver missing	Pilote de capteurs manquant	Falta el controlador de sensores	Driver sensori mancante	Sensör sürücüsü eksik
+Takt und Watt des Prozessors kommen solange von Windows. Für Prozessor-Temperatur, Volt und Lüfter der Hauptplatine brauchst du den kostenlosen Treiber PawnIO. Am einfachsten: das FPS-Overlay-Setup noch einmal starten und „Sensor-Treiber mitinstallieren“ anlassen.	Until then, processor clock and watts come from Windows. For processor temperature, voltage and motherboard fans you need the free PawnIO driver. The easiest way: run the FPS-Overlay setup again and leave “Install sensor driver too” switched on.	En attendant, la fréquence et les watts du processeur viennent de Windows. Pour la température, la tension et les ventilateurs de la carte mère, il faut le pilote gratuit PawnIO. Le plus simple : relancer le setup de FPS-Overlay et laisser « Installer aussi le pilote de capteurs » activé.	Mientras tanto, la frecuencia y los vatios del procesador vienen de Windows. Para temperatura, voltaje y ventiladores de la placa base necesitas el controlador gratuito PawnIO. Lo más fácil: ejecuta otra vez el instalador de FPS-Overlay y deja activado «Instalar también el controlador de sensores».	Nel frattempo frequenza e watt del processore arrivano da Windows. Per temperatura, tensione e ventole della scheda madre serve il driver gratuito PawnIO. Il modo più semplice: riavvia il setup di FPS-Overlay e lascia attivo «Installa anche il driver sensori».	O zamana kadar işlemci hızı ve watt değeri Windows’tan gelir. İşlemci sıcaklığı, voltaj ve anakart fanları için ücretsiz PawnIO sürücüsü gerekir. En kolayı: FPS-Overlay kurulumunu yeniden başlat ve “Sensör sürücüsünü de kur” seçeneğini açık bırak.
+Treiber-Seite öffnen	Open driver page	Ouvrir la page du pilote	Abrir página del controlador	Apri la pagina del driver	Sürücü sayfasını aç
+Wichtig für Spiele	Important for games	Important pour les jeux	Importante para juegos	Importante per i giochi	Oyunlar için önemli
+Stelle das Spiel auf „Randlos“ oder „Rahmenloses Fenster“. Im echten Vollbild kann kein anderes Fenster darüber liegen.\n\nDas Programm greift nicht in das Spiel ein. Es liest nur, was Windows und deine Hardware melden.	Set the game to “Borderless” or “Borderless window”. In true fullscreen no other window can be on top.\n\nThe program does not interfere with the game. It only reads what Windows and your hardware report.	Réglez le jeu sur « Sans bordure » ou « Fenêtre sans bordure ». En vrai plein écran, aucune autre fenêtre ne peut passer devant.\n\nLe programme n’intervient pas dans le jeu. Il lit seulement ce que Windows et votre matériel indiquent.	Pon el juego en «Sin bordes» o «Ventana sin bordes». En pantalla completa real no puede haber otra ventana encima.\n\nEl programa no interfiere en el juego. Solo lee lo que informan Windows y tu hardware.	Imposta il gioco su «Senza bordi» o «Finestra senza bordi». Nel vero schermo intero nessun’altra finestra può stare sopra.\n\nIl programma non interviene nel gioco. Legge solo ciò che Windows e il tuo hardware segnalano.	Oyunu “Kenarlıksız” ya da “Kenarlıksız pencere” olarak ayarla. Gerçek tam ekranda üstte başka pencere duramaz.\n\nProgram oyuna müdahale etmez. Yalnızca Windows’un ve donanımının bildirdiklerini okur.
+Ein Klick stellt Werte, Farben, Größe und Position ein. Daraus wird ein eigenes Profil, deine anderen Profile bleiben, wie sie sind.	One click sets values, colors, size and position. This becomes a separate profile; your other profiles stay as they are.	Un clic règle valeurs, couleurs, taille et position. Cela crée un profil à part, vos autres profils restent tels quels.	Un clic ajusta valores, colores, tamaño y posición. Se crea un perfil propio; tus otros perfiles quedan como están.	Un clic imposta valori, colori, dimensione e posizione. Diventa un profilo a sé, gli altri profili restano come sono.	Tek tık değerleri, renkleri, boyutu ve konumu ayarlar. Bundan ayrı bir profil oluşur, diğer profillerin olduğu gibi kalır.
+Größe der aktiven Anzeige	Size of the active overlay	Taille de l’affichage actif	Tamaño del indicador activo	Dimensione dell’overlay attivo	Etkin göstergenin boyutu
+Im Spiel: {0} = größer, {1} = kleiner	In game: {0} = larger, {1} = smaller	En jeu : {0} = plus grand, {1} = plus petit	En el juego: {0} = más grande, {1} = más pequeño	Nel gioco: {0} = più grande, {1} = più piccolo	Oyunda: {0} = büyüt, {1} = küçült
+Grafische Designs	Graphic designs	Designs graphiques	Diseños gráficos	Design grafici	Grafik tasarımlar
+So steht sie auf dem Bildschirm	This is how it sits on the screen	Voici sa place à l’écran	Así queda en la pantalla	Ecco come appare sullo schermo	Ekranda böyle durur
+Aktiv	Active	Actif	Activo	Attivo	Etkin
+Benutzen	Use	Utiliser	Usar	Usa	Kullan
+{0} benutzen	Use {0}	Utiliser {0}	Usar {0}	Usa {0}	{0} kullan
+{0} (aktiv)	{0} (active)	{0} (actif)	{0} (activo)	{0} (attivo)	{0} (etkin)
+Design {0}	Design {0}	Design {0}	Diseño {0}	Design {0}	Tasarım {0}
+Das Profil „{0}“ gibt es schon. Wieder auf den Anfang stellen?\n\nNein = so nehmen, wie du es zuletzt eingestellt hast.	The profile “{0}” already exists. Reset it to the original?\n\nNo = use it the way you last set it up.	Le profil « {0} » existe déjà. Le remettre à l’état d’origine ?\n\nNon = le reprendre tel que vous l’aviez réglé.	El perfil «{0}» ya existe. ¿Volver al estado original?\n\nNo = usarlo tal como lo ajustaste la última vez.	Il profilo «{0}» esiste già. Riportarlo allo stato iniziale?\n\nNo = usarlo come l’avevi impostato.	“{0}” profili zaten var. Başlangıç haline döndürülsün mü?\n\nHayır = son ayarladığın gibi kullan.
+Wie im Original	Like the original	Comme l’original	Como el original	Come l’originale	Özgün hali
+Das Design „{0}“ wieder so machen, wie es am Anfang war? Eigene Werte, Namen, Farben und die Position gehen verloren.	Restore the design “{0}” to how it was at the start? Your own values, names, colors and the position will be lost.	Remettre le design « {0} » comme au départ ? Vos valeurs, noms, couleurs et la position seront perdus.	¿Dejar el diseño «{0}» como al principio? Se pierden tus valores, nombres, colores y la posición.	Riportare il design «{0}» com’era all’inizio? Valori, nomi, colori e posizione personali andranno persi.	“{0}” tasarımı başlangıçtaki haline döndürülsün mü? Kendi değerlerin, adların, renklerin ve konum kaybolur.
+Eigener Name, zum Beispiel „Meine RTX 5090“ oder „Mein RAM“. Leer = Vorgabe. Wo es etwas zu wählen gibt, steht daneben die Hardware.	Your own name, for example “My RTX 5090” or “My RAM”. Empty = default. Where there is a choice, the hardware is listed next to it.	Nom personnalisé, par exemple « Ma RTX 5090 » ou « Ma RAM ». Vide = par défaut. S’il y a un choix, le matériel est indiqué à côté.	Nombre propio, por ejemplo «Mi RTX 5090» o «Mi RAM». Vacío = predeterminado. Donde hay algo que elegir, el hardware aparece al lado.	Nome personalizzato, ad esempio «La mia RTX 5090» o «La mia RAM». Vuoto = predefinito. Dove c’è da scegliere, accanto c’è l’hardware.	Kendi adın, örneğin “RTX 5090’ım” ya da “RAM’im”. Boş = varsayılan. Seçilecek bir şey varsa donanım yanında yazar.
+Eigener Name für {0}	Custom name for {0}	Nom personnalisé pour {0}	Nombre propio para {0}	Nome personalizzato per {0}	{0} için özel ad
+Farbe	Color	Couleur	Color	Colore	Renk
+Gegen einen anderen Wert tauschen	Swap for another value	Remplacer par une autre valeur	Cambiar por otro valor	Sostituisci con un altro valore	Başka bir değerle değiştir
+Entfernen	Remove	Supprimer	Quitar	Rimuovi	Kaldır
+von diesem Laufwerk:	from this drive:	de ce disque :	de esta unidad:	da questa unità:	bu sürücüden:
+von dieser Hardware:	from this hardware:	de ce matériel :	de este hardware:	da questo hardware:	bu donanımdan:
+Namen, Farben und Hardware	Names, colors and hardware	Noms, couleurs et matériel	Nombres, colores y hardware	Nomi, colori e hardware	Adlar, renkler ve donanım
+Neu anzeigen alle	Refresh every	Actualiser toutes les	Actualizar cada	Aggiorna ogni	Yenileme aralığı
+Schnitt, Min, Max und 1 % über	Average, min, max and 1 % over	Moyenne, min, max et 1 % sur	Promedio, mín, máx y 1 % en	Media, min, max e 1 % su	Ortalama, min, maks ve %1 süresi
+Mit der Maus	With the mouse	Avec la souris	Con el ratón	Con il mouse	Fareyle
+Im Spiel verschieben	Move in game	Déplacer en jeu	Mover en el juego	Sposta nel gioco	Oyunda taşı
+Die Anzeige bekommt einen blauen Rahmen und lässt sich ziehen. Taste: {0}	The overlay gets a blue frame and can be dragged. Key: {0}	L’affichage reçoit un cadre bleu et peut être déplacé. Touche : {0}	El indicador recibe un marco azul y se puede arrastrar. Tecla: {0}	L’overlay riceve una cornice blu e si può trascinare. Tasto: {0}	Gösterge mavi çerçeve alır ve sürüklenebilir. Tuş: {0}
+Fertig	Done	Terminé	Listo	Fatto	Bitti
+Verschieben	Move	Déplacer	Mover	Sposta	Taşı
+Abstand	Spacing	Espacement	Espacio	Spazio	Boşluk
++ Abstand	+ Spacing	+ Espacement	+ Espacio	+ Spazio	+ Boşluk
+Diagramm: Frametime	Graph: frametime	Graphique : frametime	Gráfico: frametime	Grafico: frametime	Grafik: kare süresi
++ Diagramm	+ Graph	+ Graphique	+ Gráfico	+ Grafico	+ Grafik
+Alle Kerne	All cores	Tous les cœurs	Todos los núcleos	Tutti i core	Tüm çekirdekler
++ Alle Kerne	+ All cores	+ Tous les cœurs	+ Todos los núcleos	+ Tutti i core	+ Tüm çekirdekler
+Überschrift: {0}	Heading: {0}	Titre : {0}	Título: {0}	Titolo: {0}	Başlık: {0}
+Überschrift	Heading	Titre	Título	Titolo	Başlık
++ Überschrift	+ Heading	+ Titre	+ Título	+ Titolo	+ Başlık
+Kühlung: {0}	Cooling: {0}	Refroidissement : {0}	Refrigeración: {0}	Raffreddamento: {0}	Soğutma: {0}
+Bilder	Frames	Images	Imágenes	Fotogrammi	Kareler
+Sonstiges	Other	Divers	Otros	Altro	Diğer
+Automatisch: {0}	Automatic: {0}	Automatique : {0}	Automático: {0}	Automatico: {0}	Otomatik: {0}
+der aktive Anschluss	the active adapter	la connexion active	la conexión activa	la connessione attiva	etkin bağlantı
+Netzwerkanschluss	Network adapter	Carte réseau	Adaptador de red	Scheda di rete	Ağ bağdaştırıcısı
+Automatisch	Automatic	Automatique	Automático	Automatico	Otomatik
+Angezeigte Grafikkarte	Displayed graphics card	Carte graphique affichée	Tarjeta gráfica mostrada	Scheda grafica mostrata	Gösterilen ekran kartı
+Automatisch = die mit dem meisten eigenen Speicher	Automatic = the one with the most dedicated memory	Automatique = celle qui a le plus de mémoire dédiée	Automático = la que tiene más memoria propia	Automatico = quella con più memoria dedicata	Otomatik = kendi belleği en çok olan
+Alle (wärmstes, Tempo zusammen)	All (warmest, combined speed)	Tous (le plus chaud, débit total)	Todas (la más caliente, velocidad total)	Tutte (la più calda, velocità totale)	Tümü (en sıcak, toplam hız)
+Laufwerk	Drive	Disque	Unidad	Unità	Sürücü
+Schnitt aller Lüfter	Average of all fans	Moyenne de tous les ventilateurs	Promedio de los ventiladores	Media di tutte le ventole	Tüm fanların ortalaması
+{0} U/min	{0} rpm	{0} tr/min	{0} rpm	{0} giri/min	{0} dev/dk
+U/min	rpm	tr/min	rpm	rpm	dev/dk
+Lüfter	Fan	Ventilateur	Ventilador	Ventola	Fan
+Pumpe	Pump	Pompe	Bomba	Pompa	Pompa
+Lüfter-Anschluss	Fan header	Prise ventilateur	Conector de ventilador	Connettore ventola	Fan bağlantısı
+Mehr als 80 Zeilen gehen nicht.	No more than 80 lines are possible.	80 lignes au maximum.	No puede haber más de 80 líneas.	Non sono possibili più di 80 righe.	En fazla 80 satır olabilir.
+M.2-Laufwerk	M.2 drive	Disque M.2	Unidad M.2	Unità M.2	M.2 sürücü
+Die Zeilen zeigen verschiedene Laufwerke. Auswahl hier stellt alle um.	The lines show different drives. Choosing here changes all of them.	Les lignes affichent des disques différents. Un choix ici les change tous.	Las líneas muestran unidades distintas. Elegir aquí las cambia todas.	Le righe mostrano unità diverse. La scelta qui le cambia tutte.	Satırlar farklı sürücüleri gösteriyor. Buradaki seçim hepsini değiştirir.
+Automatisch = das Laufwerk, auf dem das Spiel liegt	Automatic = the drive the game is on	Automatique = le disque où se trouve le jeu	Automático = la unidad donde está el juego	Automatico = l’unità su cui si trova il gioco	Otomatik = oyunun bulunduğu sürücü
+Noch keine Werte in diesem Profil.	No values in this profile yet.	Aucune valeur dans ce profil.	Aún no hay valores en este perfil.	Ancora nessun valore in questo profilo.	Bu profilde henüz değer yok.
+liefert dieser PC nicht	not provided by this PC	non fourni par ce PC	este PC no lo ofrece	non fornito da questo PC	bu PC sağlamıyor
+Vorgabe	Default	Par défaut	Predeterminado	Predefinito	Varsayılan
+Mehr einstellen	More settings	Plus de réglages	Más ajustes	Altre impostazioni	Daha fazla ayar
+Nach oben	Move up	Monter	Subir	Sposta su	Yukarı
+Nach unten	Move down	Descendre	Bajar	Sposta giù	Aşağı
+Name in der Anzeige	Name in the overlay	Nom dans l’affichage	Nombre en el indicador	Nome nell’overlay	Göstergedeki ad
+Leer = Name der Hardware	Empty = hardware name	Vide = nom du matériel	Vacío = nombre del hardware	Vuoto = nome dell’hardware	Boş = donanımın adı
+Leer = Vorgabe	Empty = default	Vide = par défaut	Vacío = predeterminado	Vuoto = predefinito	Boş = varsayılan
+Welcher Lüfter	Which fan	Quel ventilateur	Qué ventilador	Quale ventola	Hangi fan
+Mehrere Lüfter an einem Anschluss melden nur eine Drehzahl	Several fans on one header report only one speed	Plusieurs ventilateurs sur une prise n’indiquent qu’une vitesse	Varios ventiladores en un conector dan una sola velocidad	Più ventole su un connettore indicano una sola velocità	Tek bağlantıdaki birden çok fan tek hız bildirir
+Jeden Lüfter einzeln	Each fan separately	Chaque ventilateur séparément	Cada ventilador por separado	Ogni ventola singolarmente	Her fan ayrı ayrı
+Macht aus dieser Zeile eine Zeile je Anschluss	Turns this line into one line per header	Transforme cette ligne en une ligne par prise	Convierte esta línea en una por conector	Trasforma questa riga in una per connettore	Bu satırı bağlantı başına bir satıra böler
+Einzeln zeigen	Show separately	Afficher séparément	Mostrar por separado	Mostra singolarmente	Ayrı göster
+Farbe der Zahl	Number color	Couleur du nombre	Color del número	Colore del numero	Sayı rengi
+Nachkommastellen	Decimal places	Décimales	Decimales	Decimali	Ondalık basamak
+Gelb ab / Rot ab	Yellow from / red from	Jaune dès / rouge dès	Amarillo desde / rojo desde	Giallo da / rosso da	Sarı eşiği / kırmızı eşiği
+Leer = keine Warnfarbe	Empty = no warning color	Vide = pas de couleur d’alerte	Vacío = sin color de aviso	Vuoto = nessun colore di avviso	Boş = uyarı rengi yok
+Höhe	Height	Hauteur	Altura	Altezza	Yükseklik
+Als Balken zeigen	Show as bars	Afficher en barres	Mostrar como barras	Mostra come barre	Çubuk olarak göster
+Alle Threads zeigen	Show all threads	Afficher tous les threads	Mostrar todos los hilos	Mostra tutti i thread	Tüm iş parçacıklarını göster
+{0} Kerne, {1} Threads. Aus: ein Feld je Kern.	{0} cores, {1} threads. Off: one field per core.	{0} cœurs, {1} threads. Désactivé : un champ par cœur.	{0} núcleos, {1} hilos. Desactivado: un campo por núcleo.	{0} core, {1} thread. Off: un campo per core.	{0} çekirdek, {1} iş parçacığı. Kapalı: çekirdek başına bir alan.
+{0} Kerne, {1} Threads, davon {2}	{0} cores, {1} threads, including {2}	{0} cœurs, {1} threads, dont {2}	{0} núcleos, {1} hilos, de ellos {2}	{0} core, {1} thread, di cui {2}	{0} çekirdek, {1} iş parçacığı, bunların {2}
+{0} Kerne, {1} Threads, alle mit {2}	{0} cores, {1} threads, all with {2}	{0} cœurs, {1} threads, tous avec {2}	{0} núcleos, {1} hilos, todos con {2}	{0} core, {1} thread, tutti con {2}	{0} çekirdek, {1} iş parçacığı, hepsi {2} ile
+{0} Kerne, {1} Threads	{0} cores, {1} threads	{0} cœurs, {1} threads	{0} núcleos, {1} hilos	{0} core, {1} thread	{0} çekirdek, {1} iş parçacığı
+{0} P-Kerne	{0} P-cores	{0} cœurs P	{0} núcleos P	{0} P-core	{0} P çekirdeği
+{0} Cache-Kerne	{0} cache cores	{0} cœurs cache	{0} núcleos con caché	{0} core con cache	{0} önbellekli çekirdek
+Auslastung	Load	Charge	Carga	Carico	Yük
+Auslastung je Kern	Load per core	Charge par cœur	Carga por núcleo	Carico per core	Çekirdek başına yük
+Takt	Clock	Fréquence	Frecuencia	Frequenza	Saat hızı
+Takt je Kern	Clock per core	Fréquence par cœur	Frecuencia por núcleo	Frequenza per core	Çekirdek başına hız
+Genutzter Takt	Effective clock	Fréquence effective	Frecuencia efectiva	Frequenza effettiva	Etkin saat hızı
+Genutzter Takt je Kern	Effective clock per core	Fréquence effective par cœur	Frecuencia efectiva por núcleo	Frequenza effettiva per core	Çekirdek başına etkin hız
+An: wie viel jeder Kern wirklich arbeitet, das ist bei jedem Kern anders. Aus: der eingestellte Takt.	On: how much each core really works, which differs per core. Off: the set clock.	Activé : le travail réel de chaque cœur, différent d’un cœur à l’autre. Désactivé : la fréquence réglée.	Activado: cuánto trabaja de verdad cada núcleo, distinto en cada uno. Desactivado: la frecuencia fijada.	On: quanto lavora davvero ogni core, diverso per ciascuno. Off: la frequenza impostata.	Açık: her çekirdeğin gerçekte ne kadar çalıştığı, çekirdeğe göre değişir. Kapalı: ayarlanan hız.
+Temperatur	Temperature	Température	Temperatura	Temperatura	Sıcaklık
+Temperatur je Kern	Temperature per core	Température par cœur	Temperatura por núcleo	Temperatura per core	Çekirdek başına sıcaklık
+Dieser Prozessor meldet keine Temperatur je Kern, nur eine gemeinsame.	This processor reports no per-core temperature, only a shared one.	Ce processeur n’indique pas de température par cœur, seulement une commune.	Este procesador no da temperatura por núcleo, solo una común.	Questo processore non indica la temperatura per core, solo una comune.	Bu işlemci çekirdek başına değil, yalnızca ortak sıcaklık bildirir.
+Spalten	Columns	Colonnes	Columnas	Colonne	Sütunlar
+★ = schnelle Kerne ({0})	★ = fast cores ({0})	★ = cœurs rapides ({0})	★ = núcleos rápidos ({0})	★ = core veloci ({0})	★ = hızlı çekirdekler ({0})
+Alle Kerne dieses Prozessors sind gleichwertig	All cores of this processor are equal	Tous les cœurs de ce processeur sont équivalents	Todos los núcleos de este procesador son iguales	Tutti i core di questo processore sono equivalenti	Bu işlemcinin tüm çekirdekleri eşdeğer
+Alle Kerne dieses Prozessors sind gleichwertig ({0}).	All cores of this processor are equal ({0}).	Tous les cœurs de ce processeur sont équivalents ({0}).	Todos los núcleos de este procesador son iguales ({0}).	Tutti i core di questo processore sono equivalenti ({0}).	Bu işlemcinin tüm çekirdekleri eşdeğer ({0}).
+Alle Kerne dieses Prozessors sind gleichwertig.	All cores of this processor are equal.	Tous les cœurs de ce processeur sont équivalents.	Todos los núcleos de este procesador son iguales.	Tutti i core di questo processore sono equivalenti.	Bu işlemcinin tüm çekirdekleri eşdeğer.
+P-Kerne	P-cores	cœurs P	núcleos P	P-core	P çekirdekleri
+E-Kerne	E-cores	cœurs E	núcleos E	E-core	E çekirdekleri
+Cache-Kerne	Cache cores	Cœurs cache	Núcleos con caché	Core con cache	Önbellekli çekirdekler
+3D-Cache	3D cache	Cache 3D	Caché 3D	Cache 3D	3D önbellek
+alle gleich	all equal	tous égaux	todos iguales	tutti uguali	hepsi eşit
+wenig Last	low load	peu de charge	poca carga	poco carico	düşük yük
+Leistung	Power	Puissance	Potencia	Potenza	Güç
+Spannung	Voltage	Tension	Voltaje	Tensione	Voltaj
+Strom	Current	Courant	Corriente	Corrente	Akım
+Lüfter-Steuerung	Fan control	Commande ventilateur	Control de ventilador	Controllo ventola	Fan kontrolü
+Menge	Amount	Quantité	Cantidad	Quantità	Miktar
+Tempo	Speed	Débit	Velocidad	Velocità	Hız
+Faktor	Factor	Facteur	Factor	Fattore	Çarpan
+Zurück	Back	Retour	Atrás	Indietro	Geri
+Suchen, z. B. Temperatur, M.2, Lüfter	Search, e.g. temperature, M.2, fan	Rechercher, p. ex. température, M.2, ventilateur	Buscar, p. ej. temperatura, M.2, ventilador	Cerca, es. temperatura, M.2, ventola	Ara, örn. sıcaklık, M.2, fan
+Suchen	Search	Rechercher	Buscar	Cerca	Ara
+Suchen, z. B. Temperatur, Lüfter, Kern #1	Search, e.g. temperature, fan, core #1	Rechercher, p. ex. température, ventilateur, core #1	Buscar, p. ej. temperatura, ventilador, core #1	Cerca, es. temperatura, ventola, core #1	Ara, örn. sıcaklık, fan, core #1
+Nehmen	Take	Choisir	Elegir	Scegli	Seç
+Hinzufügen	Add	Ajouter	Añadir	Aggiungi	Ekle
+Entfernen {0}	Remove {0}	Supprimer {0}	Quitar {0}	Rimuovi {0}	Kaldır {0}
+Hinzufügen {0}	Add {0}	Ajouter {0}	Añadir {0}	Aggiungi {0}	Ekle {0}
+Nehmen {0}	Take {0}	Choisir {0}	Elegir {0}	Scegli {0}	Seç {0}
+In diesem Design ist kein Platz mehr frei. Du kannst einen Wert entfernen oder tauschen.	There is no space left in this design. You can remove or swap a value.	Il n’y a plus de place dans ce design. Vous pouvez supprimer ou remplacer une valeur.	No queda sitio en este diseño. Puedes quitar o cambiar un valor.	In questo design non c’è più spazio. Puoi rimuovere o sostituire un valore.	Bu tasarımda boş yer kalmadı. Bir değeri kaldırabilir ya da değiştirebilirsin.
+Einzeln: {0}	Single: {0}	Détail : {0}	Individual: {0}	Singoli: {0}	Tek tek: {0}
+Nichts gefunden.	Nothing found.	Rien trouvé.	No se encontró nada.	Nessun risultato.	Bir şey bulunamadı.
+Form und Größe	Shape and size	Forme et taille	Forma y tamaño	Forma e dimensione	Biçim ve boyut
+Form	Shape	Forme	Forma	Forma	Biçim
+Liste	List	Liste	Lista	Lista	Liste
+Tabelle (je Bauteil eine Zeile)	Table (one line per part)	Tableau (une ligne par composant)	Tabla (una línea por componente)	Tabella (una riga per componente)	Tablo (parça başına bir satır)
+Kacheln (Dashboard)	Tiles (dashboard)	Tuiles (tableau de bord)	Mosaicos (panel)	Riquadri (dashboard)	Kutular (panel)
+Leiste in einer Zeile	Bar in one line	Barre sur une ligne	Barra en una línea	Barra su una riga	Tek satır çubuk
+Breite	Width	Largeur	Ancho	Larghezza	Genişlik
+Kacheln nebeneinander	Tiles side by side	Tuiles côte à côte	Mosaicos por fila	Riquadri affiancati	Yan yana kutu
+Abstand der Zeilen	Line spacing	Espacement des lignes	Espacio entre líneas	Spazio tra le righe	Satır aralığı
+Schrift	Text	Police	Letra	Carattere	Yazı
+Schriftart	Font	Police	Fuente	Tipo di carattere	Yazı tipi
+Fett	Bold	Gras	Negrita	Grassetto	Kalın
+Schwarzer Umriss	Black outline	Contour noir	Contorno negro	Contorno nero	Siyah dış çizgi
+Gut lesbar ohne Hintergrund	Easy to read without background	Lisible sans fond	Se lee bien sin fondo	Leggibile senza sfondo	Arka plansız iyi okunur
+Umriss	Outline	Contour	Contorno	Contorno	Dış çizgi
+Großbuchstaben	Capital letters	Majuscules	Mayúsculas	Maiuscole	Büyük harf
+Doppelpunkt vor den Zahlen	Colon before the numbers	Deux-points avant les nombres	Dos puntos antes de los números	Due punti prima dei numeri	Sayılardan önce iki nokta
+Doppelpunkt	Colon	Deux-points	Dos puntos	Due punti	İki nokta
+Überschriften groß und mittig	Headings large and centered	Titres grands et centrés	Títulos grandes y centrados	Titoli grandi e centrati	Başlıklar büyük ve ortada
+Überschriften mittig	Center headings	Centrer les titres	Centrar títulos	Centra i titoli	Başlıkları ortala
+Farbe der Namen	Color of the names	Couleur des noms	Color de los nombres	Colore dei nomi	Ad rengi
+Jede Zeile kann unter „Werte“ eine eigene Farbe bekommen.	Each line can get its own color under “Values”.	Chaque ligne peut avoir sa couleur sous « Valeurs ».	Cada línea puede tener su color en «Valores».	Ogni riga può avere un suo colore in «Valori».	Her satır “Değerler” altında kendi rengini alabilir.
+Farbe der Zahlen	Color of the numbers	Couleur des nombres	Color de los números	Colore dei numeri	Sayı rengi
+Balken unter Prozentwerten	Bars below percentages	Barres sous les pourcentages	Barras bajo los porcentajes	Barre sotto le percentuali	Yüzde değerleri altında çubuk
+Hintergrund	Background	Fond	Fondo	Sfondo	Arka plan
+Hintergrundfarbe	Background color	Couleur de fond	Color de fondo	Colore dello sfondo	Arka plan rengi
+Zweite Farbe für Verlauf	Second color for gradient	Deuxième couleur du dégradé	Segundo color del degradado	Secondo colore della sfumatura	Geçiş için ikinci renk
+Zweite Farbe	Second color	Deuxième couleur	Segundo color	Secondo colore	İkinci renk
+Kein Verlauf	No gradient	Pas de dégradé	Sin degradado	Nessuna sfumatura	Geçiş yok
+Randlinie	Border line	Bordure	Borde	Bordo	Kenar çizgisi
+Keine	None	Aucune	Ninguna	Nessuna	Yok
+keine	none	aucune	ninguna	nessuno	yok
+Runde Ecken	Rounded corners	Coins arrondis	Esquinas redondas	Angoli arrotondati	Yuvarlak köşeler
+Messung	Measurement	Mesure	Medición	Misura	Ölçüm
+Oben links	Top left	En haut à gauche	Arriba izquierda	Alto sinistra	Sol üst
+Oben Mitte	Top center	En haut au centre	Arriba centro	Alto centro	Üst orta
+Oben rechts	Top right	En haut à droite	Arriba derecha	Alto destra	Sağ üst
+Mitte links	Middle left	Milieu gauche	Centro izquierda	Centro sinistra	Sol orta
+Mitte	Center	Centre	Centro	Centro	Orta
+Mitte rechts	Middle right	Milieu droite	Centro derecha	Centro destra	Sağ orta
+Unten links	Bottom left	En bas à gauche	Abajo izquierda	Basso sinistra	Sol alt
+Unten Mitte	Bottom center	En bas au centre	Abajo centro	Basso centro	Alt orta
+Unten rechts	Bottom right	En bas à droite	Abajo derecha	Basso destra	Sağ alt
+Ecke wählen	Choose a corner	Choisir un coin	Elegir esquina	Scegli un angolo	Köşe seç
+Genau einstellen	Fine adjustment	Réglage précis	Ajuste fino	Regolazione precisa	Hassas ayar
+Links – rechts	Left – right	Gauche – droite	Izquierda – derecha	Sinistra – destra	Sol – sağ
+Oben – unten	Top – bottom	Haut – bas	Arriba – abajo	Alto – basso	Üst – alt
+Abstand zum Bildschirmrand	Distance to screen edge	Distance au bord de l’écran	Distancia al borde	Distanza dal bordo	Ekran kenarına uzaklık
+Anzeige verschieben	Move overlay	Déplacer l’affichage	Mover el indicador	Sposta l’overlay	Göstergeyi taşı
+Blauer Rahmen: mit gedrückter linker Maustaste ziehen. Im Spiel: {0}	Blue frame: drag with the left mouse button held down. In game: {0}	Cadre bleu : faire glisser avec le bouton gauche. En jeu : {0}	Marco azul: arrastra con el botón izquierdo pulsado. En el juego: {0}	Cornice blu: trascina con il tasto sinistro premuto. Nel gioco: {0}	Mavi çerçeve: sol fare tuşu basılıyken sürükle. Oyunda: {0}
+Profil automatisch wechseln	Switch profile automatically	Changer de profil automatiquement	Cambiar de perfil automáticamente	Cambia profilo automaticamente	Profili otomatik değiştir
+Jedes Spiel kann sein eigenes Profil haben.	Each game can have its own profile.	Chaque jeu peut avoir son propre profil.	Cada juego puede tener su propio perfil.	Ogni gioco può avere il suo profilo.	Her oyunun kendi profili olabilir.
+Aktives Profil	Active profile	Profil actif	Perfil activo	Profilo attivo	Etkin profil
+Immer zeigen	Always show	Toujours afficher	Mostrar siempre	Mostra sempre	Her zaman göster
+Nie zeigen	Never show	Ne jamais afficher	No mostrar nunca	Non mostrare mai	Hiç gösterme
+Aus der Liste nehmen	Remove from the list	Retirer de la liste	Quitar de la lista	Togli dall’elenco	Listeden çıkar
+Noch kein Spiel erkannt. Starte ein Spiel randlos im Vollbild, dann steht es hier.	No game detected yet. Start a game in borderless fullscreen and it will appear here.	Aucun jeu détecté. Lancez un jeu en plein écran sans bordure, il apparaîtra ici.	Aún no se ha detectado ningún juego. Inicia uno en pantalla completa sin bordes y aparecerá aquí.	Nessun gioco rilevato. Avvia un gioco a schermo intero senza bordi e apparirà qui.	Henüz oyun algılanmadı. Bir oyunu kenarlıksız tam ekranda başlat, burada görünür.
+Erkannte Spiele	Detected games	Jeux détectés	Juegos detectados	Giochi rilevati	Algılanan oyunlar
+Spiel von Hand eintragen	Add a game manually	Ajouter un jeu à la main	Añadir un juego a mano	Aggiungi un gioco a mano	Oyunu elle ekle
+Programm wählen	Choose program	Choisir le programme	Elegir programa	Scegli programma	Program seç
+Für Spiele im kleinen Fenster oder nicht erkannte Spiele.	For games in a small window or games not detected.	Pour les jeux en petite fenêtre ou non détectés.	Para juegos en ventana pequeña o no detectados.	Per giochi in finestra piccola o non rilevati.	Küçük penceredeki ya da algılanmayan oyunlar için.
+Durchsuchen …	Browse …	Parcourir …	Examinar …	Sfoglia …	Gözat …
+Programme	Programs	Programmes	Programas	Programmi	Programlar
+Text	Text	Texte	Texto	Testo	Metin
+Werte nach dem Spielen	Values after playing	Valeurs après la partie	Valores después de jugar	Valori dopo il gioco	Oyun sonrası değerler
+Nach jedem Spiel speichern	Save after every game	Enregistrer après chaque partie	Guardar después de cada partida	Salva dopo ogni partita	Her oyundan sonra kaydet
+Eine Auswertung mit Diagrammen, Urteil und Vergleich, dazu eine Textdatei mit allen Zahlen. Läuft auch, wenn die Anzeige aus ist. Spiele unter einer Minute zählen nicht.	A report with charts, verdict and comparison, plus a text file with all numbers. Also works when the overlay is off. Games under one minute do not count.	Une analyse avec graphiques, avis et comparaison, plus un fichier texte avec tous les chiffres. Fonctionne aussi quand l’affichage est désactivé. Les parties de moins d’une minute ne comptent pas.	Un informe con gráficos, valoración y comparación, más un archivo de texto con todas las cifras. Funciona aunque el indicador esté apagado. Las partidas de menos de un minuto no cuentan.	Un’analisi con grafici, giudizio e confronto, più un file di testo con tutti i numeri. Funziona anche con l’overlay spento. Le partite sotto un minuto non contano.	Grafikler, değerlendirme ve karşılaştırma içeren bir rapor ile tüm sayıların bulunduğu bir metin dosyası. Gösterge kapalıyken de çalışır. Bir dakikadan kısa oyunlar sayılmaz.
+Ordner	Folder	Dossier	Carpeta	Cartella	Klasör
+Öffnen	Open	Ouvrir	Abrir	Apri	Aç
+Der Ordner geht nicht: {0}	The folder does not work: {0}	Le dossier ne convient pas : {0}	La carpeta no funciona: {0}	La cartella non va bene: {0}	Klasör kullanılamıyor: {0}
+Ändern …	Change …	Modifier …	Cambiar …	Cambia …	Değiştir …
+Wohin sollen die Werte?	Where should the values go?	Où enregistrer les valeurs ?	¿Dónde guardar los valores?	Dove salvare i valori?	Değerler nereye kaydedilsin?
+{0}, seit {1} Uhr – Speichern ging nicht: {2}	{0}, since {1} – saving failed: {2}	{0}, depuis {1} – échec de l’enregistrement : {2}	{0}, desde las {1} – no se pudo guardar: {2}	{0}, dalle {1} – salvataggio non riuscito: {2}	{0}, {1} itibarıyla – kaydedilemedi: {2}
+{0}, seit {1} Uhr	{0}, since {1}	{0}, depuis {1}	{0}, desde las {1}	{0}, dalle {1}	{0}, {1} itibarıyla
+Gerade läuft kein Spiel.	No game is running.	Aucun jeu en cours.	No hay ningún juego en marcha.	Nessun gioco in corso.	Şu anda oyun çalışmıyor.
+Läuft gerade	Running now	En cours	En marcha	In corso	Şu anda çalışıyor
+Löschen	Delete	Supprimer	Eliminar	Elimina	Sil
+Diese Aufzeichnung löschen?\n\n{0}\n\nSie kommt in den Papierkorb.	Delete this recording?\n\n{0}\n\nIt goes to the recycle bin.	Supprimer cet enregistrement ?\n\n{0}\n\nIl ira dans la corbeille.	¿Eliminar esta grabación?\n\n{0}\n\nSe moverá a la papelera.	Eliminare questa registrazione?\n\n{0}\n\nFinirà nel cestino.	Bu kayıt silinsin mi?\n\n{0}\n\nGeri dönüşüm kutusuna gider.
+Löschen ging nicht. Ist die Datei noch offen?	Deleting failed. Is the file still open?	Suppression impossible. Le fichier est-il encore ouvert ?	No se pudo eliminar. ¿Sigue abierto el archivo?	Eliminazione non riuscita. Il file è ancora aperto?	Silinemedi. Dosya hâlâ açık mı?
+{0} löschen	Delete {0}	Supprimer {0}	Eliminar {0}	Elimina {0}	{0} sil
+Auswertung	Report	Analyse	Informe	Analisi	Rapor
+Noch keine Datei. Nach dem nächsten Spiel steht sie hier.	No file yet. It will appear here after the next game.	Pas encore de fichier. Il apparaîtra ici après la prochaine partie.	Aún no hay archivo. Aparecerá aquí tras la próxima partida.	Ancora nessun file. Apparirà qui dopo la prossima partita.	Henüz dosya yok. Bir sonraki oyundan sonra burada görünür.
+Letzte Spiele	Recent games	Dernières parties	Últimas partidas	Ultime partite	Son oyunlar
+Noch keine Aufzeichnung. Nach dem nächsten Spiel steht sie hier.	No recording yet. It will appear here after the next game.	Pas encore d’enregistrement. Il apparaîtra ici après la prochaine partie.	Aún no hay grabación. Aparecerá aquí tras la próxima partida.	Ancora nessuna registrazione. Apparirà qui dopo la prossima partita.	Henüz kayıt yok. Bir sonraki oyundan sonra burada görünür.
+Spiel	Game	Jeu	Juego	Gioco	Oyun
+1 Aufzeichnung	1 recording	1 enregistrement	1 grabación	1 registrazione	1 kayıt
+{0} Aufzeichnungen	{0} recordings	{0} enregistrements	{0} grabaciones	{0} registrazioni	{0} kayıt
+Die Aufzeichnungen davor sind von einer älteren Version, dort sind Ladezeiten noch eingerechnet. Ab der nächsten Runde klappt der Vergleich.	The earlier recordings are from an older version that still included loading times. The comparison works from the next round on.	Les enregistrements précédents viennent d’une ancienne version qui comptait encore les chargements. La comparaison marchera dès la prochaine partie.	Las grabaciones anteriores son de una versión antigua que aún contaba las cargas. La comparación funcionará desde la próxima ronda.	Le registrazioni precedenti sono di una versione vecchia che contava anche i caricamenti. Il confronto funziona dalla prossima partita.	Önceki kayıtlar yükleme sürelerini de sayan eski bir sürümden. Karşılaştırma bir sonraki turdan itibaren çalışır.
+{0} Uhr gegen {1} Uhr	{0} versus {1}	{0} contre {1}	{0} frente a {1}	{0} contro {1}	{0} ile {1}
+FPS Schnitt	FPS average	FPS moyens	FPS promedio	FPS medi	FPS ortalaması
+GPU Temperatur (höchste)	GPU temperature (highest)	Température GPU (max)	Temperatura GPU (máxima)	Temperatura GPU (massima)	GPU sıcaklığı (en yüksek)
+CPU Temperatur (höchste)	CPU temperature (highest)	Température CPU (max)	Temperatura CPU (máxima)	Temperatura CPU (massima)	CPU sıcaklığı (en yüksek)
+GPU Leistung (Schnitt)	GPU power (average)	Puissance GPU (moyenne)	Potencia GPU (promedio)	Potenza GPU (media)	GPU gücü (ortalama)
+Ping (Schnitt)	Ping (average)	Ping (moyenne)	Ping (promedio)	Ping (media)	Ping (ortalama)
+Letzte Runde gegen die davor	Last round versus the one before	Dernière partie contre la précédente	Última ronda frente a la anterior	Ultima partita contro la precedente	Son tur ile önceki tur
+Wann	When	Quand	Cuándo	Quando	Ne zaman
+Dauer	Duration	Durée	Duración	Durata	Süre
+GPU und CPU: höchste Temperatur. Ping: Schnitt in ms.	GPU and CPU: highest temperature. Ping: average in ms.	GPU et CPU : température maximale. Ping : moyenne en ms.	GPU y CPU: temperatura máxima. Ping: promedio en ms.	GPU e CPU: temperatura massima. Ping: media in ms.	GPU ve CPU: en yüksek sıcaklık. Ping: ms olarak ortalama.
+* = ganze Zeit, Laden und Menüs sind hier eingerechnet.	* = whole time, loading and menus are included here.	* = durée totale, chargements et menus compris.	* = todo el tiempo, incluye cargas y menús.	* = tutto il tempo, caricamenti e menu inclusi.	* = tüm süre, yükleme ve menüler dahil.
+¹ = alter Rechenweg für 1 % Low (vor Version 3.3.1), nicht mit den neuen Werten vergleichbar.	¹ = old method for 1 % low (before version 3.3.1), not comparable with the new values.	¹ = ancien calcul du 1 % low (avant la version 3.3.1), non comparable aux nouvelles valeurs.	¹ = cálculo antiguo del 1 % low (antes de la versión 3.3.1), no comparable con los valores nuevos.	¹ = vecchio calcolo dell’1 % low (prima della versione 3.3.1), non confrontabile con i nuovi valori.	¹ = %1 low için eski hesap (3.3.1 öncesi), yeni değerlerle karşılaştırılamaz.
+Alle Runden	All rounds	Toutes les parties	Todas las rondas	Tutte le partite	Tüm turlar
+Bild auf	Page Up	Page préc.	Re Pág	Pag su	Page Up
+Bild ab	Page Down	Page suiv.	Av Pág	Pag giù	Page Down
+Strg +	Ctrl +	Ctrl +	Ctrl +	Ctrl +	Ctrl +
+Umschalt +	Shift +	Maj +	Mayús +	Maiusc +	Shift +
+Tastenkürzel benutzen	Use hotkeys	Utiliser les raccourcis	Usar atajos de teclado	Usa le scorciatoie	Kısayolları kullan
+Tastenkürzel	Hotkeys	Raccourcis clavier	Atajos de teclado	Scorciatoie	Kısayol tuşları
+Anklicken und dann die neuen Tasten drücken	Click, then press the new keys	Cliquer puis appuyer sur les nouvelles touches	Haz clic y pulsa las teclas nuevas	Clicca e poi premi i nuovi tasti	Tıkla, sonra yeni tuşlara bas
+Tasten drücken …	Press keys …	Appuyez …	Pulsa teclas …	Premi i tasti …	Tuşlara bas …
+mit Strg, Alt oder F-Taste	with Ctrl, Alt or F key	avec Ctrl, Alt ou touche F	con Ctrl, Alt o tecla F	con Ctrl, Alt o tasto F	Ctrl, Alt ya da F tuşuyla
+Belegt: Ein anderes Programm benutzt diese Tasten.	Taken: another program uses these keys.	Occupé : un autre programme utilise ces touches.	Ocupado: otro programa usa estas teclas.	Occupato: un altro programma usa questi tasti.	Dolu: Bu tuşları başka bir program kullanıyor.
+Zum Löschen eines Kürzels anklicken und Entf drücken.	To delete a hotkey, click it and press Del.	Pour effacer un raccourci, cliquez dessus et appuyez sur Suppr.	Para borrar un atajo, haz clic y pulsa Supr.	Per cancellare una scorciatoia, clicca e premi Canc.	Bir kısayolu silmek için tıkla ve Del tuşuna bas.
+Vorgaben wiederherstellen	Restore defaults	Rétablir les valeurs par défaut	Restaurar valores predeterminados	Ripristina predefiniti	Varsayılanları geri yükle
+Anzeige ein/aus	Overlay on/off	Affichage marche/arrêt	Indicador sí/no	Overlay on/off	Gösterge aç/kapat
+Nächstes Profil	Next profile	Profil suivant	Perfil siguiente	Profilo successivo	Sonraki profil
+FPS-Statistik neu starten	Restart FPS statistics	Relancer les statistiques FPS	Reiniciar estadística de FPS	Riavvia statistiche FPS	FPS istatistiğini sıfırla
+Anzeige mit der Maus verschieben	Move overlay with the mouse	Déplacer l’affichage à la souris	Mover el indicador con el ratón	Sposta l’overlay con il mouse	Göstergeyi fareyle taşı
+Anzeige größer	Overlay larger	Affichage plus grand	Indicador más grande	Overlay più grande	Göstergeyi büyüt
+Anzeige kleiner	Overlay smaller	Affichage plus petit	Indicador más pequeño	Overlay più piccolo	Göstergeyi küçült
+Die Geräte werden gerade gelesen …	Reading the devices …	Lecture des appareils …	Leyendo los dispositivos …	Lettura dei dispositivi …	Aygıtlar okunuyor …
+Der Messdienst antwortet nicht. Installiere das Programm mit dem Setup neu, falls das so bleibt.	The measuring service does not respond. Reinstall the program with the setup if this persists.	Le service de mesure ne répond pas. Réinstallez le programme avec le setup si cela persiste.	El servicio de medición no responde. Si sigue así, reinstala el programa con el instalador.	Il servizio di misura non risponde. Se continua, reinstalla il programma con il setup.	Ölçüm hizmeti yanıt vermiyor. Böyle kalırsa programı kurulumla yeniden yükle.
+Prozessorkerne	Processor cores	Cœurs du processeur	Núcleos del procesador	Core del processore	İşlemci çekirdekleri
+Bericht	Report	Rapport	Informe	Rapporto	Rapor
+Alle Geräte und Werte als Textdatei	All devices and values as a text file	Tous les appareils et valeurs en fichier texte	Todos los dispositivos y valores en un archivo de texto	Tutti i dispositivi e valori in un file di testo	Tüm aygıtlar ve değerler metin dosyası olarak
+Speichern …	Save …	Enregistrer …	Guardar …	Salva …	Kaydet …
+{0} Sensoren zeigen	Show {0} sensors	Afficher {0} capteurs	Mostrar {0} sensores	Mostra {0} sensori	{0} sensörü göster
+{0} (angefordert, im Leerlauf niedrig)	{0} (requested, low when idle)	{0} (demandé, bas au repos)	{0} (solicitado, bajo en reposo)	{0} (richiesto, basso a riposo)	{0} (istenen, boşta düşük)
+{0} (wirklich genutzt)	{0} (really used)	{0} (réellement utilisé)	{0} (realmente usado)	{0} (realmente usato)	{0} (gerçekten kullanılan)
+kein Messwert	no reading	pas de mesure	sin medición	nessuna misura	ölçüm yok
+Speichern ging nicht: {0}	Saving failed: {0}	Échec de l’enregistrement : {0}	No se pudo guardar: {0}	Salvataggio non riuscito: {0}	Kaydedilemedi: {0}
+Programm	Program	Programme	Programa	Programma	Program
+Mit Windows starten	Start with Windows	Démarrer avec Windows	Iniciar con Windows	Avvia con Windows	Windows ile başlat
+Läuft still neben der Uhr. Die FPS-Messung läuft dabei mit, Sensoren nur im Spiel oder bei offenem Fenster.	Runs quietly next to the clock. FPS measuring keeps running, sensors only in game or while this window is open.	Tourne discrètement près de l’horloge. La mesure des FPS reste active, les capteurs seulement en jeu ou fenêtre ouverte.	Funciona en silencio junto al reloj. La medición de FPS sigue activa; los sensores solo en juego o con la ventana abierta.	Resta silenzioso accanto all’orologio. La misura FPS rimane attiva, i sensori solo in gioco o a finestra aperta.	Saatin yanında sessizce çalışır. FPS ölçümü sürer, sensörler yalnızca oyunda ya da pencere açıkken okunur.
+Design dieses Fensters	Look of this window	Apparence de cette fenêtre	Aspecto de esta ventana	Aspetto di questa finestra	Bu pencerenin tasarımı
+Nur dieses Programmfenster. Die Anzeige im Spiel änderst du unter „Fertige Anzeigen“ und „Aussehen“.	Only this program window. Change the in-game overlay under “Presets” and “Appearance”.	Seulement cette fenêtre. L’affichage en jeu se change sous « Affichages prêts » et « Apparence ».	Solo esta ventana. El indicador del juego se cambia en «Pantallas listas» y «Aspecto».	Solo questa finestra. L’overlay nel gioco si cambia in «Schermate pronte» e «Aspetto».	Yalnızca bu program penceresi. Oyun içi göstergeyi “Hazır ekranlar” ve “Görünüm” altında değiştirirsin.
+Sprache	Language	Langue	Idioma	Lingua	Dil
+Automatisch = die Sprache von Windows	Automatic = the language of Windows	Automatique = la langue de Windows	Automático = el idioma de Windows	Automatico = la lingua di Windows	Otomatik = Windows dili
+Hotspot der Grafikkarte	Graphics card hotspot	Hotspot de la carte graphique	Hotspot de la tarjeta gráfica	Hotspot della scheda grafica	Ekran kartı hotspot’u
+Hotspot und Speicherchips lesen	Read hotspot and memory chips	Lire le hotspot et les puces mémoire	Leer hotspot y chips de memoria	Leggi hotspot e chip di memoria	Hotspot ve bellek yongalarını oku
+Für NVIDIA-Karten, bei denen NVIDIA den Hotspot versteckt (RTX 50). Liest über den Sensor-Treiber direkt aus der Karte, es wird nichts verstellt. Macht ein Spiel mit Anti-Cheat Ärger, hier ausschalten.	For NVIDIA cards where NVIDIA hides the hotspot (RTX 50). Reads directly from the card through the sensor driver; nothing is changed. If a game with anti-cheat causes trouble, switch it off here.	Pour les cartes NVIDIA dont NVIDIA masque le hotspot (RTX 50). Lit directement la carte via le pilote de capteurs, rien n’est modifié. Si un jeu avec anti-triche pose problème, désactivez ici.	Para tarjetas NVIDIA en las que NVIDIA oculta el hotspot (RTX 50). Lee directamente de la tarjeta con el controlador de sensores, no cambia nada. Si un juego con antitrampas da problemas, desactívalo aquí.	Per schede NVIDIA in cui NVIDIA nasconde l’hotspot (RTX 50). Legge direttamente dalla scheda tramite il driver sensori, non cambia nulla. Se un gioco con anti-cheat dà problemi, disattiva qui.	NVIDIA’nın hotspot’u gizlediği kartlar için (RTX 50). Sensör sürücüsüyle doğrudan karttan okur, hiçbir şey değiştirmez. Hile korumalı bir oyun sorun çıkarırsa buradan kapat.
+Ping messen	Measure ping	Mesurer le ping	Medir el ping	Misura il ping	Ping ölç
+Alle 3 Sekunden ein kleines Testpaket ins Internet, nur im Spiel oder bei offenem Fenster. Das ist nicht der Ping zum Spielserver.	A small test packet to the internet every 3 seconds, only in game or while this window is open. This is not the ping to the game server.	Un petit paquet de test vers Internet toutes les 3 secondes, seulement en jeu ou fenêtre ouverte. Ce n’est pas le ping du serveur de jeu.	Un pequeño paquete de prueba a Internet cada 3 segundos, solo en juego o con la ventana abierta. No es el ping al servidor del juego.	Un piccolo pacchetto di prova verso Internet ogni 3 secondi, solo in gioco o a finestra aperta. Non è il ping verso il server di gioco.	Her 3 saniyede internete küçük bir test paketi, yalnızca oyunda ya da pencere açıkken. Bu, oyun sunucusuna olan ping değildir.
+Adresse	Address	Adresse	Dirección	Indirizzo	Adres
+Vorgabe: 1.1.1.1 (Cloudflare)	Default: 1.1.1.1 (Cloudflare)	Par défaut : 1.1.1.1 (Cloudflare)	Predeterminado: 1.1.1.1 (Cloudflare)	Predefinito: 1.1.1.1 (Cloudflare)	Varsayılan: 1.1.1.1 (Cloudflare)
+Einstellungen	Settings	Paramètres	Ajustes	Impostazioni	Ayarlar
+Sichern	Back up	Sauvegarder	Guardar copia	Backup	Yedekle
+Alle Profile in eine Datei	All profiles into one file	Tous les profils dans un fichier	Todos los perfiles en un archivo	Tutti i profili in un file	Tüm profiller tek dosyada
+Sichern …	Back up …	Sauvegarder …	Guardar …	Backup …	Yedekle …
+Sichern ging nicht: {0}	Backup failed: {0}	Échec de la sauvegarde : {0}	No se pudo guardar la copia: {0}	Backup non riuscito: {0}	Yedeklenemedi: {0}
+Laden	Load	Charger	Cargar	Carica	Yükle
+Ersetzt alle jetzigen Einstellungen	Replaces all current settings	Remplace tous les réglages actuels	Sustituye todos los ajustes actuales	Sostituisce tutte le impostazioni attuali	Şimdiki tüm ayarların yerine geçer
+Laden …	Load …	Charger …	Cargar …	Carica …	Yükle …
+Diese Datei passt nicht zu FPS-Overlay.	This file does not belong to FPS-Overlay.	Ce fichier ne correspond pas à FPS-Overlay.	Este archivo no es de FPS-Overlay.	Questo file non è di FPS-Overlay.	Bu dosya FPS-Overlay’e ait değil.
+Zurücksetzen	Reset	Réinitialiser	Restablecer	Ripristina	Sıfırla
+Alle Profile wie nach der Installation	All profiles as after installation	Tous les profils comme après l’installation	Todos los perfiles como tras la instalación	Tutti i profili come dopo l’installazione	Tüm profiller kurulumdan sonraki gibi
+Wirklich alle Profile und Einstellungen zurücksetzen?	Really reset all profiles and settings?	Vraiment réinitialiser tous les profils et réglages ?	¿Seguro que quieres restablecer todos los perfiles y ajustes?	Ripristinare davvero tutti i profili e le impostazioni?	Tüm profiller ve ayarlar gerçekten sıfırlansın mı?
+Über	About	À propos	Acerca de	Informazioni	Hakkında
+FPS-Overlay 3.4, Eigenbau.\nBildmessung: PresentMon von Intel (MIT-Lizenz). Sensoren: LibreHardwareMonitor (MPL 2.0). Näheres steht in LIZENZEN.txt im Programmordner.\nIns Internet geht nur der Ping (oben abschaltbar), sonst nichts.	FPS-Overlay 3.4, homemade.\nFrame measuring: PresentMon by Intel (MIT license). Sensors: LibreHardwareMonitor (MPL 2.0). Details are in LIZENZEN.txt in the program folder.\nOnly the ping goes to the internet (can be switched off above), nothing else.	FPS-Overlay 3.4, fait maison.\nMesure des images : PresentMon d’Intel (licence MIT). Capteurs : LibreHardwareMonitor (MPL 2.0). Détails dans LIZENZEN.txt, dans le dossier du programme.\nSeul le ping va sur Internet (désactivable ci-dessus), rien d’autre.	FPS-Overlay 3.4, hecho en casa.\nMedición de imágenes: PresentMon de Intel (licencia MIT). Sensores: LibreHardwareMonitor (MPL 2.0). Más detalles en LIZENZEN.txt, en la carpeta del programa.\nA Internet solo va el ping (se desactiva arriba), nada más.	FPS-Overlay 3.4, fatto in casa.\nMisura dei fotogrammi: PresentMon di Intel (licenza MIT). Sensori: LibreHardwareMonitor (MPL 2.0). Dettagli in LIZENZEN.txt nella cartella del programma.\nSu Internet va solo il ping (disattivabile sopra), nient’altro.	FPS-Overlay 3.4, ev yapımı.\nKare ölçümü: Intel PresentMon (MIT lisansı). Sensörler: LibreHardwareMonitor (MPL 2.0). Ayrıntılar program klasöründeki LIZENZEN.txt dosyasında.\nİnternete yalnızca ping gider (yukarıdan kapatılabilir), başka hiçbir şey gitmez.
+Einstellungen öffnen	Open settings	Ouvrir les paramètres	Abrir ajustes	Apri impostazioni	Ayarları aç
+Mit der Maus verschieben	Move with the mouse	Déplacer à la souris	Mover con el ratón	Sposta con il mouse	Fareyle taşı
+Beenden	Exit	Quitter	Salir	Esci	Çıkış
+Werte gespeichert	Values saved	Valeurs enregistrées	Valores guardados	Valori salvati	Değerler kaydedildi
+Anklicken für die Auswertung	Click for the report	Cliquer pour voir l’analyse	Haz clic para ver el informe	Clicca per l’analisi	Rapor için tıkla
+# Messwerte
+Bilder (FPS)	Frames (FPS)	Images (FPS)	Imágenes (FPS)	Fotogrammi (FPS)	Kareler (FPS)
+FPS (jetzt)	FPS (now)	FPS (actuels)	FPS (ahora)	FPS (ora)	FPS (şimdi)
+1 % Low	1 % low	1 % low	1 % low	1 % low	%1 low
+0,1 % Low	0.1 % low	0,1 % low	0,1 % low	0,1 % low	%0,1 low
+FPS 1 % Low	FPS 1 % low	FPS 1 % low	FPS 1 % low	FPS 1 % low	FPS %1 low
+FPS 0,1 % Low	FPS 0.1 % low	FPS 0,1 % low	FPS 0,1 % low	FPS 0,1 % low	FPS %0,1 low
+FPS 0,1 %	FPS 0.1 %	FPS 0,1 %	FPS 0,1 %	FPS 0,1 %	FPS %0,1
+FPS 1 %	FPS 1 %	FPS 1 %	FPS 1 %	FPS 1 %	FPS %1
+0,1 %	0.1 %	0,1 %	0,1 %	0,1 %	%0,1
+Low 1 %	Low 1 %	Low 1 %	Low 1 %	Low 1 %	Low %1
+Low 0,1 %	Low 0.1 %	Low 0,1 %	Low 0,1 %	Low 0,1 %	Low %0,1
+Frametime (Zeit je Bild)	Frametime (time per frame)	Frametime (temps par image)	Frametime (tiempo por imagen)	Frametime (tempo per fotogramma)	Frametime (kare süresi)
+Grafikkarte rechnet je Bild	GPU time per frame	Calcul GPU par image	Cálculo de GPU por imagen	Calcolo GPU per fotogramma	Kare başına GPU süresi
+GPU-Zeit	GPU time	Temps GPU	Tiempo GPU	Tempo GPU	GPU süresi
+Was bremst gerade (CPU oder GPU)	Current bottleneck (CPU or GPU)	Ce qui limite (CPU ou GPU)	Qué limita ahora (CPU o GPU)	Cosa limita ora (CPU o GPU)	Şu anki darboğaz (CPU ya da GPU)
+Bremse	Limit	Limite	Límite	Limite	Darboğaz
+Name des Spiels	Name of the game	Nom du jeu	Nombre del juego	Nome del gioco	Oyunun adı
+Mein Spiel	My game	Mon jeu	Mi juego	Il mio gioco	Oyunum
+Grafikkarte	Graphics card	Carte graphique	Tarjeta gráfica	Scheda grafica	Ekran kartı
+CPU oder FPS-Grenze	CPU or FPS limit	CPU ou limite FPS	CPU o límite de FPS	CPU o limite FPS	CPU ya da FPS sınırı
+Name	Name	Nom	Nombre	Nome	Ad
+Temperatur Hotspot	Hotspot temperature	Température hotspot	Temperatura hotspot	Temperatura hotspot	Hotspot sıcaklığı
+Temperatur Speicher	Memory temperature	Température mémoire	Temperatura memoria	Temperatura memoria	Bellek sıcaklığı
+Temperatur wärmster Speicherchip	Warmest memory chip	Puce mémoire la plus chaude	Chip de memoria más caliente	Chip di memoria più caldo	En sıcak bellek yongası
+VRAM Chip	VRAM chip	Puce VRAM	Chip VRAM	Chip VRAM	VRAM yongası
+GPU Takt	GPU clock	Fréq. GPU	Frec. GPU	Freq. GPU	GPU hızı
+GPU-Takt	GPU clock	Fréquence GPU	Frecuencia GPU	Frequenza GPU	GPU hızı
+CPU Takt	CPU clock	Fréq. CPU	Frec. CPU	Freq. CPU	CPU hızı
+RAM Takt	RAM clock	Fréq. RAM	Frec. RAM	Freq. RAM	RAM hızı
+VRAM Takt	VRAM clock	Fréq. VRAM	Frec. VRAM	Freq. VRAM	VRAM hızı
+CPU TAKT	CPU CLOCK	FRÉQ. CPU	FREC. CPU	FREQ. CPU	CPU HIZI
+Takt Speicher	Memory clock	Fréquence mémoire	Frecuencia memoria	Frequenza memoria	Bellek hızı
+Speicher belegt	Memory used	Mémoire utilisée	Memoria usada	Memoria usata	Kullanılan bellek
+Speicher belegt in Prozent	Memory used in percent	Mémoire utilisée en %	Memoria usada en %	Memoria usata in %	Kullanılan bellek yüzdesi
+Lüfter Drehzahl	Fan speed	Vitesse du ventilateur	Velocidad del ventilador	Velocità ventola	Fan devri
+GPU Lüfter	GPU fan	Ventil. GPU	Vent. GPU	Ventola GPU	GPU fanı
+Lüfter in Prozent	Fan in percent	Ventilateur en %	Ventilador en %	Ventola in %	Fan yüzdesi
+Prozessor	Processor	Processeur	Procesador	Processore	İşlemci
+Am stärksten belasteter Kern	Busiest core	Cœur le plus chargé	Núcleo más cargado	Core più carico	En yüklü çekirdek
+Kern Max	Core max	Cœur max	Núcleo máx	Core max	Çekirdek maks
+Takt (Schnitt aller Kerne)	Clock (average of all cores)	Fréquence (moyenne des cœurs)	Frecuencia (promedio de núcleos)	Frequenza (media dei core)	Hız (tüm çekirdek ortalaması)
+Takt (schnellster Kern)	Clock (fastest core)	Fréquence (cœur le plus rapide)	Frecuencia (núcleo más rápido)	Frequenza (core più veloce)	Hız (en hızlı çekirdek)
+Takt wirklich genutzt (Schnitt)	Clock really used (average)	Fréquence réellement utilisée (moyenne)	Frecuencia realmente usada (promedio)	Frequenza realmente usata (media)	Gerçek kullanılan hız (ortalama)
+CPU genutzt	CPU effective	CPU effectif	CPU efectiva	CPU effettiva	CPU etkin
+Läuft es auf den richtigen Kernen	Running on the right cores	Tourne sur les bons cœurs	Corre en los núcleos correctos	Gira sui core giusti	Doğru çekirdeklerde mi çalışıyor
+Kerne	Cores	Cœurs	Núcleos	Core	Çekirdekler
+Kern	Core	Cœur	Núcleo	Core	Çekirdek
+K	C	C	N	C	Ç
+T	T	T	H	T	İ
+Thread	Thread	Thread	Hilo	Thread	İş parçacığı
+Arbeitsspeicher	Memory (RAM)	Mémoire vive	Memoria RAM	Memoria RAM	Bellek (RAM)
+RAM belegt	RAM used	RAM utilisée	RAM usada	RAM usata	Kullanılan RAM
+RAM-Auslastung	RAM load	Charge RAM	Carga de RAM	Carico RAM	RAM kullanımı
+RAM frei	RAM free	RAM libre	RAM libre	RAM libera	Boş RAM
+RAM Temperatur (wärmster Riegel)	RAM temperature (warmest module)	Température RAM (barrette la plus chaude)	Temperatura RAM (módulo más caliente)	Temperatura RAM (modulo più caldo)	RAM sıcaklığı (en sıcak modül)
+RAM Temperatur	RAM temperature	Température RAM	Temperatura RAM	Temperatura RAM	RAM sıcaklığı
+RAM Geschwindigkeit	RAM speed	Vitesse RAM	Velocidad RAM	Velocità RAM	RAM hızı
+Laufwerke (M.2, SSD, Festplatte)	Drives (M.2, SSD, hard disk)	Disques (M.2, SSD, disque dur)	Unidades (M.2, SSD, disco duro)	Unità (M.2, SSD, disco rigido)	Sürücüler (M.2, SSD, sabit disk)
+Lesegeschwindigkeit	Read speed	Vitesse de lecture	Velocidad de lectura	Velocità di lettura	Okuma hızı
+Lesen	Read	Lecture	Lectura	Lettura	Okuma
+Schreibgeschwindigkeit	Write speed	Vitesse d’écriture	Velocidad de escritura	Velocità di scrittura	Yazma hızı
+Schreiben	Write	Écriture	Escritura	Scrittura	Yazma
+Aktivität	Activity	Activité	Actividad	Attività	Etkinlik
+M.2 aktiv	M.2 active	M.2 actif	M.2 activa	M.2 attiva	M.2 etkin
+Kühlung (Lüfter, Wasser)	Cooling (fans, water)	Refroidissement (ventilateurs, eau)	Refrigeración (ventiladores, agua)	Raffreddamento (ventole, acqua)	Soğutma (fan, su)
+Lüfter Drehzahl (Schnitt)	Fan speed (average)	Vitesse des ventilateurs (moyenne)	Velocidad de ventiladores (promedio)	Velocità ventole (media)	Fan devri (ortalama)
+Wassertemperatur	Water temperature	Température de l’eau	Temperatura del agua	Temperatura acqua	Su sıcaklığı
+Wasser	Water	Eau	Agua	Acqua	Su
+Durchfluss	Flow	Débit	Caudal	Flusso	Akış
+Mainboard Spannungswandler	Motherboard voltage regulator	Régulateur de la carte mère	Regulador de la placa base	Regolatore scheda madre	Anakart voltaj regülatörü
+Mainboard Temperatur	Motherboard temperature	Température carte mère	Temperatura placa base	Temperatura scheda madre	Anakart sıcaklığı
+Board	Board	Carte mère	Placa	Scheda	Anakart
+Internet/Netzwerk Empfang (Mbit/s)	Internet/network receive (Mbit/s)	Réception Internet/réseau (Mbit/s)	Recepción Internet/red (Mbit/s)	Ricezione Internet/rete (Mbit/s)	İnternet/ağ alımı (Mbit/s)
+Internet/Netzwerk Senden (Mbit/s)	Internet/network send (Mbit/s)	Envoi Internet/réseau (Mbit/s)	Envío Internet/red (Mbit/s)	Invio Internet/rete (Mbit/s)	İnternet/ağ gönderimi (Mbit/s)
+Netz ↓	Net ↓	Réseau ↓	Red ↓	Rete ↓	Ağ ↓
+Netz ↑	Net ↑	Réseau ↑	Red ↑	Rete ↑	Ağ ↑
+Netz	Net	Réseau	Red	Rete	Ağ
+Ping ins Internet	Ping to the internet	Ping vers Internet	Ping a Internet	Ping verso Internet	İnternet pingi
+Verlorene Pakete (letzte Minute)	Lost packets (last minute)	Paquets perdus (dernière minute)	Paquetes perdidos (último minuto)	Pacchetti persi (ultimo minuto)	Kayıp paket (son dakika)
+Verlust	Loss	Perte	Pérdida	Perdita	Kayıp
+Netzwerk Empfang	Network receive	Réception réseau	Recepción de red	Ricezione rete	Ağ alımı
+Netzwerk Senden	Network send	Envoi réseau	Envío de red	Invio rete	Ağ gönderimi
+Akku	Battery	Batterie	Batería	Batteria	Pil
+Uhrzeit	Time	Heure	Hora	Ora	Saat
+Uhr	Time	Heure	Hora	Ora	Saat
+Datum	Date	Date	Fecha	Data	Tarih
+MB/s Lesen	MB/s read	Mo/s lecture	MB/s lectura	MB/s lettura	MB/s okuma
+MB/s Schreiben	MB/s write	Mo/s écriture	MB/s escritura	MB/s scrittura	MB/s yazma
+% Kern	% core	% cœur	% núcleo	% core	% çekirdek
+MHz genutzt	MHz used	MHz utilisés	MHz usados	MHz usati	MHz etkin
+GB frei	GB free	Go libres	GB libres	GB liberi	GB boş
+% Verlust	% loss	% perte	% pérdida	% perdita	% kayıp
+AVG	AVG	MOY	PROM	MEDIA	ORT
+FPS AVG	FPS AVG	FPS MOY	FPS PROM	FPS MEDI	FPS ORT
+Keine Werte gewählt	No values selected	Aucune valeur choisie	Ningún valor elegido	Nessun valore scelto	Değer seçilmedi
+Sensor fehlt	Sensor missing	Capteur absent	Falta el sensor	Sensore mancante	Sensör yok
+alle Laufwerke	all drives	tous les disques	todas las unidades	tutte le unità	tüm sürücüler
+Spiele-Laufwerk	Game drive	Disque des jeux	Unidad de juegos	Unità giochi	Oyun sürücüsü
+noch nicht erkannt	not detected yet	pas encore détecté	aún no detectada	non ancora rilevata	henüz algılanmadı
+(fehlt gerade)	(currently missing)	(absent)	(falta ahora)	(assente)	(şu anda yok)
+Windows-Werte	Windows values	Valeurs Windows	Valores de Windows	Valori di Windows	Windows değerleri
+Genutzt	Used	Effectif	Efectiva	Effettiva	Etkin
+Spannungswandler Kern	Core voltage regulator	Régulateur cœur	Regulador del núcleo	Regolatore core	Çekirdek regülatörü
+Spannungswandler Speicher	Memory voltage regulator	Régulateur mémoire	Regulador de memoria	Regolatore memoria	Bellek regülatörü
+Spannungswandler SoC	SoC voltage regulator	Régulateur SoC	Regulador SoC	Regolatore SoC	SoC regülatörü
+Wasserkühlung	Water cooling	Refroidissement par eau	Refrigeración líquida	Raffreddamento a liquido	Su soğutma
+PLX-Chip	PLX chip	Puce PLX	Chip PLX	Chip PLX	PLX yongası
+Speicherchip	Memory chip	Puce mémoire	Chip de memoria	Chip di memoria	Bellek yongası
+Messstelle	Measuring point	Point de mesure	Punto de medida	Punto di misura	Ölçüm noktası
+# Designs und Profile
+Voll	Full	Complet	Completo	Completo	Tam
+Leiste oben	Bar at the top	Barre en haut	Barra superior	Barra in alto	Üst çubuk
+Nur FPS	FPS only	FPS seuls	Solo FPS	Solo FPS	Yalnızca FPS
+Kacheln	Tiles	Tuiles	Mosaicos	Riquadri	Kutular
+4K gut lesbar	Readable in 4K	Lisible en 4K	Legible en 4K	Leggibile in 4K	4K’da okunaklı
+Extra große Schrift, nur das Wichtigste	Extra large text, only the essentials	Très grand texte, juste l’essentiel	Letra muy grande, solo lo esencial	Testo molto grande, solo l’essenziale	Çok büyük yazı, yalnızca en önemlisi
+Klassische Tabelle	Classic table	Tableau classique	Tabla clásica	Tabella classica	Klasik tablo
+Der Klassiker: je Bauteil eine Zeile, mit Volt	The classic: one line per part, with volts	Le classique : une ligne par composant, avec les volts	El clásico: una línea por componente, con voltios	Il classico: una riga per componente, con i volt	Klasik: parça başına bir satır, volt ile
+Alles Wichtige	Everything important	Tout l’essentiel	Todo lo importante	Tutto l’importante	Önemli her şey
+Dazu RAM-Temperatur, M.2 der Spiele und Frametime	Plus RAM temperature, game M.2 and frametime	Avec température RAM, M.2 des jeux et frametime	Con temperatura RAM, M.2 de juegos y frametime	Con temperatura RAM, M.2 dei giochi e frametime	Ayrıca RAM sıcaklığı, oyun M.2’si ve kare süresi
+Alle Kerne groß	All cores large	Tous les cœurs en grand	Todos los núcleos en grande	Tutti i core in grande	Tüm çekirdekler büyük
+Tabelle und darunter alle Threads mit MHz	Table with all threads and MHz below	Tableau, puis tous les threads avec MHz	Tabla y debajo todos los hilos con MHz	Tabella e sotto tutti i thread con MHz	Tablo ve altında MHz ile tüm iş parçacıkları
+Wenig, oben rechts	Minimal, top right	Léger, en haut à droite	Poco, arriba a la derecha	Poco, in alto a destra	Az, sağ üstte
+Nur FPS, GPU und CPU	Only FPS, GPU and CPU	Seulement FPS, GPU et CPU	Solo FPS, GPU y CPU	Solo FPS, GPU e CPU	Yalnızca FPS, GPU ve CPU
+Leiste oben links	Bar top left	Barre en haut à gauche	Barra arriba a la izquierda	Barra in alto a sinistra	Sol üst çubuk
+Eine schmale Zeile, der Kompass in Battlefield bleibt frei	A narrow line, the compass in Battlefield stays free	Une ligne fine, la boussole de Battlefield reste visible	Una línea fina, la brújula de Battlefield queda libre	Una riga sottile, la bussola di Battlefield resta libera	İnce bir satır, Battlefield pusulası açık kalır
+Leiste ganz unten	Bar at the very bottom	Barre tout en bas	Barra abajo del todo	Barra in fondo	En altta çubuk
+Mit Volt, am unteren Rand	With volts, at the bottom edge	Avec les volts, au bord inférieur	Con voltios, en el borde inferior	Con i volt, sul bordo inferiore	Volt ile, alt kenarda
+Temperaturen	Temperatures	Températures	Temperaturas	Temperature	Sıcaklıklar
+Alles, was warm wird, und der Verbrauch	Everything that gets warm, plus power draw	Tout ce qui chauffe, et la consommation	Todo lo que se calienta y el consumo	Tutto ciò che si scalda e il consumo	Isınan her şey ve tüketim
+Bunte Liste	Colorful list	Liste colorée	Lista de colores	Lista colorata	Renkli liste
+Lange Liste rechts, bunte Schrift	Long list on the right, colorful text	Longue liste à droite, texte coloré	Lista larga a la derecha, letra de colores	Lunga lista a destra, testo colorato	Sağda uzun liste, renkli yazı
+Kacheln klein	Small tiles	Petites tuiles	Mosaicos pequeños	Riquadri piccoli	Küçük kutular
+Kleine Felder in drei Spalten	Small fields in three columns	Petits champs sur trois colonnes	Campos pequeños en tres columnas	Piccoli campi in tre colonne	Üç sütunda küçük alanlar
+Nur FPS groß	Only FPS, large	FPS seuls, en grand	Solo FPS en grande	Solo FPS in grande	Yalnızca büyük FPS
+Eine große Zahl oben rechts	One large number top right	Un grand nombre en haut à droite	Un número grande arriba a la derecha	Un numero grande in alto a destra	Sağ üstte büyük bir sayı
+Klassisch	Classic	Classique	Clásico	Classico	Klasik
+Glas	Glass	Verre	Cristal	Vetro	Cam
+Karten	Cards	Cartes	Tarjetas	Schede	Kartlar
+Hell, deckend	Light, opaque	Clair, opaque	Claro, opaco	Chiaro, coprente	Açık, opak
+Ozean	Ocean	Océan	Océano	Oceano	Okyanus
+Abendrot	Sunset	Crépuscule	Atardecer	Tramonto	Gün batımı
+Rotlicht	Red light	Lumière rouge	Luz roja	Luce rossa	Kırmızı ışık
+Nacht	Night	Nuit	Noche	Notte	Gece
+Wie Windows	Like Windows	Comme Windows	Como Windows	Come Windows	Windows gibi
+Hell	Light	Clair	Claro	Chiaro	Açık
+Dunkel	Dark	Sombre	Oscuro	Scuro	Koyu
+Mitternacht	Midnight	Minuit	Medianoche	Mezzanotte	Gece yarısı
+Schwarz-Gelb	Black and yellow	Noir et jaune	Negro y amarillo	Nero e giallo	Siyah-sarı
+Salbei	Sage	Sauge	Salvia	Salvia	Adaçayı
+Schlicht	Plain	Sobre	Sencillo	Semplice	Sade
+Ringe	Rings	Anneaux	Anillos	Anelli	Halkalar
+Balken	Bars	Barres	Barras	Barre	Çubuklar
+Infoleiste oben	Info bar top	Barre d’info en haut	Barra info superior	Barra info in alto	Üst bilgi çubuğu
+Infoleiste unten	Info bar bottom	Barre d’info en bas	Barra info inferior	Barra info in basso	Alt bilgi çubuğu
+Ecken	Corners	Coins	Esquinas	Angoli	Köşeler
+Große FPS	Large FPS	Grands FPS	FPS grandes	FPS grandi	Büyük FPS
+Tachos	Gauges	Compteurs	Velocímetros	Tachimetri	Göstergeler
+Säule rechts	Column right	Colonne à droite	Columna derecha	Colonna a destra	Sağ sütun
+Alles drin	All in one	Tout-en-un	Todo incluido	Tutto incluso	Hepsi bir arada
+Rennwagen	Race car	Voiture de course	Coche de carreras	Auto da corsa	Yarış arabası
+Doppelringe	Double rings	Doubles anneaux	Anillos dobles	Doppi anelli	Çift halka
+LED-Ringe	LED rings	Anneaux LED	Anillos LED	Anelli LED	LED halkalar
+Planeten	Planets	Planètes	Planetas	Pianeti	Gezegenler
+Neonringe	Neon rings	Anneaux néon	Anillos de neón	Anelli neon	Neon halkalar
+Rund in den Ecken	Round in the corners	Rond dans les coins	Redondo en las esquinas	Tondo negli angoli	Köşelerde yuvarlak
+Nur Tacho	Gauge only	Compteur seul	Solo velocímetro	Solo tachimetro	Yalnızca gösterge
+Kugeln	Spheres	Sphères	Esferas	Sfere	Küreler
+Kugeln XL	Spheres XL	Sphères XL	Esferas XL	Sfere XL	Küreler XL
+Flugzeug	Airplane	Avion	Avión	Aereo	Uçak
+Tankuhren	Fuel gauges	Jauges	Indicadores de combustible	Indicatori carburante	Yakıt göstergeleri
+Halbkreise	Semicircles	Demi-cercles	Semicírculos	Semicerchi	Yarım daireler
+Zielscheibe	Target	Cible	Diana	Bersaglio	Hedef
+Pegel	Levels	Niveaux	Niveles	Livelli	Seviyeler
+Perlenkette	String of pearls	Collier de perles	Collar de perlas	Collana di perle	İnci dizisi
+Digitaluhr	Digital clock	Horloge numérique	Reloj digital	Orologio digitale	Dijital saat
+Mini-Ring	Mini ring	Mini-anneau	Minianillo	Mini anello	Mini halka
+Bienenwaben	Honeycomb	Nid d’abeille	Panal	Nido d’ape	Bal peteği
+Thermometer	Thermometer	Thermomètre	Termómetro	Termometro	Termometre
+Batterien	Batteries	Batteries	Baterías	Batterie	Piller
+Diamanten	Diamonds	Diamants	Diamantes	Diamanti	Elmaslar
+Lichtkreise	Light circles	Cercles de lumière	Círculos de luz	Cerchi di luce	Işık halkaları
+Temperaturleiste	Temperature bar	Barre de températures	Barra de temperaturas	Barra temperature	Sıcaklık çubuğu
+Mini-Kreise	Mini circles	Mini-cercles	Minicírculos	Mini cerchi	Mini daireler
+Chronograph	Chronograph	Chronographe	Cronógrafo	Cronografo	Kronograf
+Obsidian	Obsidian	Obsidienne	Obsidiana	Ossidiana	Obsidyen
+Horizont	Horizon	Horizon	Horizonte	Orizzonte	Ufuk
+Prüfstand	Test bench	Banc d’essai	Banco de pruebas	Banco prova	Test tezgâhı
+PRÜFSTAND	TEST BENCH	BANC D’ESSAI	BANCO DE PRUEBAS	BANCO PROVA	TEST TEZGÂHI
+Bordcomputer	On-board computer	Ordinateur de bord	Ordenador de a bordo	Computer di bordo	Yol bilgisayarı
+Equalizer	Equalizer	Égaliseur	Ecualizador	Equalizzatore	Ekolayzer
+Equalizer-Leiste	Equalizer bar	Barre égaliseur	Barra ecualizador	Barra equalizzatore	Ekolayzer çubuğu
+Umlaufbahn	Orbit	Orbite	Órbita	Orbita	Yörünge
+Röhrenradio	Tube radio	Radio à lampes	Radio de válvulas	Radio a valvole	Lambalı radyo
+Blaupause	Blueprint	Plan bleu	Plano azul	Cianografia	Teknik çizim
+BLAUPAUSE	BLUEPRINT	PLAN BLEU	PLANO AZUL	CIANOGRAFIA	TEKNİK ÇİZİM
+Speicher	Memory	Mémoire	Memoria	Memoria	Bellek
+GPU-Speicher	GPU memory	Mémoire GPU	Memoria GPU	Memoria GPU	GPU belleği
+GPU Speicher	GPU memory	Mémoire GPU	Memoria GPU	Memoria GPU	GPU belleği
+GPU Kern	GPU core	Cœur GPU	Núcleo GPU	Core GPU	GPU çekirdeği
+GPU Leistung	GPU power	Puissance GPU	Potencia GPU	Potenza GPU	GPU gücü
+Höchste FPS	Highest FPS	FPS max	FPS máximos	FPS massimi	En yüksek FPS
+Schnitt	Average	Moyenne	Promedio	Media	Ortalama
+Bildrate	Frame rate	Fréquence d’images	Tasa de imágenes	Frequenza fotogrammi	Kare hızı
+Aktiv {0}	Active {0}	Actif {0}	Activo {0}	Attivo {0}	Etkin {0}
+# GPU-Tuning
+Undervolting ab {0} mV (+{1} MHz), Speicher {2}	Undervolting from {0} mV (+{1} MHz), memory {2}	Undervolting dès {0} mV (+{1} MHz), mémoire {2}	Undervolting desde {0} mV (+{1} MHz), memoria {2}	Undervolting da {0} mV (+{1} MHz), memoria {2}	Undervolting {0} mV’den itibaren (+{1} MHz), bellek {2}
+Undervolting ab {0} mV (+{1} MHz)	Undervolting from {0} mV (+{1} MHz)	Undervolting dès {0} mV (+{1} MHz)	Undervolting desde {0} mV (+{1} MHz)	Undervolting da {0} mV (+{1} MHz)	Undervolting {0} mV’den itibaren (+{1} MHz)
+Kern {0}, Speicher {1}, höchstens {2} W	Core {0}, memory {1}, at most {2} W	Cœur {0}, mémoire {1}, {2} W maximum	Núcleo {0}, memoria {1}, máximo {2} W	Core {0}, memoria {1}, al massimo {2} W	Çekirdek {0}, bellek {1}, en fazla {2} W
+Undervolting ab {0} mV (+{1} MHz), Speicher {2}, höchstens {3} W	Undervolting from {0} mV (+{1} MHz), memory {2}, at most {3} W	Undervolting dès {0} mV (+{1} MHz), mémoire {2}, {3} W maximum	Undervolting desde {0} mV (+{1} MHz), memoria {2}, máximo {3} W	Undervolting da {0} mV (+{1} MHz), memoria {2}, al massimo {3} W	Undervolting {0} mV’den itibaren (+{1} MHz), bellek {2}, en fazla {3} W
+Kern {0}, Speicher {1}	Core {0}, memory {1}	Cœur {0}, mémoire {1}	Núcleo {0}, memoria {1}	Core {0}, memoria {1}	Çekirdek {0}, bellek {1}
+Die Grafikkarte wird gelesen …	Reading the graphics card …	Lecture de la carte graphique …	Leyendo la tarjeta gráfica …	Lettura della scheda grafica …	Ekran kartı okunuyor …
+GPU-Tuning geht hier nicht: {0}	GPU tuning is not possible here: {0}	Le réglage GPU est impossible ici : {0}	El ajuste de GPU no es posible aquí: {0}	Il tuning GPU qui non è possibile: {0}	GPU ayarı burada mümkün değil: {0}
+Alles auf Normal	Everything to normal	Tout remettre à la normale	Todo a normal	Tutto su normale	Her şeyi normale al
+Behalten	Keep	Garder	Conservar	Mantieni	Koru
+Zurück auf Normal	Back to normal	Retour à la normale	Volver a normal	Torna a normale	Normale dön
+Läuft das Bild sauber?	Is the picture clean?	L’image est-elle nette ?	¿Se ve bien la imagen?	L’immagine è pulita?	Görüntü düzgün mü?
+Ab hier stürzen viele Karten ab. In Schritten von 25 MHz erhöhen, jedes Mal ausprobieren und vorher alles speichern.	Many cards crash from here on. Increase in steps of 25 MHz, try it each time and save everything first.	À partir d’ici, beaucoup de cartes plantent. Augmentez par pas de 25 MHz, testez à chaque fois et enregistrez tout avant.	A partir de aquí muchas tarjetas fallan. Sube en pasos de 25 MHz, prueba cada vez y guarda todo antes.	Da qui in poi molte schede vanno in crash. Aumenta a passi di 25 MHz, prova ogni volta e salva tutto prima.	Buradan sonra birçok kart çöker. 25 MHz’lik adımlarla artır, her seferinde dene ve önce her şeyi kaydet.
+Die Karte nimmt höchstens etwa {0} mV.	The card takes at most about {0} mV.	La carte prend au plus environ {0} mV.	La tarjeta usa como máximo unos {0} mV.	La scheda usa al massimo circa {0} mV.	Kart en fazla yaklaşık {0} mV alır.
+Dabei läuft sie normal mit rund {0} MHz, mit deinem Kerntakt mit rund {1} MHz.	It normally runs at about {0} MHz there, with your core clock at about {1} MHz.	Elle tourne alors normalement à environ {0} MHz, avec votre fréquence à environ {1} MHz.	Con eso funciona normalmente a unos {0} MHz, con tu frecuencia a unos {1} MHz.	In questo caso gira normalmente a circa {0} MHz, con la tua frequenza a circa {1} MHz.	Bu durumda normalde yaklaşık {0} MHz, senin çekirdek hızınla yaklaşık {1} MHz çalışır.
+Der Kerntakt geht hier in 15er-Schritten bis +{0} MHz.	Here the core clock goes in steps of 15 up to +{0} MHz.	Ici, la fréquence du cœur va par pas de 15 jusqu’à +{0} MHz.	Aquí la frecuencia del núcleo va en pasos de 15 hasta +{0} MHz.	Qui la frequenza del core va a passi di 15 fino a +{0} MHz.	Çekirdek hızı burada 15’lik adımlarla +{0} MHz’e kadar çıkar.
+Kerntakt	Core clock	Fréquence du cœur	Frecuencia del núcleo	Frequenza core	Çekirdek hızı
+Speichertakt	Memory clock	Fréquence mémoire	Frecuencia de memoria	Frequenza memoria	Bellek hızı
+Spannung höchstens	Maximum voltage	Tension maximale	Voltaje máximo	Tensione massima	En yüksek voltaj
+Normal	Normal	Normal	Normal	Normale	Normal
+Normalwerte	Normal values	Valeurs normales	Valores normales	Valori normali	Normal değerler
+Leistungsgrenze	Power limit	Limite de puissance	Límite de potencia	Limite di potenza	Güç sınırı
+Sparsam	Economical	Économe	Ahorro	Risparmio	Tasarruflu
+Leicht übertaktet	Slight overclock	Léger overclocking	Overclock ligero	Leggero overclock	Hafif hız aşırtma
+Ausprobieren	Try it	Essayer	Probar	Prova	Dene
+Selbst einstellen	Set manually	Régler soi-même	Ajustar a mano	Imposta a mano	Elle ayarla
+Beim Windows-Start wieder einschalten	Apply again when Windows starts	Réactiver au démarrage de Windows	Volver a activar al iniciar Windows	Riattiva all’avvio di Windows	Windows açılışında yeniden uygula
+Nach dem Windows-Start	After Windows starts	Après le démarrage de Windows	Tras iniciar Windows	Dopo l’avvio di Windows	Windows açıldıktan sonra
+Gespeichert: {0}. Stürzt der PC damit ab, startet er normal und dieser Schalter geht aus.	Saved: {0}. If the PC crashes with it, it starts normally and this switch turns off.	Enregistré : {0}. Si le PC plante avec, il démarre normalement et ce réglage se désactive.	Guardado: {0}. Si el PC falla con ello, arranca normal y este interruptor se apaga.	Salvato: {0}. Se il PC va in crash, parte normalmente e questo interruttore si spegne.	Kaydedildi: {0}. PC bununla çökerse normal açılır ve bu anahtar kapanır.
+Speichert die Werte, die gerade aktiv sind. Vorher ausprobieren, behalten und am besten eine Weile spielen.	Saves the values that are active now. Try them first, keep them and ideally play for a while.	Enregistre les valeurs actuellement actives. Essayez-les d’abord, gardez-les et jouez un moment avec.	Guarda los valores activos ahora. Pruébalos antes, consérvalos y mejor juega un rato.	Salva i valori attivi ora. Prima provali, mantienili e meglio se giochi un po’.	Şu an etkin olan değerleri kaydeder. Önce dene, koru ve mümkünse bir süre oyna.
+3D-Test schließen	Close 3D test	Fermer le test 3D	Cerrar prueba 3D	Chiudi test 3D	3D testini kapat
+3D-Test starten	Start 3D test	Lancer le test 3D	Iniciar prueba 3D	Avvia test 3D	3D testini başlat
+3D-Test	3D test	Test 3D	Prueba 3D	Test 3D	3D testi
+FPS-Overlay 3D-Test	FPS-Overlay 3D test	FPS-Overlay test 3D	FPS-Overlay prueba 3D	FPS-Overlay test 3D	FPS-Overlay 3D testi
+FPS, stellt sich ein	FPS, adjusting	FPS, réglage en cours	FPS, ajustando	FPS, regolazione	FPS, ayarlanıyor
+Öffnet ein Fenster mit einer 3D-Figur, die die Karte voll auslastet. Lass es laufen, während du Werte ausprobierst: Flackern, bunte Punkte oder ein Absturz heißen, dass die Werte zu scharf sind. Der Grafikspeicher wird dabei nur wenig belastet.	Opens a window with a 3D shape that fully loads the card. Leave it running while you try values: flicker, colored dots or a crash mean the values are too aggressive. Graphics memory is only lightly loaded.	Ouvre une fenêtre avec une forme 3D qui charge la carte à fond. Laissez-la tourner pendant vos essais : scintillement, points colorés ou plantage signifient que les valeurs sont trop fortes. La mémoire graphique est peu sollicitée.	Abre una ventana con una figura 3D que carga la tarjeta al máximo. Déjala abierta mientras pruebas valores: parpadeos, puntos de colores o un cierre indican que son demasiado altos. La memoria gráfica apenas se carga.	Apre una finestra con una figura 3D che carica la scheda al massimo. Lasciala aperta mentre provi i valori: sfarfallio, punti colorati o un crash indicano valori troppo spinti. La memoria grafica viene caricata poco.	Kartı tam yükleyen 3D şekilli bir pencere açar. Değerleri denerken açık bırak: titreme, renkli noktalar ya da çökme, değerlerin fazla zorlayıcı olduğunu gösterir. Grafik belleği az yüklenir.
+Abbrechen	Cancel	Annuler	Cancelar	Annulla	İptal
+Automatisch undervolten	Automatic undervolting	Undervolting automatique	Undervolting automático	Undervolting automatico	Otomatik undervolting
+Gleicher Takt mit weniger Spannung: die Karte braucht weniger Strom und bleibt kühler. Die Automatik senkt die Spannung in kleinen Schritten, bis Fehler kommen oder die Karte langsamer wird, und nimmt dann einen Sicherheitsabstand. Dauert etwa 3 bis 5 Minuten. Vorher Spiele schließen und Offenes speichern.	Same clock with less voltage: the card uses less power and stays cooler. The automatic search lowers the voltage in small steps until errors appear or the card gets slower, then adds a safety margin. Takes about 3 to 5 minutes. Close games and save open work first.	Même fréquence avec moins de tension : la carte consomme moins et reste plus fraîche. L’automatique baisse la tension par petits pas jusqu’aux erreurs ou au ralentissement, puis prend une marge de sécurité. Dure 3 à 5 minutes. Fermez les jeux et enregistrez votre travail avant.	Misma frecuencia con menos voltaje: la tarjeta gasta menos y se calienta menos. El modo automático baja el voltaje en pasos pequeños hasta que hay errores o va más lenta, y luego deja un margen de seguridad. Dura de 3 a 5 minutos. Antes cierra juegos y guarda lo abierto.	Stessa frequenza con meno tensione: la scheda consuma meno e resta più fresca. L’automatismo abbassa la tensione a piccoli passi finché compaiono errori o la scheda rallenta, poi lascia un margine di sicurezza. Dura da 3 a 5 minuti. Prima chiudi i giochi e salva.	Daha az voltajla aynı hız: kart daha az güç çeker ve serin kalır. Otomatik arama, hata çıkana ya da kart yavaşlayana kadar voltajı küçük adımlarla düşürür, sonra güvenlik payı bırakır. Yaklaşık 3–5 dakika sürer. Önce oyunları kapat ve açık işlerini kaydet.
+Undervolting suchen	Find undervolting	Chercher l’undervolting	Buscar undervolting	Cerca undervolting	Undervolting ara
+Mehr Takt beim Undervolting	More clock with undervolting	Plus de fréquence en undervolting	Más frecuencia con undervolting	Più frequenza con undervolting	Undervolting ile daha yüksek hız
+Nimmt die Spannung aus deinem Undervolting-Profil und erhöht dort erst den Kerntakt, dann den Grafikspeicher, bis Fehler kommen oder es nichts mehr bringt. Danach geht es 45 MHz (Kern) und 200 MHz (Speicher) unter den letzten guten Wert. Hier wird die Grenze gesucht: Der Bildschirm kann schwarz werden oder der PC abstürzen, also vorher alles speichern.	Takes the voltage from your undervolting profile and raises first the core clock, then the graphics memory, until errors appear or it brings nothing more. It then goes 45 MHz (core) and 200 MHz (memory) below the last good value. This searches for the limit: the screen may go black or the PC may crash, so save everything first.	Reprend la tension de votre profil d’undervolting et augmente d’abord le cœur, puis la mémoire, jusqu’aux erreurs ou à l’absence de gain. Ensuite, 45 MHz (cœur) et 200 MHz (mémoire) sous la dernière bonne valeur. On cherche la limite : l’écran peut devenir noir ou le PC planter, enregistrez donc tout avant.	Toma el voltaje de tu perfil de undervolting y sube primero el núcleo y luego la memoria, hasta que haya errores o ya no mejore. Después baja 45 MHz (núcleo) y 200 MHz (memoria) del último valor bueno. Aquí se busca el límite: la pantalla puede quedar negra o el PC fallar, así que guarda todo antes.	Usa la tensione del tuo profilo di undervolting e aumenta prima il core, poi la memoria grafica, finché compaiono errori o non serve più. Poi scende di 45 MHz (core) e 200 MHz (memoria) sotto l’ultimo valore buono. Qui si cerca il limite: lo schermo può diventare nero o il PC andare in crash, quindi salva tutto prima.	Undervolting profilindeki voltajı alır ve hata çıkana ya da kazanç bitene kadar önce çekirdeği, sonra grafik belleğini hızlandırır. Ardından son iyi değerin 45 MHz (çekirdek) ve 200 MHz (bellek) altına iner. Burada sınır aranır: ekran kararabilir ya da PC çökebilir, önce her şeyi kaydet.
+Mehr Takt suchen	Find more clock	Chercher plus de fréquence	Buscar más frecuencia	Cerca più frequenza	Daha yüksek hız ara
+Geht hier nicht: {0}	Not possible here: {0}	Impossible ici : {0}	Aquí no es posible: {0}	Qui non è possibile: {0}	Burada mümkün değil: {0}
+Automatisch übertakten	Automatic overclocking	Overclocking automatique	Overclock automático	Overclock automatico	Otomatik hız aşırtma
+Sucht in kleinen Schritten die stabilen Werte und zieht danach einen Sicherheitsabstand ab. Dauert etwa 5 Minuten. Vorher Spiele schließen und Offenes speichern, der Bildschirm kann ruckeln oder kurz schwarz werden.	Searches for stable values in small steps and then subtracts a safety margin. Takes about 5 minutes. Close games and save open work first; the screen may stutter or go black briefly.	Cherche les valeurs stables par petits pas, puis retire une marge de sécurité. Dure environ 5 minutes. Fermez les jeux et enregistrez avant ; l’écran peut saccader ou devenir noir un instant.	Busca valores estables en pasos pequeños y luego resta un margen de seguridad. Dura unos 5 minutos. Antes cierra juegos y guarda lo abierto; la pantalla puede dar tirones o quedar negra un momento.	Cerca i valori stabili a piccoli passi e poi toglie un margine di sicurezza. Dura circa 5 minuti. Prima chiudi i giochi e salva; lo schermo può scattare o diventare nero per un attimo.	Küçük adımlarla kararlı değerleri arar ve sonra güvenlik payı düşer. Yaklaşık 5 dakika sürer. Önce oyunları kapat ve açık işlerini kaydet; ekran takılabilir ya da kısa süre kararabilir.
+Automatik starten	Start automatic search	Lancer l’automatique	Iniciar automático	Avvia automatismo	Otomatiği başlat
+Automatik	Automatic	Automatique	Automático	Automatico	Otomatik
+Gut zu wissen	Good to know	Bon à savoir	Conviene saber	Buono a sapersi	Bilmekte fayda var
+Nach einem PC-Neustart läuft die Karte wieder normal, außer du schaltest oben den Windows-Start ein. Die Spannung wird nie erhöht, nur beim Undervolting gesenkt. Stürzt ein Spiel ab, zuerst „Alles auf Normal“ probieren. Nicht gleichzeitig mit MSI Afterburner oder dem Tuning der NVIDIA App benutzen.	After a PC restart the card runs normally again unless you switch on the Windows start above. The voltage is never raised, only lowered for undervolting. If a game crashes, try “Everything to normal” first. Do not use together with MSI Afterburner or the tuning in the NVIDIA app.	Après un redémarrage, la carte tourne à nouveau normalement, sauf si vous activez le démarrage Windows ci-dessus. La tension n’est jamais augmentée, seulement baissée en undervolting. Si un jeu plante, essayez d’abord « Tout remettre à la normale ». Ne pas utiliser en même temps que MSI Afterburner ou le réglage de l’app NVIDIA.	Tras reiniciar el PC la tarjeta vuelve a lo normal, salvo que actives arriba el inicio con Windows. El voltaje nunca se sube, solo se baja con undervolting. Si un juego falla, prueba primero «Todo a normal». No lo uses a la vez que MSI Afterburner o el ajuste de la app de NVIDIA.	Dopo un riavvio la scheda torna normale, a meno che tu non attivi sopra l’avvio con Windows. La tensione non viene mai aumentata, solo ridotta con l’undervolting. Se un gioco va in crash, prova prima «Tutto su normale». Non usare insieme a MSI Afterburner o al tuning dell’app NVIDIA.	PC yeniden başlatılınca kart normale döner, yukarıdan Windows açılışını etkinleştirmediysen. Voltaj asla artırılmaz, yalnızca undervolting ile düşürülür. Bir oyun çökerse önce “Her şeyi normale al” seçeneğini dene. MSI Afterburner ya da NVIDIA App ayarıyla aynı anda kullanma.
+Gerade aktiv: {0}	Active now: {0}	Actif : {0}	Activo ahora: {0}	Attivo ora: {0}	Şu an etkin: {0}
+Ohne Antwort geht in {0} Sekunden alles auf Normal zurück.	Without an answer everything returns to normal in {0} seconds.	Sans réponse, tout revient à la normale dans {0} secondes.	Sin respuesta, todo vuelve a normal en {0} segundos.	Senza risposta tutto torna normale tra {0} secondi.	Yanıt verilmezse {0} saniye içinde her şey normale döner.
+{0} MHz   ·   Speicher {1} MHz   ·   {2}	{0} MHz   ·   memory {1} MHz   ·   {2}	{0} MHz   ·   mémoire {1} MHz   ·   {2}	{0} MHz   ·   memoria {1} MHz   ·   {2}	{0} MHz   ·   memoria {1} MHz   ·   {2}	{0} MHz   ·   bellek {1} MHz   ·   {2}
+Der Messdienst antwortet nicht.	The measuring service does not respond.	Le service de mesure ne répond pas.	El servicio de medición no responde.	Il servizio di misura non risponde.	Ölçüm hizmeti yanıt vermiyor.
+Die Verbindung zum Messdienst ist weg.	The connection to the measuring service is lost.	La connexion au service de mesure est perdue.	Se ha perdido la conexión con el servicio de medición.	La connessione al servizio di misura è persa.	Ölçüm hizmetiyle bağlantı koptu.
+Unbekannter Fehler.	Unknown error.	Erreur inconnue.	Error desconocido.	Errore sconosciuto.	Bilinmeyen hata.
+Gespeichert. Die Werte werden bei jedem Windows-Start wieder eingeschaltet.	Saved. The values are applied again at every Windows start.	Enregistré. Les valeurs sont réactivées à chaque démarrage de Windows.	Guardado. Los valores se activan en cada inicio de Windows.	Salvato. I valori vengono riattivati a ogni avvio di Windows.	Kaydedildi. Değerler her Windows açılışında yeniden uygulanır.
+Nach dem nächsten Windows-Start läuft die Karte wieder normal.	After the next Windows start the card runs normally again.	Après le prochain démarrage de Windows, la carte tournera normalement.	Tras el próximo inicio de Windows la tarjeta vuelve a lo normal.	Dopo il prossimo avvio di Windows la scheda torna normale.	Bir sonraki Windows açılışından sonra kart normal çalışır.
+Beim letzten Undervolting-Test ist der PC oder das Programm bei {0} mV und +{1} MHz, Speicher +{2} MHz, ausgestiegen. Die nächste Suche hält davon Abstand.	In the last undervolting test the PC or program failed at {0} mV and +{1} MHz, memory +{2} MHz. The next search keeps its distance.	Au dernier test d’undervolting, le PC ou le programme a lâché à {0} mV et +{1} MHz, mémoire +{2} MHz. La prochaine recherche gardera ses distances.	En la última prueba de undervolting, el PC o el programa falló con {0} mV y +{1} MHz, memoria +{2} MHz. La próxima búsqueda se mantiene alejada.	Nell’ultimo test di undervolting il PC o il programma si è bloccato a {0} mV e +{1} MHz, memoria +{2} MHz. La prossima ricerca resta a distanza.	Son undervolting testinde PC ya da program {0} mV ve +{1} MHz, bellek +{2} MHz’de çöktü. Sonraki arama bundan uzak durur.
+Beim letzten Undervolting-Test ist der PC oder das Programm bei {0} mV und +{1} MHz ausgestiegen. Die nächste Suche hält davon Abstand.	In the last undervolting test the PC or program failed at {0} mV and +{1} MHz. The next search keeps its distance.	Au dernier test d’undervolting, le PC ou le programme a lâché à {0} mV et +{1} MHz. La prochaine recherche gardera ses distances.	En la última prueba de undervolting, el PC o el programa falló con {0} mV y +{1} MHz. La próxima búsqueda se mantiene alejada.	Nell’ultimo test di undervolting il PC o il programma si è bloccato a {0} mV e +{1} MHz. La prossima ricerca resta a distanza.	Son undervolting testinde PC ya da program {0} mV ve +{1} MHz’de çöktü. Sonraki arama bundan uzak durur.
+Beim letzten automatischen Test ist der PC oder das Programm bei Kern +{0} und Speicher +{1} ausgestiegen. Die Automatik bleibt beim nächsten Mal darunter.	In the last automatic test the PC or program failed at core +{0} and memory +{1}. Next time the automatic search stays below that.	Au dernier test automatique, le PC ou le programme a lâché à cœur +{0} et mémoire +{1}. La prochaine fois, l’automatique restera en dessous.	En la última prueba automática, el PC o el programa falló con núcleo +{0} y memoria +{1}. La próxima vez se quedará por debajo.	Nell’ultimo test automatico il PC o il programma si è bloccato con core +{0} e memoria +{1}. La prossima volta resterà al di sotto.	Son otomatik testte PC ya da program çekirdek +{0} ve bellek +{1}’de çöktü. Bir dahaki sefere bunun altında kalınır.
+Der PC ist mit deinen gespeicherten Werten abgestürzt oder hart ausgeschaltet worden. Zur Sicherheit läuft die Karte normal und der Windows-Start ist ausgeschaltet. Lief alles gut, probiere die Werte neu und schalte ihn wieder ein.	The PC crashed or was switched off hard with your saved values. To be safe the card runs normally and the Windows start is off. If everything was fine, try the values again and switch it back on.	Le PC a planté ou a été coupé brutalement avec vos valeurs enregistrées. Par sécurité, la carte tourne normalement et le démarrage Windows est désactivé. Si tout allait bien, réessayez les valeurs et réactivez-le.	El PC falló o se apagó de golpe con tus valores guardados. Por seguridad la tarjeta va normal y el inicio con Windows está apagado. Si todo iba bien, prueba los valores otra vez y actívalo.	Il PC è andato in crash o è stato spento di colpo con i tuoi valori salvati. Per sicurezza la scheda gira normale e l’avvio con Windows è spento. Se andava tutto bene, riprova i valori e riattivalo.	PC, kayıtlı değerlerinle çöktü ya da aniden kapatıldı. Güvenlik için kart normal çalışıyor ve Windows açılışı kapalı. Her şey iyiyse değerleri yeniden dene ve tekrar aç.
+Zeit abgelaufen, alles steht wieder auf Normal.	Time is up, everything is back to normal.	Temps écoulé, tout est revenu à la normale.	Tiempo agotado, todo vuelve a estar normal.	Tempo scaduto, tutto è tornato normale.	Süre doldu, her şey yeniden normal.
+Es gelten wieder die Normalwerte.	The normal values apply again.	Les valeurs normales s’appliquent à nouveau.	Vuelven a valer los valores normales.	Valgono di nuovo i valori normali.	Yeniden normal değerler geçerli.
+Zur Sicherheit den PC neu starten.	To be safe, restart the PC.	Par sécurité, redémarrez le PC.	Por seguridad, reinicia el PC.	Per sicurezza, riavvia il PC.	Güvenlik için PC’yi yeniden başlat.
+Ob es wirklich stabil ist, zeigt erst ein Spiel über längere Zeit.	Only a longer gaming session shows whether it is really stable.	Seule une longue partie montre si c’est vraiment stable.	Solo una partida larga muestra si es realmente estable.	Solo una partita lunga mostra se è davvero stabile.	Gerçekten kararlı olup olmadığını ancak uzun süreli oyun gösterir.
+Die Werte bleiben bis zum nächsten PC-Neustart. Danach holst du sie mit „Mein Profil“ zurück.	The values stay until the next PC restart. After that you get them back with “My profile”.	Les valeurs restent jusqu’au prochain redémarrage. Ensuite, retrouvez-les avec « Mon profil ».	Los valores duran hasta el próximo reinicio. Después los recuperas con «Mi perfil».	I valori restano fino al prossimo riavvio. Poi li richiami con «Il mio profilo».	Değerler bir sonraki yeniden başlatmaya kadar kalır. Sonra “Profilim” ile geri getirirsin.
+Die Werte bleiben bis zum nächsten PC-Neustart. Danach holst du sie mit „Undervolting“ zurück.	The values stay until the next PC restart. After that you get them back with “Undervolting”.	Les valeurs restent jusqu’au prochain redémarrage. Ensuite, retrouvez-les avec « Undervolting ».	Los valores duran hasta el próximo reinicio. Después los recuperas con «Undervolting».	I valori restano fino al prossimo riavvio. Poi li richiami con «Undervolting».	Değerler bir sonraki yeniden başlatmaya kadar kalır. Sonra “Undervolting” ile geri getirirsin.
+Behalten. Diese Werte gelten jetzt auch nach jedem Windows-Start.	Kept. These values now also apply after every Windows start.	Gardé. Ces valeurs s’appliquent maintenant aussi après chaque démarrage de Windows.	Conservado. Estos valores valen ahora también tras cada inicio de Windows.	Mantenuto. Questi valori valgono ora anche dopo ogni avvio di Windows.	Korundu. Bu değerler artık her Windows açılışından sonra da geçerli.
+Oder schalte unten „Beim Windows-Start wieder einschalten“ ein.	Or switch on “Apply again when Windows starts” below.	Ou activez ci-dessous « Réactiver au démarrage de Windows ».	O activa abajo «Volver a activar al iniciar Windows».	Oppure attiva sotto «Riattiva all’avvio di Windows».	Ya da aşağıdan “Windows açılışında yeniden uygula” seçeneğini aç.
+Alles steht wieder auf Normal.	Everything is back to normal.	Tout est revenu à la normale.	Todo vuelve a estar normal.	Tutto è tornato normale.	Her şey yeniden normal.
+Beim nächsten Windows-Start gelten wieder deine gespeicherten Werte.	At the next Windows start your saved values apply again.	Au prochain démarrage de Windows, vos valeurs enregistrées s’appliqueront.	En el próximo inicio de Windows valdrán tus valores guardados.	Al prossimo avvio di Windows valgono di nuovo i tuoi valori salvati.	Bir sonraki Windows açılışında kayıtlı değerlerin yeniden geçerli olur.
+Wird abgebrochen …	Cancelling …	Annulation …	Cancelando …	Annullamento …	İptal ediliyor …
+Die Grafikkarte ist gerade beschäftigt. Bitte erst das Spiel oder andere Grafik-Programme schließen.	The graphics card is busy. Please close the game or other graphics programs first.	La carte graphique est occupée. Fermez d’abord le jeu ou les autres programmes graphiques.	La tarjeta gráfica está ocupada. Cierra antes el juego u otros programas gráficos.	La scheda grafica è occupata. Chiudi prima il gioco o altri programmi grafici.	Ekran kartı şu anda meşgul. Önce oyunu ya da diğer grafik programlarını kapat.
+Startet …	Starting …	Démarrage …	Iniciando …	Avvio …	Başlatılıyor …
+Automatik beendet: {0}	Automatic search ended: {0}	Automatique terminé : {0}	Automático terminado: {0}	Automatismo terminato: {0}	Otomatik arama bitti: {0}
+Abgebrochen, alles steht wieder auf Normal.	Cancelled, everything is back to normal.	Annulé, tout est revenu à la normale.	Cancelado, todo vuelve a estar normal.	Annullato, tutto è tornato normale.	İptal edildi, her şey yeniden normal.
+Teste es danach in deinem Spiel.	Then test it in your game.	Testez-le ensuite dans votre jeu.	Después pruébalo en tu juego.	Poi provalo nel tuo gioco.	Sonra oyununda dene.
+Karte wurde {0} °C heiß	card reached {0} °C	la carte a atteint {0} °C	la tarjeta llegó a {0} °C	la scheda ha raggiunto {0} °C	kart {0} °C oldu
+Rechenfehler	calculation error	erreur de calcul	error de cálculo	errore di calcolo	hesap hatası
+Prüfe die Karte mit Normalwerten …	Checking the card with normal values …	Vérification de la carte avec les valeurs normales …	Comprobando la tarjeta con valores normales …	Controllo della scheda con valori normali …	Kart normal değerlerle denetleniyor …
+Messe die Karte mit Normalwerten …	Measuring the card with normal values …	Mesure de la carte avec les valeurs normales …	Midiendo la tarjeta con valores normales …	Misura della scheda con valori normali …	Kart normal değerlerle ölçülüyor …
+Schon mit Normalwerten gab es ein Problem: {0}. Deshalb wird nicht übertaktet.	There was a problem even with normal values: {0}. So no overclocking.	Problème même avec les valeurs normales : {0}. Donc pas d’overclocking.	Ya hubo un problema con valores normales: {0}. Por eso no se hace overclock.	Problema già con i valori normali: {0}. Quindi niente overclock.	Normal değerlerle bile sorun oldu: {0}. Bu yüzden hız aşırtma yapılmıyor.
+Schon mit Normalwerten gab es ein Problem: {0}. Deshalb wird nichts verstellt.	There was a problem even with normal values: {0}. So nothing is changed.	Problème même avec les valeurs normales : {0}. Donc rien n’est modifié.	Ya hubo un problema con valores normales: {0}. Por eso no se cambia nada.	Problema già con i valori normali: {0}. Quindi non si cambia nulla.	Normal değerlerle bile sorun oldu: {0}. Bu yüzden hiçbir şey değiştirilmiyor.
+obere Grenze erreicht	upper limit reached	limite haute atteinte	límite superior alcanzado	limite superiore raggiunto	üst sınıra ulaşıldı
+Untergrenze erreicht	lower limit reached	limite basse atteinte	límite inferior alcanzado	limite inferiore raggiunto	alt sınıra ulaşıldı
+Kerntakt +{0} MHz wird getestet …	Testing core clock +{0} MHz …	Test du cœur à +{0} MHz …	Probando núcleo +{0} MHz …	Test core +{0} MHz …	Çekirdek +{0} MHz deneniyor …
+Speicher +{0} MHz wird getestet …	Testing memory +{0} MHz …	Test de la mémoire à +{0} MHz …	Probando memoria +{0} MHz …	Test memoria +{0} MHz …	Bellek +{0} MHz deneniyor …
+Grafikspeicher +{0} MHz wird getestet …	Testing graphics memory +{0} MHz …	Test de la mémoire graphique à +{0} MHz …	Probando memoria gráfica +{0} MHz …	Test memoria grafica +{0} MHz …	Grafik belleği +{0} MHz deneniyor …
+{0} mV mit +{1} MHz wird getestet …	Testing {0} mV with +{1} MHz …	Test de {0} mV avec +{1} MHz …	Probando {0} mV con +{1} MHz …	Test {0} mV con +{1} MHz …	{0} mV, +{1} MHz ile deneniyor …
+{0} mV wird getestet (normal {1} mV) …	Testing {0} mV (normal {1} mV) …	Test de {0} mV (normal {1} mV) …	Probando {0} mV (normal {1} mV) …	Test {0} mV (normale {1} mV) …	{0} mV deneniyor (normal {1} mV) …
+Reserve bei {0} mV wird geprüft …	Checking the margin at {0} mV …	Vérification de la marge à {0} mV …	Comprobando el margen a {0} mV …	Controllo del margine a {0} mV …	{0} mV’de pay denetleniyor …
+Schluss bei +{0} MHz: {1}	stopped at +{0} MHz: {1}	arrêt à +{0} MHz : {1}	fin en +{0} MHz: {1}	fine a +{0} MHz: {1}	+{0} MHz’de bitti: {1}
+Schluss bei +{0}: {1}	stopped at +{0}: {1}	arrêt à +{0} : {1}	fin en +{0}: {1}	fine a +{0}: {1}	+{0}’de bitti: {1}
+Schluss bei {0} mV: {1}	stopped at {0} mV: {1}	arrêt à {0} mV : {1}	fin en {0} mV: {1}	fine a {0} mV: {1}	{0} mV’de bitti: {1}
+bei {0} mV wurde die Karte langsamer	the card got slower at {0} mV	la carte a ralenti à {0} mV	a {0} mV la tarjeta fue más lenta	a {0} mV la scheda ha rallentato	{0} mV’de kart yavaşladı
+Takt stieg im Test nicht mit (Leistungs- oder Spannungsgrenze)	the clock did not rise in the test (power or voltage limit)	la fréquence n’a pas suivi (limite de puissance ou de tension)	la frecuencia no subió en la prueba (límite de potencia o voltaje)	la frequenza non è salita nel test (limite di potenza o tensione)	testte hız artmadı (güç ya da voltaj sınırı)
+Takt stieg im Test nicht mit, deshalb nicht prüfbar	the clock did not rise in the test, so it cannot be checked	la fréquence n’a pas suivi, donc non vérifiable	la frecuencia no subió en la prueba, no se puede comprobar	la frequenza non è salita nel test, quindi non verificabile	testte hız artmadı, bu yüzden denetlenemez
+Takt stieg im Test nicht mit	the clock did not rise in the test	la fréquence n’a pas suivi dans le test	la frecuencia no subió en la prueba	la frequenza non è salita nel test	testte hız artmadı
+mehr Takt machte die Karte nicht schneller	more clock did not make the card faster	plus de fréquence n’a pas accéléré la carte	más frecuencia no hizo la tarjeta más rápida	più frequenza non ha reso la scheda più veloce	daha yüksek hız kartı hızlandırmadı
+Speicher wurde langsamer (Fehlerkorrektur)	memory got slower (error correction)	la mémoire a ralenti (correction d’erreurs)	la memoria fue más lenta (corrección de errores)	la memoria ha rallentato (correzione errori)	bellek yavaşladı (hata düzeltme)
+wurde langsamer (Fehlerkorrektur)	got slower (error correction)	a ralenti (correction d’erreurs)	fue más lenta (corrección de errores)	ha rallentato (correzione errori)	yavaşladı (hata düzeltme)
+mehr als +{0} MHz sind nicht erlaubt	more than +{0} MHz is not allowed	plus de +{0} MHz n’est pas permis	no se permite más de +{0} MHz	non è consentito più di +{0} MHz	+{0} MHz’den fazlasına izin yok
+Der Speicher fiel im Dauertest durch	The memory failed the endurance test	La mémoire a échoué au test d’endurance	La memoria falló en la prueba larga	La memoria non ha superato il test prolungato	Bellek uzun testi geçemedi
+Kern: {0}. Speicher: {1}. Der Speicher fiel im Dauertest durch.	Core: {0}. Memory: {1}. The memory failed the endurance test.	Cœur : {0}. Mémoire : {1}. La mémoire a échoué au test d’endurance.	Núcleo: {0}. Memoria: {1}. La memoria falló en la prueba larga.	Core: {0}. Memoria: {1}. La memoria non ha superato il test prolungato.	Çekirdek: {0}. Bellek: {1}. Bellek uzun testi geçemedi.
+Kern: {0}. Speicher: {1}.	Core: {0}. Memory: {1}.	Cœur : {0}. Mémoire : {1}.	Núcleo: {0}. Memoria: {1}.	Core: {0}. Memoria: {1}.	Çekirdek: {0}. Bellek: {1}.
+Kern: {0}. Speicher: {1}	Core: {0}. Memory: {1}	Cœur : {0}. Mémoire : {1}	Núcleo: {0}. Memoria: {1}	Core: {0}. Memoria: {1}	Çekirdek: {0}. Bellek: {1}
+Es wurde nichts Sicheres zum Übertakten gefunden.	Nothing safe to overclock was found.	Rien de sûr à overclocker n’a été trouvé.	No se encontró nada seguro para el overclock.	Non è stato trovato nulla di sicuro per l’overclock.	Hız aşırtma için güvenli bir değer bulunamadı.
+Dauertest mit Kern +{0} und Speicher +{1} …	Endurance test with core +{0} and memory +{1} …	Test d’endurance avec cœur +{0} et mémoire +{1} …	Prueba larga con núcleo +{0} y memoria +{1} …	Test prolungato con core +{0} e memoria +{1} …	Çekirdek +{0} ve bellek +{1} ile uzun test …
+Dauertest mit {0} mV, +{1} MHz und Speicher +{2} MHz …	Endurance test with {0} mV, +{1} MHz and memory +{2} MHz …	Test d’endurance avec {0} mV, +{1} MHz et mémoire +{2} MHz …	Prueba larga con {0} mV, +{1} MHz y memoria +{2} MHz …	Test prolungato con {0} mV, +{1} MHz e memoria +{2} MHz …	{0} mV, +{1} MHz ve bellek +{2} MHz ile uzun test …
+Dauertest mit {0} mV …	Endurance test with {0} mV …	Test d’endurance avec {0} mV …	Prueba larga con {0} mV …	Test prolungato con {0} mV …	{0} mV ile uzun test …
+Im Dauertest gab es ein Problem ({0}). Alles steht wieder auf Normal, dein Profil ist weiter gespeichert.	There was a problem in the endurance test ({0}). Everything is back to normal, your profile is still saved.	Problème au test d’endurance ({0}). Tout est revenu à la normale, votre profil reste enregistré.	Hubo un problema en la prueba larga ({0}). Todo vuelve a estar normal, tu perfil sigue guardado.	Problema nel test prolungato ({0}). Tutto è tornato normale, il tuo profilo resta salvato.	Uzun testte sorun oldu ({0}). Her şey yeniden normal, profilin kayıtlı kaldı.
+Im Dauertest gab es ein Problem ({0}). Alles steht wieder auf Normal.	There was a problem in the endurance test ({0}). Everything is back to normal.	Problème au test d’endurance ({0}). Tout est revenu à la normale.	Hubo un problema en la prueba larga ({0}). Todo vuelve a estar normal.	Problema nel test prolungato ({0}). Tutto è tornato normale.	Uzun testte sorun oldu ({0}). Her şey yeniden normal.
+Im Dauertest war die Karte langsamer als normal. Alles steht wieder auf Normal.	In the endurance test the card was slower than normal. Everything is back to normal.	Au test d’endurance, la carte était plus lente que la normale. Tout est revenu à la normale.	En la prueba larga la tarjeta fue más lenta de lo normal. Todo vuelve a estar normal.	Nel test prolungato la scheda era più lenta del normale. Tutto è tornato normale.	Uzun testte kart normalden yavaştı. Her şey yeniden normal.
+Gefunden: Kern +{0} MHz, Speicher +{1} MHz.	Found: core +{0} MHz, memory +{1} MHz.	Trouvé : cœur +{0} MHz, mémoire +{1} MHz.	Encontrado: núcleo +{0} MHz, memoria +{1} MHz.	Trovato: core +{0} MHz, memoria +{1} MHz.	Bulundu: çekirdek +{0} MHz, bellek +{1} MHz.
+Gefunden, im Test gemessen:	Found, measured in the test:	Trouvé, mesuré pendant le test :	Encontrado, medido en la prueba:	Trovato, misurato nel test:	Bulundu, testte ölçüldü:
+Spannung {0} statt {1} mV	Voltage {0} instead of {1} mV	Tension {0} au lieu de {1} mV	Voltaje {0} en lugar de {1} mV	Tensione {0} invece di {1} mV	Voltaj {1} yerine {0} mV
+Verbrauch {0} statt {1} W	Power draw {0} instead of {1} W	Consommation {0} au lieu de {1} W	Consumo {0} en lugar de {1} W	Consumo {0} invece di {1} W	Tüketim {1} yerine {0} W
+Temperatur {0} statt {1} °C	Temperature {0} instead of {1} °C	Température {0} au lieu de {1} °C	Temperatura {0} en lugar de {1} °C	Temperatura {0} invece di {1} °C	Sıcaklık {1} yerine {0} °C
+Takt {0} statt {1} MHz	Clock {0} instead of {1} MHz	Fréquence {0} au lieu de {1} MHz	Frecuencia {0} en lugar de {1} MHz	Frequenza {0} invece di {1} MHz	Hız {1} yerine {0} MHz
+Rechenleistung {0} % von Normal	Compute performance {0} % of normal	Puissance de calcul {0} % de la normale	Rendimiento {0} % de lo normal	Prestazioni {0} % del normale	Hesap gücü normalin %{0}’i
+Grafikspeicher +{0} MHz, Durchsatz {1} % von Normal	Graphics memory +{0} MHz, throughput {1} % of normal	Mémoire graphique +{0} MHz, débit {1} % de la normale	Memoria gráfica +{0} MHz, caudal {1} % de lo normal	Memoria grafica +{0} MHz, throughput {1} % del normale	Grafik belleği +{0} MHz, aktarım normalin %{1}’i
+Die Suche endete: {0}.	The search ended: {0}.	Fin de la recherche : {0}.	La búsqueda terminó: {0}.	La ricerca è finita: {0}.	Arama bitti: {0}.
+Schon dein Undervolting-Profil machte im Test Probleme ({0}). Alles steht auf Normal. Suche das Undervolting am besten neu.	Your undervolting profile itself caused problems in the test ({0}). Everything is on normal. It is best to search for the undervolting again.	Votre profil d’undervolting posait déjà problème au test ({0}). Tout est sur normal. Mieux vaut refaire la recherche.	Tu perfil de undervolting ya dio problemas en la prueba ({0}). Todo está en normal. Mejor busca el undervolting de nuevo.	Già il tuo profilo di undervolting ha dato problemi nel test ({0}). Tutto è su normale. Meglio cercare di nuovo l’undervolting.	Undervolting profilin testte zaten sorun çıkardı ({0}). Her şey normalde. Undervolting’i yeniden aramak en iyisi.
+Mehr als dein Profil ist nicht sicher drin ({0}). Alles steht auf Normal, dein Profil ist weiter gespeichert.	More than your profile is not safely possible ({0}). Everything is on normal, your profile is still saved.	Impossible de dépasser votre profil en sécurité ({0}). Tout est sur normal, votre profil reste enregistré.	No hay margen seguro por encima de tu perfil ({0}). Todo está en normal, tu perfil sigue guardado.	Oltre il tuo profilo non è sicuro ({0}). Tutto è su normale, il tuo profilo resta salvato.	Profilinden fazlası güvenle mümkün değil ({0}). Her şey normalde, profilin kayıtlı kaldı.
+Die Spannung ließ sich unter Last nicht messen. Es wird nichts verstellt.	The voltage could not be measured under load. Nothing is changed.	La tension n’a pas pu être mesurée en charge. Rien n’est modifié.	No se pudo medir el voltaje bajo carga. No se cambia nada.	Non è stato possibile misurare la tensione sotto carico. Non si cambia nulla.	Voltaj yük altında ölçülemedi. Hiçbir şey değiştirilmiyor.
+Es wurde keine sichere niedrigere Spannung gefunden ({0}). Alles steht auf Normal.	No safe lower voltage was found ({0}). Everything is on normal.	Aucune tension plus basse sûre n’a été trouvée ({0}). Tout est sur normal.	No se encontró un voltaje más bajo seguro ({0}). Todo está en normal.	Non è stata trovata una tensione più bassa sicura ({0}). Tutto è su normale.	Güvenli daha düşük voltaj bulunamadı ({0}). Her şey normalde.
+Der 3D-Test geht mit diesem Grafiktreiber nicht.	The 3D test does not work with this graphics driver.	Le test 3D ne marche pas avec ce pilote graphique.	La prueba 3D no funciona con este controlador gráfico.	Il test 3D non funziona con questo driver grafico.	3D testi bu grafik sürücüsüyle çalışmıyor.
+Der 3D-Test ist abgestürzt. Diese Werte sind vermutlich zu scharf, nimm weniger Takt oder etwas mehr Spannung.	The 3D test crashed. These values are probably too aggressive, use less clock or a little more voltage.	Le test 3D a planté. Ces valeurs sont sans doute trop fortes, prenez moins de fréquence ou un peu plus de tension.	La prueba 3D falló. Los valores son probablemente demasiado altos, usa menos frecuencia o algo más de voltaje.	Il test 3D è andato in crash. Questi valori sono probabilmente troppo spinti, usa meno frequenza o un po’ più tensione.	3D testi çöktü. Bu değerler muhtemelen fazla zorlayıcı, daha düşük hız ya da biraz daha voltaj kullan.
+Rechentest: {0} (Fehler {1})	Compute test: {0} (error {1})	Test de calcul : {0} (erreur {1})	Prueba de cálculo: {0} (error {1})	Test di calcolo: {0} (errore {1})	Hesap testi: {0} (hata {1})
+Rechentest: Die Karte wurde in OpenCL nicht gefunden.	Compute test: the card was not found in OpenCL.	Test de calcul : la carte n’a pas été trouvée dans OpenCL.	Prueba de cálculo: la tarjeta no se encontró en OpenCL.	Test di calcolo: la scheda non è stata trovata in OpenCL.	Hesap testi: Kart OpenCL’de bulunamadı.
+OpenCL nicht verfügbar	OpenCL not available	OpenCL indisponible	OpenCL no disponible	OpenCL non disponibile	OpenCL kullanılamıyor
+Der NVIDIA-Treiber antwortet nicht.	The NVIDIA driver does not respond.	Le pilote NVIDIA ne répond pas.	El controlador de NVIDIA no responde.	Il driver NVIDIA non risponde.	NVIDIA sürücüsü yanıt vermiyor.
+Kein NVIDIA-Treiber gefunden. Das Programm geht nur mit NVIDIA-Karten.	No NVIDIA driver found. This only works with NVIDIA cards.	Aucun pilote NVIDIA trouvé. Cela ne marche qu’avec les cartes NVIDIA.	No se encontró controlador de NVIDIA. Solo funciona con tarjetas NVIDIA.	Nessun driver NVIDIA trovato. Funziona solo con schede NVIDIA.	NVIDIA sürücüsü bulunamadı. Bu yalnızca NVIDIA kartlarla çalışır.
+Kein NVIDIA-Treiber gefunden.	No NVIDIA driver found.	Aucun pilote NVIDIA trouvé.	No se encontró controlador de NVIDIA.	Nessun driver NVIDIA trovato.	NVIDIA sürücüsü bulunamadı.
+Keine NVIDIA-Karte gefunden.	No NVIDIA card found.	Aucune carte NVIDIA trouvée.	No se encontró tarjeta NVIDIA.	Nessuna scheda NVIDIA trovata.	NVIDIA kart bulunamadı.
+Karte öffnen: {0}	Opening the card: {0}	Ouverture de la carte : {0}	Abrir la tarjeta: {0}	Apertura scheda: {0}	Kart açılıyor: {0}
+Taktversatz lesen: {0}	Reading the clock offset: {0}	Lecture du décalage : {0}	Leer el desfase: {0}	Lettura offset: {0}	Hız farkı okunuyor: {0}
+Kerntakt setzen: {0}	Setting the core clock: {0}	Réglage du cœur : {0}	Fijar núcleo: {0}	Impostazione core: {0}	Çekirdek hızı ayarı: {0}
+Speichertakt setzen: {0}	Setting the memory clock: {0}	Réglage de la mémoire : {0}	Fijar memoria: {0}	Impostazione memoria: {0}	Bellek hızı ayarı: {0}
+Leistungsgrenze setzen: {0}	Setting the power limit: {0}	Réglage de la limite de puissance : {0}	Fijar límite de potencia: {0}	Impostazione limite di potenza: {0}	Güç sınırı ayarı: {0}
+Administrator-Rechte fehlen.	Administrator rights are missing.	Droits administrateur manquants.	Faltan derechos de administrador.	Mancano i diritti di amministratore.	Yönetici hakları eksik.
+Diese Karte oder dieser Treiber unterstützt das nicht.	This card or driver does not support it.	Cette carte ou ce pilote ne le permet pas.	Esta tarjeta o este controlador no lo admite.	Questa scheda o questo driver non lo supporta.	Bu kart ya da sürücü bunu desteklemiyor.
+Die Karte hat sich aufgehängt, bitte den PC neu starten.	The card has hung, please restart the PC.	La carte s’est figée, redémarrez le PC.	La tarjeta se ha colgado, reinicia el PC.	La scheda si è bloccata, riavvia il PC.	Kart takıldı, lütfen PC’yi yeniden başlat.
+NVIDIA-Fehler {0}.	NVIDIA error {0}.	Erreur NVIDIA {0}.	Error de NVIDIA {0}.	Errore NVIDIA {0}.	NVIDIA hatası {0}.
+Der Treiber hat die Werte nicht übernommen (jetzt Kern {0}, Speicher {1}, {2} W).	The driver did not accept the values (now core {0}, memory {1}, {2} W).	Le pilote n’a pas accepté les valeurs (actuellement cœur {0}, mémoire {1}, {2} W).	El controlador no aceptó los valores (ahora núcleo {0}, memoria {1}, {2} W).	Il driver non ha accettato i valori (ora core {0}, memoria {1}, {2} W).	Sürücü değerleri kabul etmedi (şimdi çekirdek {0}, bellek {1}, {2} W).
+Frist ungültig.	Invalid time limit.	Délai non valide.	Plazo no válido.	Scadenza non valida.	Süre geçersiz.
+Die Zeit war schon abgelaufen.	The time had already run out.	Le temps était déjà écoulé.	El tiempo ya se había agotado.	Il tempo era già scaduto.	Süre zaten dolmuştu.
+Erst Werte ausprobieren und behalten.	Try values and keep them first.	Essayez et gardez d’abord des valeurs.	Primero prueba y conserva los valores.	Prima prova e mantieni i valori.	Önce değerleri dene ve koru.
+Zurücksetzen ging nicht. Ein PC-Neustart stellt alles auf Normal.	Resetting failed. A PC restart sets everything to normal.	Réinitialisation impossible. Un redémarrage remet tout à la normale.	No se pudo restablecer. Reiniciar el PC lo deja todo normal.	Ripristino non riuscito. Un riavvio riporta tutto a normale.	Sıfırlanamadı. PC’yi yeniden başlatmak her şeyi normale döndürür.
+Unbekannter Befehl.	Unknown command.	Commande inconnue.	Orden desconocida.	Comando sconosciuto.	Bilinmeyen komut.
+Dieser Treiber gibt die Spannungskurve nicht heraus.	This driver does not provide the voltage curve.	Ce pilote ne fournit pas la courbe de tension.	Este controlador no ofrece la curva de voltaje.	Questo driver non fornisce la curva di tensione.	Bu sürücü voltaj eğrisini vermiyor.
+Undervolting braucht ein 64-Bit-Windows.	Undervolting needs a 64-bit Windows.	L’undervolting nécessite un Windows 64 bits.	El undervolting necesita Windows de 64 bits.	L’undervolting richiede Windows a 64 bit.	Undervolting için 64 bit Windows gerekir.
+Die Karte wurde für die Spannungskurve nicht gefunden.	The card was not found for the voltage curve.	La carte n’a pas été trouvée pour la courbe de tension.	No se encontró la tarjeta para la curva de voltaje.	Scheda non trovata per la curva di tensione.	Voltaj eğrisi için kart bulunamadı.
+Diese Karte oder dieser Treiber gibt die Spannungskurve nicht heraus.	This card or driver does not provide the voltage curve.	Cette carte ou ce pilote ne fournit pas la courbe de tension.	Esta tarjeta o este controlador no ofrece la curva de voltaje.	Questa scheda o questo driver non fornisce la curva di tensione.	Bu kart ya da sürücü voltaj eğrisini vermiyor.
+Die Spannungskurve sieht bei dieser Karte anders aus als erwartet. Zur Sicherheit wird sie nicht verstellt.	The voltage curve of this card looks different than expected. To be safe it is not changed.	La courbe de tension de cette carte est différente de celle attendue. Par sécurité, elle n’est pas modifiée.	La curva de voltaje de esta tarjeta es distinta de lo esperado. Por seguridad no se cambia.	La curva di tensione di questa scheda è diversa dal previsto. Per sicurezza non viene modificata.	Bu kartın voltaj eğrisi beklenenden farklı. Güvenlik için değiştirilmiyor.
+Spannungskurve lesen: {0}	Reading the voltage curve: {0}	Lecture de la courbe de tension : {0}	Leer la curva de voltaje: {0}	Lettura curva di tensione: {0}	Voltaj eğrisi okunuyor: {0}
+Spannungskurve setzen: {0}	Setting the voltage curve: {0}	Réglage de la courbe de tension : {0}	Fijar la curva de voltaje: {0}	Impostazione curva di tensione: {0}	Voltaj eğrisi ayarı: {0}
+Der Treiber hat die Spannungskurve nicht übernommen.	The driver did not accept the voltage curve.	Le pilote n’a pas accepté la courbe de tension.	El controlador no aceptó la curva de voltaje.	Il driver non ha accettato la curva di tensione.	Sürücü voltaj eğrisini kabul etmedi.
+Undervolting-Werte außerhalb der Grenzen.	Undervolting values outside the limits.	Valeurs d’undervolting hors limites.	Valores de undervolting fuera de los límites.	Valori di undervolting fuori dai limiti.	Undervolting değerleri sınır dışında.
+Diesen Spannungspunkt gibt es bei dieser Karte nicht.	This voltage point does not exist on this card.	Ce point de tension n’existe pas sur cette carte.	Ese punto de voltaje no existe en esta tarjeta.	Questo punto di tensione non esiste su questa scheda.	Bu voltaj noktası bu kartta yok.
+Undervolting-Werte passen nicht zur Kurve dieser Karte.	The undervolting values do not fit the curve of this card.	Les valeurs d’undervolting ne correspondent pas à la courbe de cette carte.	Los valores de undervolting no encajan con la curva de esta tarjeta.	I valori di undervolting non corrispondono alla curva di questa scheda.	Undervolting değerleri bu kartın eğrisine uymuyor.
+# Textbericht
+WERTE VOM SPIELEN	GAMING VALUES	VALEURS DE LA PARTIE	VALORES DE LA PARTIDA	VALORI DELLA PARTITA	OYUN DEĞERLERİ
+{0} bis {1} Uhr	{0} to {1}	{0} à {1}	{0} a {1}	{0} – {1}	{0} – {1}
+(Spiel läuft noch)	(game still running)	(jeu encore en cours)	(el juego sigue en marcha)	(gioco ancora in corso)	(oyun hâlâ çalışıyor)
+Uhrzeit {0}	Time {0}	Heure {0}	Hora {0}	Ora {0}	Saat {0}
+{0}, davon {1} im Spiel gemessen	{0}, of which {1} measured in game	{0}, dont {1} mesurés en jeu	{0}, de ellos {1} medidos en el juego	{0}, di cui {1} misurati nel gioco	{0}, bunun {1} süresi oyunda ölçüldü
+{0} Std. {1} Min.	{0} h {1} min	{0} h {1} min	{0} h {1} min	{0} h {1} min	{0} sa {1} dk
+{0} Min. {1} Sek.	{0} min {1} s	{0} min {1} s	{0} min {1} s	{0} min {1} s	{0} dk {1} sn
+{0} Sek.	{0} s	{0} s	{0} s	{0} s	{0} sn
+GPU-Treiber	GPU driver	Pilote GPU	Controlador GPU	Driver GPU	GPU sürücüsü
+Treiber	Driver	Pilote	Controlador	Driver	Sürücü
+Bildschirm	Screen	Écran	Pantalla	Schermo	Ekran
+nicht lesbar	not readable	illisible	no legible	non leggibile	okunamıyor
+(am Ende: {0})	(at the end: {0})	(à la fin : {0})	(al final: {0})	(alla fine: {0})	(sonunda: {0})
+BILDER PRO SEKUNDE	FRAMES PER SECOND	IMAGES PAR SECONDE	IMÁGENES POR SEGUNDO	FOTOGRAMMI AL SECONDO	SANİYEDEKİ KARE
+Im Spiel	In game	En jeu	En el juego	Nel gioco	Oyunda
+Ganze Zeit	Whole time	Durée totale	Todo el tiempo	Tutto il tempo	Tüm süre
+Schlechteste Sekunde	Worst second	Pire seconde	Peor segundo	Secondo peggiore	En kötü saniye
+Beste Sekunde	Best second	Meilleure seconde	Mejor segundo	Secondo migliore	En iyi saniye
+Längstes Bild	Longest frame	Image la plus longue	Imagen más larga	Fotogramma più lungo	En uzun kare
+Ruckler über 50 ms	Stutters over 50 ms	Saccades > 50 ms	Tirones de más de 50 ms	Scatti oltre 50 ms	50 ms üstü takılma
+Low-Werte: Rechenweg wie MSI Afterburner	Low values: calculated like MSI Afterburner	Valeurs low : calcul comme MSI Afterburner	Valores low: cálculo como MSI Afterburner	Valori low: calcolo come MSI Afterburner	Low değerleri: MSI Afterburner gibi hesaplanır
+Im Spiel = ohne Laden und Menüs ({0} weggelassen).	In game = without loading and menus ({0} left out).	En jeu = sans chargements ni menus ({0} exclus).	En el juego = sin cargas ni menús ({0} omitidos).	Nel gioco = senza caricamenti e menu ({0} esclusi).	Oyunda = yükleme ve menüler hariç ({0} çıkarıldı).
+Das ist geschätzt: aus FPS und Auslastung der Grafikkarte.	This is estimated from FPS and graphics card load.	Estimé à partir des FPS et de la charge de la carte graphique.	Es una estimación a partir de los FPS y la carga de la tarjeta gráfica.	È una stima da FPS e carico della scheda grafica.	Bu, FPS ve ekran kartı yükünden tahmin edildi.
+WAS HAT GEBREMST	WHAT WAS THE LIMIT	CE QUI A LIMITÉ	QUÉ LIMITÓ	COSA HA LIMITATO	DARBOĞAZ NEYDİ
+FPS-Grenze	FPS limit	Limite FPS	Límite de FPS	Limite FPS	FPS sınırı
+{0} % der Zeit bei etwa {1} FPS	{0} % of the time at about {1} FPS	{0} % du temps à environ {1} FPS	{0} % del tiempo a unos {1} FPS	{0} % del tempo a circa {1} FPS	sürenin %{0} kadarı yaklaşık {1} FPS
+{0} % der Zeit	{0} % of the time	{0} % du temps	{0} % del tiempo	{0} % del tempo	sürenin %{0} kadarı
+Erkannt an den gleichbleibenden FPS (Limit, V-Sync oder G-Sync).	Recognized by the constant FPS (limit, V-Sync or G-Sync).	Reconnu aux FPS constants (limite, V-Sync ou G-Sync).	Reconocido por los FPS constantes (límite, V-Sync o G-Sync).	Riconosciuto dagli FPS costanti (limite, V-Sync o G-Sync).	Sabit FPS’ten anlaşıldı (sınır, V-Sync ya da G-Sync).
+Geschätzt aus der Rechenzeit der Grafikkarte je Bild.	Estimated from the GPU time per frame.	Estimé d’après le temps GPU par image.	Estimado a partir del tiempo de GPU por imagen.	Stimato dal tempo GPU per fotogramma.	Kare başına GPU süresinden tahmin edildi.
+Für dieses Spiel gab es dazu keine Messwerte.	There were no readings for this game.	Pas de mesures pour ce jeu.	No hubo mediciones para este juego.	Per questo gioco non c’erano misure.	Bu oyun için ölçüm yoktu.
+KÜHLUNG DER GRAFIKKARTE (unter Last)	GRAPHICS CARD COOLING (under load)	REFROIDISSEMENT GPU (en charge)	REFRIGERACIÓN DE LA GPU (con carga)	RAFFREDDAMENTO GPU (sotto carico)	EKRAN KARTI SOĞUTMASI (yük altında)
+Hotspot über Kern	Hotspot above core	Hotspot vs cœur	Hotspot sobre núcleo	Hotspot sopra core	Hotspot farkı
+{0} °C bei {1} W	{0} °C at {1} W	{0} °C à {1} W	{0} °C a {1} W	{0} °C a {1} W	{1} W’ta {0} °C
+Abstand je 100 W	Difference per 100 W	Écart par 100 W	Diferencia por 100 W	Differenza per 100 W	100 W başına fark
+HARDWARE (ganze Zeit)	HARDWARE (whole time)	MATÉRIEL (durée totale)	HARDWARE (todo el tiempo)	HARDWARE (tutto il tempo)	DONANIM (tüm süre)
+WEITERE GPU-TEMPERATUREN	MORE GPU TEMPERATURES	AUTRES TEMPÉRATURES GPU	MÁS TEMPERATURAS DE GPU	ALTRE TEMPERATURE GPU	DİĞER GPU SICAKLIKLARI
+Grafikkarte {0}	Graphics card: {0}	Carte graphique : {0}	Tarjeta gráfica: {0}	Scheda grafica: {0}	Ekran kartı: {0}
+Prozessor {0}	Processor: {0}	Processeur : {0}	Procesador: {0}	Processore: {0}	İşlemci: {0}
+M.2 {0}	M.2 {0}	M.2 {0}	M.2 {0}	M.2 {0}	M.2 {0}
+Speicherchip max	memory chip max	puce mémoire max	chip memoria máx	chip memoria max	bellek yongası maks
+Speicher Temp.	memory temp.	temp. mémoire	temp. memoria	temp. memoria	bellek sıcaklığı
+Speicher Takt	memory clock	fréq. mémoire	frec. memoria	freq. memoria	bellek hızı
+stärkster Kern	busiest core	cœur max	núcleo máx	core max	en yüklü çekirdek
+Takt eingestellt	set clock	fréq. réglée	frec. fijada	freq. impostata	ayarlı hız
+Takt genutzt	effective clock	fréq. effective	frec. efectiva	freq. effettiva	etkin hız
+Verlorene Pakete	Lost packets	Paquets perdus	Paquetes perdidos	Pacchetti persi	Kayıp paket
+{0}: bis {1} °C, das ist warm (Hinweis ab {2} °C)	{0}: up to {1} °C, that is warm (notice from {2} °C)	{0} : jusqu’à {1} °C, c’est chaud (alerte dès {2} °C)	{0}: hasta {1} °C, es caliente (aviso desde {2} °C)	{0}: fino a {1} °C, è caldo (avviso da {2} °C)	{0}: {1} °C’ye kadar, bu sıcak (uyarı {2} °C’den itibaren)
+STROM AM GRAFIKKARTEN-KABEL (gerechnet, nicht gemessen)	CURRENT ON THE GPU CABLE (calculated, not measured)	COURANT SUR LE CÂBLE GPU (calculé, non mesuré)	CORRIENTE EN EL CABLE DE LA GPU (calculada, no medida)	CORRENTE SUL CAVO GPU (calcolata, non misurata)	EKRAN KARTI KABLO AKIMI (hesaplandı, ölçülmedi)
+Höchstens {0} W, bei 12 V rund {1} A, je Ader {2} A bei gleicher Verteilung.	At most {0} W, about {1} A at 12 V, {2} A per wire if evenly shared.	Au plus {0} W, soit environ {1} A à 12 V, {2} A par fil si réparti également.	Como máximo {0} W, unos {1} A a 12 V, {2} A por hilo con reparto igual.	Al massimo {0} W, circa {1} A a 12 V, {2} A per filo se distribuiti ugualmente.	En fazla {0} W, 12 V’ta yaklaşık {1} A, eşit dağılımda tel başına {2} A.
+Ob eine einzelne Ader mehr trägt, kann diese Rechnung nicht zeigen.	This calculation cannot show whether a single wire carries more.	Ce calcul ne montre pas si un fil en porte davantage.	Este cálculo no muestra si un solo hilo lleva más.	Questo calcolo non può mostrare se un singolo filo porta di più.	Bu hesap, tek bir telin daha fazla taşıyıp taşımadığını gösteremez.
+AUFFÄLLIG	NOTABLE	À NOTER	LLAMATIVO	DA NOTARE	DİKKAT ÇEKEN
+Keine Temperatur war zu hoch.	No temperature was too high.	Aucune température trop élevée.	Ninguna temperatura fue demasiado alta.	Nessuna temperatura era troppo alta.	Hiçbir sıcaklık çok yüksek değildi.
+Ping: Die Testadresse {0} hat nicht geantwortet.	Ping: the test address {0} did not respond.	Ping : l’adresse de test {0} n’a pas répondu.	Ping: la dirección de prueba {0} no respondió.	Ping: l’indirizzo di prova {0} non ha risposto.	Ping: Test adresi {0} yanıt vermedi.
+Über das Spiel sagt das nichts.	This says nothing about the game.	Cela ne dit rien sur le jeu.	Eso no dice nada sobre el juego.	Questo non dice nulla sul gioco.	Bu, oyun hakkında bir şey söylemez.
+Die Grafikkarte war im Schnitt zu {0} % ausgelastet.	The graphics card load averaged {0} %.	La carte graphique était chargée à {0} % en moyenne.	La tarjeta gráfica estuvo cargada al {0} % de promedio.	La scheda grafica era carica in media al {0} %.	Ekran kartı ortalama %{0} yüklüydü.
+Die Grafikkarte war voll ausgelastet, sie bestimmt die FPS.	The graphics card was fully loaded, it determines the FPS.	La carte graphique était à fond, c’est elle qui fixe les FPS.	La tarjeta gráfica iba al máximo, ella determina los FPS.	La scheda grafica era al massimo, è lei a determinare gli FPS.	Ekran kartı tam yüklüydü, FPS’i o belirliyor.
+Gebremst hat eher eine FPS-Grenze, der Bildschirm (V-Sync) oder der Prozessor.	The limit was rather an FPS cap, the screen (V-Sync) or the processor.	La limite venait plutôt d’un plafond FPS, de l’écran (V-Sync) ou du processeur.	El límite fue más bien un tope de FPS, la pantalla (V-Sync) o el procesador.	A limitare è stato piuttosto un tetto FPS, lo schermo (V-Sync) o il processore.	Darboğaz daha çok FPS sınırı, ekran (V-Sync) ya da işlemciydi.
+RUCKLER ÜBER 50 MS (im Spiel)	STUTTERS OVER 50 MS (in game)	SACCADES > 50 MS (en jeu)	TIRONES DE MÁS DE 50 MS (en el juego)	SCATTI OLTRE 50 MS (nel gioco)	50 MS ÜSTÜ TAKILMALAR (oyunda)
+RUCKLER ÜBER 50 MS	STUTTERS OVER 50 MS	SACCADES > 50 MS	TIRONES DE MÁS DE 50 MS	SCATTI OLTRE 50 MS	50 MS ÜSTÜ TAKILMALAR
+Keine.	None.	Aucune.	Ninguno.	Nessuno.	Yok.
+Die 20 längsten von {0}:	The 20 longest of {0}:	Les 20 plus longues sur {0} :	Los 20 más largos de {0}:	I 20 più lunghi di {0}:	{0} içinden en uzun 20:
+Dahinter steht, was gleichzeitig auffiel (geschätzt).	Next to it is what was noticeable at the same time (estimated).	À côté : ce qui a été remarqué en même temps (estimation).	Al lado, lo que llamó la atención a la vez (estimado).	Accanto c’è ciò che si è notato nello stesso momento (stima).	Yanında aynı anda dikkat çeken şey yazar (tahmin).
+VERLAUF JE MINUTE (Schnitt, ganze Zeit)	COURSE PER MINUTE (average, whole time)	ÉVOLUTION PAR MINUTE (moyenne, durée totale)	EVOLUCIÓN POR MINUTO (promedio, todo el tiempo)	ANDAMENTO AL MINUTO (media, tutto il tempo)	DAKİKA BAŞINA SEYİR (ortalama, tüm süre)
+Zeit	Time	Heure	Hora	Ora	Saat
+Ruckler	Stutter	Saccade	Tirón	Scatto	Takılma
+RAM GB	RAM GB	RAM Go	RAM GB	RAM GB	RAM GB
+keine Messwerte	no readings	pas de mesures	sin mediciones	nessuna misura	ölçüm yok
+Grafikspeicher fast voll	graphics memory almost full	mémoire graphique presque pleine	memoria gráfica casi llena	memoria grafica quasi piena	grafik belleği neredeyse dolu
+RAM fast voll	RAM almost full	RAM presque pleine	RAM casi llena	RAM quasi piena	RAM neredeyse dolu
+Spiel lädt von der M.2 nach	game loading from the M.2	le jeu charge depuis le M.2	el juego carga desde la M.2	il gioco carica dalla M.2	oyun M.2’den yüklüyor
+ein Prozessorkern voll ausgelastet	one processor core fully loaded	un cœur du processeur à fond	un núcleo del procesador al máximo	un core del processore al massimo	bir işlemci çekirdeği tam yüklü
+Takt der Grafikkarte eingebrochen	graphics card clock dropped	fréquence de la carte graphique en chute	cayó la frecuencia de la tarjeta gráfica	frequenza della scheda grafica crollata	ekran kartı hızı düştü
+Grafikkarte musste warten	graphics card had to wait	la carte graphique a dû attendre	la tarjeta gráfica tuvo que esperar	la scheda grafica ha dovuto attendere	ekran kartı beklemek zorunda kaldı
+nicht erkennbar	not recognizable	non identifiable	no reconocible	non riconoscibile	belirlenemedi
+# Auswertungsseite
+{0} FPS im Schnitt, 1 % Low {1}, {2} Ruckler über 50 ms ({3} je 10 Minuten).	{0} FPS on average, 1 % low {1}, {2} stutters over 50 ms ({3} per 10 minutes).	{0} FPS en moyenne, 1 % low {1}, {2} saccades de plus de 50 ms ({3} par 10 minutes).	{0} FPS de promedio, 1 % low {1}, {2} tirones de más de 50 ms ({3} cada 10 minutos).	{0} FPS in media, 1 % low {1}, {2} scatti oltre 50 ms ({3} ogni 10 minuti).	Ortalama {0} FPS, %1 low {1}, 50 ms üstü {2} takılma (10 dakikada {3}).
+Läuft flüssig	Runs smoothly	Fluide	Va fluido	Gira fluido	Akıcı çalışıyor
+Ruckelt spürbar	Noticeable stutter	Saccades sensibles	Tirones notables	Scatti evidenti	Belirgin takılma
+Meist flüssig, mit Rucklern	Mostly smooth, with stutters	Plutôt fluide, avec des saccades	Casi siempre fluido, con tirones	Per lo più fluido, con scatti	Çoğunlukla akıcı, takılmalar var
+Die langsamsten Bilder liegen weit unter dem Schnitt.	The slowest frames are far below the average.	Les images les plus lentes sont bien en dessous de la moyenne.	Las imágenes más lentas quedan muy por debajo del promedio.	I fotogrammi più lenti sono molto sotto la media.	En yavaş kareler ortalamanın çok altında.
+FPS stehen fest bei etwa {0}	FPS locked at about {0}	FPS fixés à environ {0}	FPS fijos en torno a {0}	FPS fissi a circa {0}	FPS yaklaşık {0}’de sabit
+{0} % der Zeit. Das sieht nach einer FPS-Grenze oder dem Bildschirm (V-Sync, G-Sync) aus. Deine Hardware hat noch Luft, mehr FPS gibt es nur mit einer höheren Grenze.	{0} % of the time. This looks like an FPS cap or the screen (V-Sync, G-Sync). Your hardware has headroom; more FPS needs a higher cap.	{0} % du temps. Cela ressemble à une limite FPS ou à l’écran (V-Sync, G-Sync). Votre matériel a de la marge ; pour plus de FPS, il faut une limite plus haute.	{0} % del tiempo. Parece un límite de FPS o la pantalla (V-Sync, G-Sync). Tu hardware tiene margen; para más FPS hace falta un límite más alto.	{0} % del tempo. Sembra un limite FPS o lo schermo (V-Sync, G-Sync). Il tuo hardware ha margine; per più FPS serve un limite più alto.	Sürenin %{0} kadarı. Bu bir FPS sınırı ya da ekran (V-Sync, G-Sync) gibi görünüyor. Donanımının payı var; daha çok FPS için sınır yükseltilmeli.
+Die Grafikkarte bestimmt die FPS	The graphics card determines the FPS	La carte graphique fixe les FPS	La tarjeta gráfica determina los FPS	La scheda grafica determina gli FPS	FPS’i ekran kartı belirliyor
+Sie war {0} % der Zeit der Engpass.	It was the bottleneck {0} % of the time.	Elle a été le facteur limitant {0} % du temps.	Fue el cuello de botella el {0} % del tiempo.	È stata il collo di bottiglia per il {0} % del tempo.	Sürenin %{0} kadarında darboğaz oydu.
+Mehr FPS bringen niedrigere Details, DLSS oder FSR.	Lower details, DLSS or FSR give more FPS.	Des détails réduits, le DLSS ou le FSR donnent plus de FPS.	Bajar detalles, DLSS o FSR dan más FPS.	Dettagli più bassi, DLSS o FSR danno più FPS.	Daha düşük ayrıntı, DLSS ya da FSR daha çok FPS verir.
+CPU oder FPS-Grenze bremst	CPU or FPS cap is the limit	Le CPU ou la limite FPS freine	Limita la CPU o el tope de FPS	Limita la CPU o il tetto FPS	CPU ya da FPS sınırı frenliyor
+Die Grafikkarte war nur {0} % der Zeit der Engpass.	The graphics card was the bottleneck only {0} % of the time.	La carte graphique n’a limité que {0} % du temps.	La tarjeta gráfica solo limitó el {0} % del tiempo.	La scheda grafica ha limitato solo per il {0} % del tempo.	Ekran kartı sürenin yalnızca %{0} kadarında darboğazdı.
+Weniger Auflösung bringt hier kaum etwas.	A lower resolution hardly helps here.	Baisser la résolution n’apporte presque rien ici.	Bajar la resolución apenas ayuda aquí.	Ridurre la risoluzione qui serve a poco.	Çözünürlüğü düşürmek burada pek işe yaramaz.
+Mal Grafikkarte, mal CPU	Sometimes graphics card, sometimes CPU	Tantôt la carte graphique, tantôt le CPU	A veces la gráfica, a veces la CPU	A volte scheda grafica, a volte CPU	Bazen ekran kartı, bazen CPU
+Die Grafikkarte war {0} % der Zeit der Engpass.	The graphics card was the bottleneck {0} % of the time.	La carte graphique a limité {0} % du temps.	La tarjeta gráfica limitó el {0} % del tiempo.	La scheda grafica ha limitato per il {0} % del tempo.	Ekran kartı sürenin %{0} kadarında darboğazdı.
+Häufigste Auffälligkeit bei Rucklern	Most frequent finding during stutters	Constat le plus fréquent lors des saccades	Lo más frecuente durante los tirones	Rilievo più frequente durante gli scatti	Takılmalarda en sık görülen
+{0} ({1} von {2}). Geschätzt, die Sensoren melden nur etwa einmal je Sekunde.	{0} ({1} of {2}). Estimated; the sensors report only about once per second.	{0} ({1} sur {2}). Estimation, les capteurs ne répondent qu’environ une fois par seconde.	{0} ({1} de {2}). Estimado; los sensores informan solo una vez por segundo.	{0} ({1} su {2}). Stima, i sensori rispondono solo circa una volta al secondo.	{0} ({1}/{2}). Tahmin; sensörler yalnızca saniyede yaklaşık bir kez bildirir.
+Temperaturen in Ordnung	Temperatures fine	Températures correctes	Temperaturas correctas	Temperature a posto	Sıcaklıklar iyi
+Kein Wert lag über seiner Warngrenze.	No value was above its warning limit.	Aucune valeur n’a dépassé son seuil d’alerte.	Ningún valor superó su límite de aviso.	Nessun valore ha superato la soglia di avviso.	Hiçbir değer uyarı sınırını aşmadı.
+Zu warm geworden	Got too warm	Trop chaud	Demasiado calor	Troppo caldo	Fazla ısındı
+Grafikspeicher war fast voll	Graphics memory was almost full	La mémoire graphique était presque pleine	La memoria gráfica estuvo casi llena	La memoria grafica era quasi piena	Grafik belleği neredeyse doluydu
+Bis {0} % belegt.	Up to {0} % used.	Jusqu’à {0} % utilisés.	Hasta el {0} % ocupado.	Fino al {0} % occupato.	%{0}’e kadar dolu.
+Niedrigere Texturen helfen gegen Ruckler.	Lower textures help against stutter.	Des textures réduites aident contre les saccades.	Texturas más bajas ayudan contra los tirones.	Texture più basse aiutano contro gli scatti.	Daha düşük dokular takılmaya karşı yardımcı olur.
+RAM war fast voll	RAM was almost full	La RAM était presque pleine	La RAM estuvo casi llena	La RAM era quasi piena	RAM neredeyse doluydu
+Andere Programme vor dem Spielen schließen.	Close other programs before playing.	Fermez les autres programmes avant de jouer.	Cierra otros programas antes de jugar.	Chiudi gli altri programmi prima di giocare.	Oynamadan önce diğer programları kapat.
+Der Hotspot lag unter Last {0} °C über dem Kern, bei {1} W.	Under load the hotspot was {0} °C above the core, at {1} W.	En charge, le hotspot était {0} °C au-dessus du cœur, à {1} W.	Con carga, el hotspot estuvo {0} °C por encima del núcleo, a {1} W.	Sotto carico l’hotspot era {0} °C sopra il core, a {1} W.	Yük altında hotspot, {1} W’ta çekirdekten {0} °C daha sıcaktı.
+Das sind {0} °C je 100 W.	That is {0} °C per 100 W.	Soit {0} °C par 100 W.	Son {0} °C por cada 100 W.	Sono {0} °C ogni 100 W.	Bu, 100 W başına {0} °C demektir.
+Kühlungs-Check sammelt noch	Cooling check still collecting	Contrôle du refroidissement en cours de collecte	La comprobación de refrigeración aún recopila	Il controllo del raffreddamento raccoglie ancora dati	Soğutma denetimi hâlâ veri topluyor
+Ab der sechsten Runde gibt es einen Vergleich mit deinen ersten fünf (bisher {0}).	From the sixth round on there is a comparison with your first five (so far {0}).	Dès la sixième partie, comparaison avec vos cinq premières (jusqu’ici {0}).	Desde la sexta ronda habrá comparación con las cinco primeras (hasta ahora {0}).	Dalla sesta partita ci sarà un confronto con le prime cinque (finora {0}).	Altıncı turdan itibaren ilk beşinle karşılaştırma yapılır (şimdiye kadar {0}).
+Hotspot-Abstand ist gewachsen	Hotspot gap has grown	L’écart du hotspot a augmenté	La diferencia del hotspot ha crecido	Lo scarto dell’hotspot è cresciuto	Hotspot farkı büyüdü
+In den ersten fünf Runden waren es {0}.	In the first five rounds it was {0}.	Lors des cinq premières parties, c’était {0}.	En las cinco primeras rondas fueron {0}.	Nelle prime cinque partite erano {0}.	İlk beş turda {0} idi.
+Bleibt das so, leitet die Wärmeleitpaste vielleicht schlechter.	If this stays, the thermal paste may be conducting worse.	Si cela persiste, la pâte thermique conduit peut-être moins bien.	Si sigue así, quizá la pasta térmica conduce peor.	Se resta così, forse la pasta termica conduce peggio.	Böyle kalırsa termal macun daha kötü iletiyor olabilir.
+Kühlung unverändert	Cooling unchanged	Refroidissement inchangé	Refrigeración sin cambios	Raffreddamento invariato	Soğutma değişmedi
+Strom am Grafikkarten-Kabel (gerechnet)	Current on the GPU cable (calculated)	Courant sur le câble GPU (calculé)	Corriente en el cable de la GPU (calculada)	Corrente sul cavo GPU (calcolata)	Ekran kartı kablo akımı (hesaplanan)
+Höchstens {0} W, das sind bei 12 V rund {1} A oder {2} A je Ader, wenn sich alles gleich verteilt.	At most {0} W, that is about {1} A at 12 V or {2} A per wire if evenly shared.	Au plus {0} W, soit environ {1} A à 12 V ou {2} A par fil si tout est réparti également.	Como máximo {0} W, unos {1} A a 12 V o {2} A por hilo si se reparte por igual.	Al massimo {0} W, cioè circa {1} A a 12 V o {2} A per filo se distribuiti ugualmente.	En fazla {0} W; bu, 12 V’ta yaklaşık {1} A ya da eşit dağılırsa tel başına {2} A demektir.
+Ein kleiner Teil kommt über den Steckplatz.	A small part comes through the slot.	Une petite partie passe par le port PCIe.	Una pequeña parte llega por la ranura.	Una piccola parte arriva dallo slot.	Küçük bir kısmı yuvadan gelir.
+Ob eine einzelne Ader mehr trägt, wurde nicht gemessen.	Whether a single wire carries more was not measured.	On n’a pas mesuré si un fil en porte davantage.	No se midió si un solo hilo lleva más.	Non è stato misurato se un singolo filo porta di più.	Tek bir telin daha fazla taşıyıp taşımadığı ölçülmedi.
+Ping nicht messbar	Ping not measurable	Ping non mesurable	Ping no medible	Ping non misurabile	Ping ölçülemiyor
+Die Testadresse {0} hat nicht geantwortet.	The test address {0} did not respond.	L’adresse de test {0} n’a pas répondu.	La dirección de prueba {0} no respondió.	L’indirizzo di prova {0} non ha risposto.	Test adresi {0} yanıt vermedi.
+Eine andere Adresse geht unter Allgemein.	You can set another address under General.	Une autre adresse se règle sous Général.	Puedes poner otra dirección en General.	Un altro indirizzo si imposta in Generale.	Başka bir adres Genel altında ayarlanabilir.
+Kurz gesagt	In short	En bref	En resumen	In breve	Kısaca
+Verlauf der Runde	Course of the round	Déroulement de la partie	Desarrollo de la ronda	Andamento della partita	Turun seyri
+Ganze Runde	Whole round	Partie entière	Ronda completa	Tutta la partita	Tüm tur
+Bereich mit gedrückter Maustaste ziehen, um hineinzuzoomen.	Drag across an area with the mouse button held to zoom in.	Faites glisser en maintenant le bouton pour zoomer.	Arrastra con el botón pulsado para ampliar una zona.	Trascina con il tasto premuto per ingrandire un’area.	Yakınlaştırmak için fare tuşu basılıyken bir alan sürükle.
+Vergleich mit früheren Runden	Comparison with earlier rounds	Comparaison avec les parties précédentes	Comparación con rondas anteriores	Confronto con partite precedenti	Önceki turlarla karşılaştırma
+Kühlung über die Zeit	Cooling over time	Refroidissement dans le temps	Refrigeración a lo largo del tiempo	Raffreddamento nel tempo	Zaman içinde soğutma
+Alle Werte	All values	Toutes les valeurs	Todos los valores	Tutti i valori	Tüm değerler
+{0} bis {1} Uhr, {2} gemessen	{0} to {1}, {2} measured	{0} à {1}, {2} mesurés	de {0} a {1}, {2} medidos	dalle {0} alle {1}, {2} misurati	{0} – {1}, {2} ölçüldü
+(davon {0} Laden und Menüs, nicht mitgezählt)	({0} of it loading and menus, not counted)	(dont {0} de chargements et menus, non comptés)	({0} de cargas y menús, no contados)	(di cui {0} caricamenti e menu, non contati)	({0} yükleme ve menü, sayılmadı)
+FPS im Schnitt	FPS on average	FPS en moyenne	FPS de promedio	FPS in media	Ortalama FPS
+Längstes Bild je Sekunde	Longest frame per second	Image la plus longue par seconde	Imagen más larga por segundo	Fotogramma più lungo al secondo	Saniyedeki en uzun kare
+Stärkster CPU-Kern	Busiest CPU core	Cœur CPU le plus chargé	Núcleo CPU más cargado	Core CPU più carico	En yüklü CPU çekirdeği
+Grafikspeicher	Graphics memory	Mémoire graphique	Memoria gráfica	Memoria grafica	Grafik belleği
+Verlauf. Zahlen stehen unten in der Tabelle.	Course. The numbers are in the table below.	Évolution. Les chiffres sont dans le tableau ci-dessous.	Evolución. Las cifras están abajo en la tabla.	Andamento. I numeri sono nella tabella sotto.	Seyir. Sayılar aşağıdaki tabloda.
+Spitzen über 300 ms sind oben abgeschnitten	Peaks over 300 ms are cut off at the top	Les pics au-delà de 300 ms sont coupés en haut	Los picos de más de 300 ms están cortados arriba	I picchi oltre 300 ms sono tagliati in alto	300 ms üstü tepeler yukarıdan kesildi
+Laden oder Menü	Loading or menu	Chargement ou menu	Carga o menú	Caricamento o menu	Yükleme ya da menü
+{0} weiterer lag in Ladezeiten oder Menüs und zählt nicht mit.	{0} more was during loading or menus and does not count.	{0} autre pendant les chargements ou menus, non comptée.	{0} más fue en cargas o menús y no cuenta.	{0} altro durante caricamenti o menu, non conta.	{0} tane daha yükleme ya da menülerdeydi ve sayılmıyor.
+{0} weitere lagen in Ladezeiten oder Menüs und zählen nicht mit.	{0} more were during loading or menus and do not count.	{0} autres pendant les chargements ou menus, non comptées.	{0} más fueron en cargas o menús y no cuentan.	{0} altri durante caricamenti o menu, non contano.	{0} tane daha yükleme ya da menülerdeydi ve sayılmıyor.
+Keine. Sauber.	None. Clean.	Aucune. Impeccable.	Ninguno. Perfecto.	Nessuno. Perfetto.	Yok. Tertemiz.
+Was dabei auffiel	What was noticeable	Ce qui a été remarqué	Qué llamó la atención	Cosa si è notato	Dikkat çeken
+Anzahl	Count	Nombre	Cantidad	Numero	Sayı
+Längster	Longest	La plus longue	El más largo	Il più lungo	En uzunu
+Alle Ruckler mit Uhrzeit	All stutters with time	Toutes les saccades avec l’heure	Todos los tirones con hora	Tutti gli scatti con orario	Saatleriyle tüm takılmalar
+Auffällig	Notable	Remarqué	Llamativo	Notato	Dikkat çeken
+Geschätzt: Die Sensoren melden nur etwa einmal je Sekunde. Es zeigt, was gleichzeitig auffiel, nicht sicher die Ursache.	Estimated: the sensors report only about once per second. It shows what was noticeable at the same time, not necessarily the cause.	Estimation : les capteurs ne répondent qu’environ une fois par seconde. On voit ce qui a été remarqué en même temps, pas forcément la cause.	Estimado: los sensores informan solo una vez por segundo. Muestra lo que ocurrió a la vez, no necesariamente la causa.	Stima: i sensori rispondono solo circa una volta al secondo. Mostra ciò che si è notato nello stesso momento, non per forza la causa.	Tahmin: Sensörler saniyede yaklaşık bir kez bildirir. Aynı anda dikkat çekeni gösterir, kesin neden değildir.
+Vergleich der Runden, Zahlen in der Tabelle	Comparison of rounds, numbers in the table	Comparaison des parties, chiffres dans le tableau	Comparación de rondas, cifras en la tabla	Confronto delle partite, numeri nella tabella	Turların karşılaştırması, sayılar tabloda
+Das ist die erste Runde in diesem Spiel. Ab der nächsten steht hier der Vergleich.	This is the first round in this game. The comparison appears here from the next one on.	C’est la première partie de ce jeu. La comparaison apparaîtra dès la prochaine.	Es la primera ronda de este juego. La comparación aparecerá desde la próxima.	È la prima partita in questo gioco. Il confronto apparirà dalla prossima.	Bu oyundaki ilk tur. Karşılaştırma bir sonrakinden itibaren burada görünür.
+im Vergleich	compared	en comparaison	en comparación	a confronto	karşılaştırması
+Runden	Rounds	Parties	Rondas	Partite	Turlar
+* Laden und Menüs sind eingerechnet, diese Runden sind nur grob vergleichbar.	* Loading and menus are included, these rounds are only roughly comparable.	* Chargements et menus compris, ces parties ne sont comparables qu’en gros.	* Incluye cargas y menús, estas rondas solo son comparables a grandes rasgos.	* Caricamenti e menu inclusi, queste partite sono confrontabili solo a grandi linee.	* Yükleme ve menüler dahil, bu turlar yalnızca kabaca karşılaştırılabilir.
+¹ Alter Rechenweg für 1 % Low (vor Version 3.3.1). Nicht mit den neuen Werten vergleichbar, darum fehlt er in Kurve und Schnitt.	¹ Old method for 1 % low (before version 3.3.1). Not comparable with the new values, so it is missing from the curve and average.	¹ Ancien calcul du 1 % low (avant la version 3.3.1). Non comparable, donc absent de la courbe et de la moyenne.	¹ Cálculo antiguo del 1 % low (antes de la versión 3.3.1). No es comparable, por eso falta en la curva y el promedio.	¹ Vecchio calcolo dell’1 % low (prima della versione 3.3.1). Non confrontabile, quindi manca nella curva e nella media.	¹ %1 low için eski hesap (3.3.1 öncesi). Yeni değerlerle karşılaştırılamaz, bu yüzden eğride ve ortalamada yok.
+Noch keine Werte. Dafür braucht es den Hotspot und mindestens 30 Sekunden unter Last.	No values yet. This needs the hotspot and at least 30 seconds under load.	Pas encore de valeurs. Il faut le hotspot et au moins 30 secondes en charge.	Aún sin valores. Hace falta el hotspot y al menos 30 segundos con carga.	Ancora nessun valore. Servono l’hotspot e almeno 30 secondi sotto carico.	Henüz değer yok. Bunun için hotspot ve en az 30 saniye yük gerekir.
+Abstand zwischen Hotspot und Kern, umgerechnet auf 100 W, aus allen Spielen. Steigt die Linie über Wochen, leitet die Wärmeleitpaste vielleicht schlechter.	Gap between hotspot and core, converted to 100 W, from all games. If the line rises over weeks, the thermal paste may be conducting worse.	Écart entre hotspot et cœur, ramené à 100 W, tous jeux confondus. Si la ligne monte au fil des semaines, la pâte thermique conduit peut-être moins bien.	Diferencia entre hotspot y núcleo, convertida a 100 W, de todos los juegos. Si la línea sube durante semanas, quizá la pasta térmica conduce peor.	Scarto tra hotspot e core, riportato a 100 W, da tutti i giochi. Se la linea sale per settimane, forse la pasta termica conduce peggio.	Tüm oyunlardan, 100 W’a çevrilmiş hotspot–çekirdek farkı. Çizgi haftalarca yükselirse termal macun daha kötü iletiyor olabilir.
+°C je 100 W	°C per 100 W	°C par 100 W	°C por 100 W	°C ogni 100 W	100 W başına °C
+Als Tabelle	As a table	En tableau	Como tabla	Come tabella	Tablo olarak
+Hardware, ganze Zeit	Hardware, whole time	Matériel, durée totale	Hardware, todo el tiempo	Hardware, tutto il tempo	Donanım, tüm süre
+Verlauf als Tabelle (alle {0} Sekunden)	Course as a table (every {0} seconds)	Évolution en tableau (toutes les {0} secondes)	Evolución en tabla (cada {0} segundos)	Andamento in tabella (ogni {0} secondi)	Tablo olarak seyir (her {0} saniye)
+# Setup
+Version {0}	Version {0}	Version {0}	Versión {0}	Versione {0}	Sürüm {0}
+Bitte einen vollständigen Pfad angeben, zum Beispiel C:\Program Files\FPS-Overlay.	Please enter a full path, for example C:\Program Files\FPS-Overlay.	Indiquez un chemin complet, par exemple C:\Program Files\FPS-Overlay.	Indica una ruta completa, por ejemplo C:\Program Files\FPS-Overlay.	Indica un percorso completo, ad esempio C:\Program Files\FPS-Overlay.	Lütfen tam yol gir, örneğin C:\Program Files\FPS-Overlay.
+Das Laufwerk {0} ist nicht da oder keine feste Platte.	Drive {0} is missing or not a fixed disk.	Le disque {0} est absent ou n’est pas un disque fixe.	La unidad {0} no existe o no es un disco fijo.	L’unità {0} non c’è o non è un disco fisso.	{0} sürücüsü yok ya da sabit disk değil.
+Bitte nicht in den Windows-Ordner installieren.	Please do not install into the Windows folder.	N’installez pas dans le dossier Windows.	No instales en la carpeta de Windows.	Non installare nella cartella di Windows.	Lütfen Windows klasörüne kurma.
+Der Ordner {0} ist nicht geschützt: Jedes Programm könnte dort Dateien austauschen. Bitte C:\Program Files wählen.	The folder {0} is not protected: any program could replace files there. Please choose C:\Program Files.	Le dossier {0} n’est pas protégé : n’importe quel programme pourrait y remplacer des fichiers. Choisissez C:\Program Files.	La carpeta {0} no está protegida: cualquier programa podría cambiar archivos allí. Elige C:\Program Files.	La cartella {0} non è protetta: qualsiasi programma potrebbe sostituire i file. Scegli C:\Program Files.	{0} klasörü korumalı değil: Her program oradaki dosyaları değiştirebilir. Lütfen C:\Program Files seç.
+Dieser Ordner ist eine Verknüpfung. Bitte einen anderen wählen.	This folder is a link. Please choose another one.	Ce dossier est un lien. Choisissez-en un autre.	Esta carpeta es un enlace. Elige otra.	Questa cartella è un collegamento. Scegline un’altra.	Bu klasör bir bağlantı. Lütfen başka birini seç.
+In diesem Ordner liegen schon andere Dateien. Bitte einen anderen wählen.	This folder already contains other files. Please choose another one.	Ce dossier contient déjà d’autres fichiers. Choisissez-en un autre.	Esta carpeta ya contiene otros archivos. Elige otra.	Questa cartella contiene già altri file. Scegline un’altra.	Bu klasörde zaten başka dosyalar var. Lütfen başka birini seç.
+Dieser Pfad geht nicht: {0}	This path does not work: {0}	Ce chemin ne convient pas : {0}	Esta ruta no funciona: {0}	Questo percorso non va bene: {0}	Bu yol kullanılamıyor: {0}
+FPS-Overlay läuft noch und ließ sich nicht beenden.	FPS-Overlay is still running and could not be closed.	FPS-Overlay tourne encore et n’a pas pu être fermé.	FPS-Overlay sigue abierto y no se pudo cerrar.	FPS-Overlay è ancora aperto e non si è potuto chiudere.	FPS-Overlay hâlâ çalışıyor ve kapatılamadı.
+Der Messdienst ließ sich nicht eintragen (Code {0}).	The measuring service could not be registered (code {0}).	Le service de mesure n’a pas pu être enregistré (code {0}).	No se pudo registrar el servicio de medición (código {0}).	Non è stato possibile registrare il servizio di misura (codice {0}).	Ölçüm hizmeti kaydedilemedi (kod {0}).
+Der Messdienst ließ sich nicht entfernen (Code {0}).	The measuring service could not be removed (code {0}).	Le service de mesure n’a pas pu être supprimé (code {0}).	No se pudo quitar el servicio de medición (código {0}).	Non è stato possibile rimuovere il servizio di misura (codice {0}).	Ölçüm hizmeti kaldırılamadı (kod {0}).
+Laufendes FPS-Overlay beenden	Closing FPS-Overlay	Fermeture de FPS-Overlay	Cerrando FPS-Overlay	Chiusura di FPS-Overlay	FPS-Overlay kapatılıyor
+Dateien kopieren	Copying files	Copie des fichiers	Copiando archivos	Copia dei file	Dosyalar kopyalanıyor
+Der Ordner Dienst ist eine Verknüpfung.	The folder Dienst is a link.	Le dossier Dienst est un lien.	La carpeta Dienst es un enlace.	La cartella Dienst è un collegamento.	Dienst klasörü bir bağlantı.
+Messdienst einrichten	Setting up the measuring service	Configuration du service de mesure	Configurando el servicio de medición	Configurazione del servizio di misura	Ölçüm hizmeti kuruluyor
+Verknüpfungen anlegen	Creating shortcuts	Création des raccourcis	Creando accesos directos	Creazione dei collegamenti	Kısayollar oluşturuluyor
+In Windows eintragen	Registering in Windows	Enregistrement dans Windows	Registrando en Windows	Registrazione in Windows	Windows’a kaydediliyor
+Aufräumen	Cleaning up	Nettoyage	Limpiando	Pulizia	Temizleniyor
+Die Treiber-Datei ist beschädigt.	The driver file is damaged.	Le fichier du pilote est endommagé.	El archivo del controlador está dañado.	Il file del driver è danneggiato.	Sürücü dosyası bozuk.
+Sensor-Treiber PawnIO installieren	Installing the PawnIO sensor driver	Installation du pilote PawnIO	Instalando el controlador PawnIO	Installazione del driver PawnIO	PawnIO sensör sürücüsü kuruluyor
+Das Treiber-Setup antwortet nicht.	The driver setup does not respond.	L’installation du pilote ne répond pas.	El instalador del controlador no responde.	Il setup del driver non risponde.	Sürücü kurulumu yanıt vermiyor.
+Bitte den PC einmal neu starten, damit der Sensor-Treiber läuft.	Please restart the PC once so that the sensor driver works.	Redémarrez le PC une fois pour que le pilote de capteurs fonctionne.	Reinicia el PC una vez para que funcione el controlador de sensores.	Riavvia il PC una volta perché il driver sensori funzioni.	Sensör sürücüsünün çalışması için PC’yi bir kez yeniden başlat.
+Der Sensor-Treiber ist auch installiert.	The sensor driver is installed too.	Le pilote de capteurs est aussi installé.	El controlador de sensores también está instalado.	Anche il driver sensori è installato.	Sensör sürücüsü de kuruldu.
+Der Sensor-Treiber ließ sich nicht installieren ({0}).	The sensor driver could not be installed ({0}).	Le pilote de capteurs n’a pas pu être installé ({0}).	No se pudo instalar el controlador de sensores ({0}).	Non è stato possibile installare il driver sensori ({0}).	Sensör sürücüsü kurulamadı ({0}).
+FPS-Overlay beenden	Closing FPS-Overlay	Fermeture de FPS-Overlay	Cerrando FPS-Overlay	Chiusura di FPS-Overlay	FPS-Overlay kapatılıyor
+Messdienst entfernen	Removing the measuring service	Suppression du service de mesure	Quitando el servicio de medición	Rimozione del servizio di misura	Ölçüm hizmeti kaldırılıyor
+Dateien löschen	Deleting files	Suppression des fichiers	Eliminando archivos	Eliminazione dei file	Dosyalar siliniyor
+Einträge in Windows löschen	Deleting entries in Windows	Suppression des entrées Windows	Eliminando entradas de Windows	Eliminazione delle voci di Windows	Windows kayıtları siliniyor
+Verknüpfungen löschen	Deleting shortcuts	Suppression des raccourcis	Eliminando accesos directos	Eliminazione dei collegamenti	Kısayollar siliniyor
+Schließen	Close	Fermer	Cerrar	Chiudi	Kapat
+FPS-Overlay aktualisieren	Update FPS-Overlay	Mettre à jour FPS-Overlay	Actualizar FPS-Overlay	Aggiorna FPS-Overlay	FPS-Overlay’i güncelle
+FPS-Overlay installieren	Install FPS-Overlay	Installer FPS-Overlay	Instalar FPS-Overlay	Installa FPS-Overlay	FPS-Overlay’i kur
+Eine ältere Version wird ersetzt. Deine Einstellungen bleiben erhalten.	An older version will be replaced. Your settings are kept.	Une version plus ancienne sera remplacée. Vos réglages sont conservés.	Se sustituye una versión anterior. Tus ajustes se conservan.	Una versione precedente viene sostituita. Le tue impostazioni restano.	Eski bir sürümün yerine geçer. Ayarların korunur.
+Zeigt FPS, Temperaturen, Takt und Auslastung im Spiel. Greift nicht in Spiele ein und braucht kein Internet.	Shows FPS, temperatures, clock and load in games. Does not interfere with games and needs no internet.	Affiche FPS, températures, fréquence et charge en jeu. N’intervient pas dans les jeux et n’a pas besoin d’Internet.	Muestra FPS, temperaturas, frecuencia y carga en el juego. No interfiere en los juegos y no necesita Internet.	Mostra FPS, temperature, frequenza e carico nel gioco. Non interviene nei giochi e non richiede Internet.	Oyunda FPS, sıcaklık, hız ve yükü gösterir. Oyunlara müdahale etmez ve internet gerektirmez.
+In welchen Ordner soll FPS-Overlay?	Which folder should FPS-Overlay go into?	Dans quel dossier installer FPS-Overlay ?	¿En qué carpeta instalar FPS-Overlay?	In quale cartella installare FPS-Overlay?	FPS-Overlay hangi klasöre kurulsun?
+Läuft still neben der Uhr. Später im Programm änderbar.	Runs quietly next to the clock. Can be changed later.	Tourne discrètement près de l’horloge. Modifiable plus tard.	Funciona en silencio junto al reloj. Se puede cambiar después.	Resta silenzioso accanto all’orologio. Modificabile dopo.	Saatin yanında sessizce çalışır. Sonra değiştirilebilir.
+Symbol auf dem Desktop	Icon on the desktop	Icône sur le bureau	Icono en el escritorio	Icona sul desktop	Masaüstünde simge
+Sensor-Treiber mitinstallieren	Install sensor driver too	Installer aussi le pilote de capteurs	Instalar también el controlador de sensores	Installa anche il driver sensori	Sensör sürücüsünü de kur
+PawnIO, für CPU-Temperatur, Volt und Lüfter.	PawnIO, for CPU temperature, voltage and fans.	PawnIO, pour température CPU, tension et ventilateurs.	PawnIO, para temperatura de CPU, voltaje y ventiladores.	PawnIO, per temperatura CPU, tensione e ventole.	PawnIO; CPU sıcaklığı, voltaj ve fanlar için.
+Das Setup richtet auch einen kleinen Messdienst ein, der die Sensoren liest. Die Anzeige selbst läuft ohne Administratorrechte.	The setup also installs a small measuring service that reads the sensors. The overlay itself runs without administrator rights.	Le setup installe aussi un petit service de mesure qui lit les capteurs. L’affichage tourne sans droits administrateur.	El instalador también crea un pequeño servicio que lee los sensores. El indicador funciona sin derechos de administrador.	Il setup installa anche un piccolo servizio che legge i sensori. L’overlay gira senza diritti di amministratore.	Kurulum, sensörleri okuyan küçük bir hizmet de kurar. Göstergenin kendisi yönetici hakkı olmadan çalışır.
+Aktualisieren	Update	Mettre à jour	Actualizar	Aggiorna	Güncelle
+Installieren	Install	Installer	Instalar	Installa	Kur
+FPS-Overlay entfernen	Remove FPS-Overlay	Supprimer FPS-Overlay	Quitar FPS-Overlay	Rimuovi FPS-Overlay	FPS-Overlay’i kaldır
+Das Programm und sein Messdienst werden von diesem PC gelöscht.	The program and its measuring service will be deleted from this PC.	Le programme et son service de mesure seront supprimés de ce PC.	El programa y su servicio se eliminarán de este PC.	Il programma e il suo servizio verranno eliminati da questo PC.	Program ve ölçüm hizmeti bu PC’den silinecek.
+Der Sensor-Treiber PawnIO bleibt, weil ihn auch andere Programme nutzen können.	The PawnIO sensor driver stays because other programs may use it.	Le pilote PawnIO reste, car d’autres programmes peuvent l’utiliser.	El controlador PawnIO se queda porque otros programas pueden usarlo.	Il driver PawnIO resta, perché altri programmi possono usarlo.	PawnIO sürücüsü kalır, çünkü başka programlar da kullanabilir.
+Auch meine Einstellungen löschen	Delete my settings too	Supprimer aussi mes réglages	Eliminar también mis ajustes	Elimina anche le mie impostazioni	Ayarlarımı da sil
+Profile, Farben und Tasten.	Profiles, colors and hotkeys.	Profils, couleurs et raccourcis.	Perfiles, colores y teclas.	Profili, colori e tasti.	Profiller, renkler ve kısayollar.
+Wird entfernt	Removing	Suppression	Quitando	Rimozione	Kaldırılıyor
+Wird installiert	Installing	Installation	Instalando	Installazione	Kuruluyor
+Einen Moment bitte.	One moment please.	Un instant.	Un momento, por favor.	Un momento, per favore.	Lütfen bir dakika.
+FPS-Overlay ist entfernt	FPS-Overlay is removed	FPS-Overlay est supprimé	FPS-Overlay se ha quitado	FPS-Overlay è stato rimosso	FPS-Overlay kaldırıldı
+Programm und Einstellungen sind gelöscht.	Program and settings are deleted.	Programme et réglages supprimés.	Programa y ajustes eliminados.	Programma e impostazioni eliminati.	Program ve ayarlar silindi.
+Deine Einstellungen sind noch da, falls du es wieder installierst.	Your settings are still there in case you install it again.	Vos réglages sont conservés si vous le réinstallez.	Tus ajustes siguen ahí por si lo reinstalas.	Le tue impostazioni restano, se lo reinstalli.	Yeniden kurarsan diye ayarların hâlâ duruyor.
+FPS-Overlay ist installiert. Du findest es neben der Uhr und im Startmenü.	FPS-Overlay is installed. You find it next to the clock and in the start menu.	FPS-Overlay est installé. Il se trouve près de l’horloge et dans le menu Démarrer.	FPS-Overlay está instalado. Lo encuentras junto al reloj y en el menú Inicio.	FPS-Overlay è installato. Lo trovi accanto all’orologio e nel menu Start.	FPS-Overlay kuruldu. Saatin yanında ve Başlat menüsünde bulursun.
+Ohne Sensor-Treiber fehlen CPU-Temperatur, Volt und Lüfter.	Without the sensor driver, CPU temperature, voltage and fans are missing.	Sans le pilote de capteurs, la température CPU, la tension et les ventilateurs manquent.	Sin el controlador de sensores faltan temperatura de CPU, voltaje y ventiladores.	Senza il driver sensori mancano temperatura CPU, tensione e ventole.	Sensör sürücüsü olmadan CPU sıcaklığı, voltaj ve fanlar eksik kalır.
+FPS-Overlay jetzt öffnen	Open FPS-Overlay now	Ouvrir FPS-Overlay maintenant	Abrir FPS-Overlay ahora	Apri FPS-Overlay ora	FPS-Overlay’i şimdi aç
+Fertigstellen	Finish	Terminer	Finalizar	Fine	Bitir
+Das hat nicht geklappt	That did not work	Cela n’a pas marché	No ha funcionado	Non ha funzionato	Olmadı
+Protokoll: {0}	Log: {0}	Journal : {0}	Registro: {0}	Registro: {0}	Günlük: {0}
+Das Setup läuft schon.	The setup is already running.	Le setup est déjà en cours.	El instalador ya está abierto.	Il setup è già in esecuzione.	Kurulum zaten çalışıyor.
+FPS-Overlay ist nicht installiert.	FPS-Overlay is not installed.	FPS-Overlay n’est pas installé.	FPS-Overlay no está instalado.	FPS-Overlay non è installato.	FPS-Overlay kurulu değil.
+(wärmster Riegel)	(warmest module)	(barrette la plus chaude)	(módulo más caliente)	(modulo più caldo)	(en sıcak modül)
+Windows-Start ging nicht: {0}	Windows start failed: {0}	Échec au démarrage de Windows : {0}	Falló el inicio con Windows: {0}	Avvio con Windows non riuscito: {0}	Windows açılışı başarısız: {0}
+Grafikspeicher belegen	allocating graphics memory	allocation de la mémoire graphique	reservar memoria gráfica	allocazione memoria grafica	grafik belleği ayırma
+Pfeil links	Left arrow	Flèche gauche	Flecha izquierda	Freccia sinistra	Sol ok
+Pfeil rechts	Right arrow	Flèche droite	Flecha derecha	Freccia destra	Sağ ok
+Pfeil hoch	Up arrow	Flèche haut	Flecha arriba	Freccia su	Yukarı ok
+Pfeil runter	Down arrow	Flèche bas	Flecha abajo	Freccia giù	Aşağı ok
+gleich	same	identique	igual	uguale	aynı

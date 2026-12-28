@@ -1,0 +1,23 @@
+FPS-Overlay benutzt diese fremden Bausteine unveraendert (Ordner "Dienst"):
+
+PresentMon 2.6.1 (Intel Corporation), MIT-Lizenz, Quelltext: https://github.com/GameTechDev/PresentMon
+LibreHardwareMonitorLib 0.9.6, Mozilla Public License 2.0, Quelltext: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+RAMSPDToolkit-NDD 1.4.2 (Florian K.), Mozilla Public License 2.0, Quelltext: https://github.com/Blacktempel/RAMSPDToolkit
+DiskInfoToolkit 1.1.2 (Florian K.), Mozilla Public License 2.0, Quelltext: https://github.com/Blacktempel/DiskInfoToolkit
+BlackSharp.Core 1.0.7 (Florian K.), Mozilla Public License 2.0, Quelltext: https://github.com/Blacktempel/BlackSharp
+PawnIO 2.2.0 (namazso), GNU GPL 2.0 oder neuer mit Ausnahme, unveraendertes Setup des Herstellers, liegt im FPS-Overlay-Setup bei; Lizenz: PawnIO-Lizenz.txt, Quelltext: https://github.com/namazso/PawnIO, Download: https://github.com/namazso/PawnIO.Setup
+HidSharp 2.6.4 (Copyright 2010-2025 James F. Bellinger), Apache License 2.0, https://software.seekye.com/hidsharp
+System.* (Copyright Microsoft Corporation), MIT-Lizenz, https://dot.net
+
+Text der Mozilla Public License 2.0: https://mozilla.org/MPL/2.0/
+Text der Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+MIT-Lizenz (PresentMon: Copyright Intel Corporation; System.*: Copyright Microsoft Corporation):
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+NVIDIA-Modul fuer PawnIO (Nvidia.bin aus PawnIO.Modules 0.2.12, unveraendert): LGPL 2.1 oder neuer, Text in PawnIO-Module-Lizenz.txt, Quellcode https://github.com/namazso/PawnIO.Modules

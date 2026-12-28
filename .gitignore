@@ -1,0 +1,4 @@
+Zwischenstand/
+*.exe
+!Treiber/*.exe
+!Bausteine/*.exe
