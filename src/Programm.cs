@@ -16,8 +16,8 @@ using WF = System.Windows.Forms;
 [assembly: AssemblyTitle("FPS-Overlay")]
 [assembly: AssemblyProduct("FPS-Overlay")]
 [assembly: AssemblyDescription("Zeigt FPS und Hardware-Werte im Spiel")]
-[assembly: AssemblyVersion("3.4.0.0")]
-[assembly: AssemblyFileVersion("3.4.0.0")]
+[assembly: AssemblyVersion("3.5.0.0")]
+[assembly: AssemblyFileVersion("3.5.0.0")]
 [assembly: TargetFramework(".NETFramework,Version=v4.8", FrameworkDisplayName = ".NET Framework 4.8")]
 
 class Haupt {

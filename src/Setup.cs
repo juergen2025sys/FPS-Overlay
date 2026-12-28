@@ -26,7 +26,7 @@ using Microsoft.Win32;
 [assembly: System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8", FrameworkDisplayName = ".NET Framework 4.8")]
 
 static class Arbeit {
-    public const string Version = "3.4.0", Exe = "FPS-Overlay.exe", Weg = "FPS-Overlay-Entfernen.exe", Dienst = "FPS-Overlay-Dienst", Eigen = @"SOFTWARE\FPS-Overlay", Apps = @"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\FPS-Overlay", Lauf = @"SOFTWARE\Microsoft\Windows\CurrentVersion\Run";
+    public const string Version = "3.5.0", Exe = "FPS-Overlay.exe", Weg = "FPS-Overlay-Entfernen.exe", Dienst = "FPS-Overlay-Dienst", Eigen = @"SOFTWARE\FPS-Overlay", Apps = @"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\FPS-Overlay", Lauf = @"SOFTWARE\Microsoft\Windows\CurrentVersion\Run";
     static RegistryKey Basis() { return RegistryKey.OpenBaseKey(RegistryHive.LocalMachine, RegistryView.Registry64); }
     public static string Protokoll = Path.Combine(Path.GetTempPath(), "FPS-Overlay-Setup.log");
     static void Log(string t) { try { File.AppendAllText(Protokoll, DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss ") + t + "\r\n"); } catch (IOException) { } catch (UnauthorizedAccessException) { } }

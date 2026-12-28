@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/juergen2025sys/FPS-Overlay/releases/latest"><b>⬇ Download FPS-Overlay 3.4</b></a>
+  <a href="https://github.com/juergen2025sys/FPS-Overlay/releases/latest"><b>⬇ Download FPS-Overlay 3.5</b></a>
   &nbsp;·&nbsp; <a href="#why-this-tool-exists">Why</a>
   &nbsp;·&nbsp; <a href="#install">Install</a>
   &nbsp;·&nbsp; <a href="#questions-and-answers">Questions</a>
@@ -28,7 +28,7 @@ A few things bothered me about overlays, and they shaped this one:
 - **Explain what happened.** A number on the screen is gone after a second. That is why there is a report after each game: how smooth it was, when it stuttered and how warm the PC got.
 - **Leave the game alone.** The program does not hook into the game. It only reads what Windows and the hardware report.
 
-What began as a few numbers on the screen has grown into 52 designs, six languages, game profiles and a tuning page. It is a hobby project, it is free, and it is here because others may have the same problem.
+What began as a few numbers on the screen has grown into 52 designs, six languages, game profiles, sensor graphs and a tuning page. It is a hobby project, it is free, and it is here because others may have the same problem.
 
 ## What you get
 
@@ -66,6 +66,26 @@ It opens in your browser and stays on your PC. You get charts, stutters with a l
 </td>
 </tr>
 <tr>
+<td><a href="images/sensors.png"><img src="images/sensors.png" alt="Sensors page with a graph for every value"></a></td>
+<td>
+
+**Sensors with graphs** (new in 3.5)
+
+Every value with its own graph of the last 5 minutes. Point at a row to see min, average and max. You can write the values to a CSV file or save the page as a picture.
+
+</td>
+</tr>
+<tr>
+<td><a href="images/hardware.png"><img src="images/hardware.png" alt="Graphics card and processor pages"></a></td>
+<td>
+
+**Graphics card and processor in detail** (new in 3.5)
+
+Chip, memory, bus width, PCIe link, BIOS, driver, Resizable BAR, what limits the clock right now, code name, caches, motherboard and RAM modules. These pages only read, they change nothing.
+
+</td>
+</tr>
+<tr>
 <td><a href="images/gpu-tuning.png"><img src="images/gpu-tuning.png" alt="GPU tuning page"></a></td>
 <td>
 
@@ -94,7 +114,7 @@ The program follows the language of Windows. You can change it any time under **
 **Private:** no account, no telemetry, no update check.
 ## Install
 
-1. Download `FPS-Overlay-Setup-3.4.exe` from [Releases](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) and run it.
+1. Download `FPS-Overlay-Setup-3.5.exe` from [Releases](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) and run it.
 2. Set your game to **Borderless** or **Borderless window**. In true fullscreen no other window can be on top.
 3. Start FPS-Overlay **before** the game and pick a design under **Presets**.
 
@@ -145,17 +165,19 @@ All texts are in [`src/Sprachen.txt`](src/Sprachen.txt), one line per text, sepa
 | [PawnIO](https://github.com/namazso/PawnIO) 2.2.0, namazso | [GPL 2.0 or later](driver/PawnIO-Lizenz.txt) with [exception](licenses/PawnIO-notice-and-exception.txt) |
 | [PawnIO.Modules](https://github.com/namazso/PawnIO.Modules) 0.2.12 (`Nvidia.bin`), namazso | [LGPL 2.1 or later](driver/PawnIO-Module-Lizenz.txt) |
 | System.* libraries, Microsoft Corporation | MIT |
+| Chip names from [pci.ids](https://pci-ids.ucw.cz/), The PCI ID Project | BSD 3-Clause |
+| Processor code names from [libcpuid](https://github.com/anrieff/libcpuid), Veselin Georgiev | BSD 2-Clause |
 
-All parts are unmodified. The source code of PawnIO and PawnIO.Modules is attached to the [release](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) as `Third-party-sources-3.4.zip`. Copyright notices and the MIT text are in [LIZENZEN.txt](src/LIZENZEN.txt).
+All parts are unmodified, except the two name lists: they were shortened and converted into [`src/Chips.txt`](src/Chips.txt). The source code of PawnIO and PawnIO.Modules is attached to the [release](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) as `Third-party-sources-3.5.zip`. Copyright notices and the MIT and BSD texts are in [LIZENZEN.txt](src/LIZENZEN.txt).
 ---
 
 ## Deutsch
 
-FPS-Overlay zeigt FPS, Temperaturen, Takt, Leistung und Auslastung direkt im Spiel.
+FPS-Overlay zeigt FPS, Temperaturen, Takt, Leistung und Auslastung direkt im Spiel. Neu in 3.5: Sensoren mit Kurven und je eine Seite mit allen Angaben zu Grafikkarte und Prozessor.
 
 **Warum es das Tool gibt:** Mein bisheriges Overlay erschien auf meinem PC in Battlefield 6 nicht mehr. Ich wollte beim Spielen nur meine FPS und Temperaturen sehen: gut lesbar in 4K, durchsichtig, damit nichts vom Spiel verdeckt wird, und ohne erst lange ein Layout zu bauen. Daraus ist dieses Hobbyprojekt entstanden.
 
-1. `FPS-Overlay-Setup-3.4.exe` unter [Releases](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) laden und starten.
+1. `FPS-Overlay-Setup-3.5.exe` unter [Releases](https://github.com/juergen2025sys/FPS-Overlay/releases/latest) laden und starten.
 2. Das Spiel auf **Randlos** oder **Rahmenloses Fenster** stellen.
 3. FPS-Overlay **vor** dem Spiel starten und unter **Fertige Anzeigen** ein Design wählen.
 

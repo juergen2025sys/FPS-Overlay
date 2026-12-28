@@ -931,3 +931,80 @@ Pfeil rechts	Right arrow	Flèche droite	Flecha derecha	Freccia destra	Sağ ok
 Pfeil hoch	Up arrow	Flèche haut	Flecha arriba	Freccia su	Yukarı ok
 Pfeil runter	Down arrow	Flèche bas	Flecha abajo	Freccia giù	Aşağı ok
 gleich	same	identique	igual	uguale	aynı
+# 3.5: Sensoren, Grafikkarte, Prozessor
+Sensoren	Sensors	Capteurs	Sensores	Sensori	Sensörler
+Auslastung Speicher-Controller	Memory controller load	Charge du contrôleur mémoire	Carga del controlador de memoria	Carico controller memoria	Bellek denetleyicisi yükü
+Auslastung Video-Einheit	Video engine load	Charge du moteur vidéo	Carga del motor de vídeo	Carico motore video	Video birimi yükü
+Auslastung PCIe-Bus	PCIe bus load	Charge du bus PCIe	Carga del bus PCIe	Carico bus PCIe	PCIe veri yolu yükü
+Mitbenutzter Arbeitsspeicher	Shared system memory	Mémoire système partagée	Memoria del sistema compartida	Memoria di sistema condivisa	Paylaşılan sistem belleği
+VRAM Last	VRAM load	Charge VRAM	Carga VRAM	Carico VRAM	VRAM yükü
+Video	Video	Vidéo	Vídeo	Video	Video
+Kurven, Min, Schnitt und Max neu beginnen	Restart graphs, min, average and max	Recommencer courbes, min, moyenne et max	Reiniciar curvas, mín, promedio y máx	Ricomincia grafici, min, media e max	Grafikleri, min, ortalama ve maks değerleri yeniden başlat
+In Datei schreiben …	Log to file …	Écrire dans un fichier …	Registrar en archivo …	Scrivi su file …	Dosyaya yaz …
+Schreiben beenden	Stop logging	Arrêter l’écriture	Detener registro	Interrompi scrittura	Yazmayı durdur
+Bild speichern …	Save picture …	Enregistrer l’image …	Guardar imagen …	Salva immagine …	Resmi kaydet …
+Die Kurven zeigen die letzten 5 Minuten. Zeig auf eine Zeile für Min, Schnitt und Max.	The graphs show the last 5 minutes. Point at a row for min, average and max.	Les courbes montrent les 5 dernières minutes. Survolez une ligne pour voir min, moyenne et max.	Las curvas muestran los últimos 5 minutos. Señala una fila para ver mín, promedio y máx.	I grafici mostrano gli ultimi 5 minuti. Punta una riga per min, media e max.	Grafikler son 5 dakikayı gösterir. Min, ortalama ve maks için bir satırın üzerine gel.
+Schreibt jede Sekunde in {0}, solange dieses Fenster offen ist. Minimieren geht.	Writes to {0} every second while this window is open. Minimizing is fine.	Écrit chaque seconde dans {0} tant que cette fenêtre est ouverte. La réduire ne pose pas de problème.	Escribe cada segundo en {0} mientras esta ventana esté abierta. Se puede minimizar.	Scrive ogni secondo in {0} finché questa finestra è aperta. Si può ridurre a icona.	Bu pencere açık olduğu sürece her saniye {0} dosyasına yazar. Simge durumuna küçültebilirsin.
+Schalte oben ein, was du sehen willst.	Switch on what you want to see above.	Activez ci-dessus ce que vous voulez voir.	Activa arriba lo que quieras ver.	Attiva qui sopra ciò che vuoi vedere.	Görmek istediklerini yukarıdan aç.
+Noch keine Werte	No values yet	Pas encore de valeurs	Aún sin valores	Ancora nessun valore	Henüz değer yok
+Min: {0}	Min: {0}	Min : {0}	Mín: {0}	Min: {0}	Min: {0}
+Schnitt: {0}	Average: {0}	Moyenne : {0}	Promedio: {0}	Media: {0}	Ortalama: {0}
+Max: {0}	Max: {0}	Max : {0}	Máx: {0}	Max: {0}	Maks: {0}
+vor {0} Sekunden: {1}	{0} seconds ago: {1}	il y a {0} secondes : {1}	hace {0} segundos: {1}	{0} secondi fa: {1}	{0} saniye önce: {1}
+Kühlung	Cooling	Refroidissement	Refrigeración	Raffreddamento	Soğutma
+Was den Takt gerade begrenzt	What limits the clock right now	Ce qui limite la fréquence en ce moment	Qué limita la frecuencia ahora	Cosa limita ora la frequenza	Saat hızını şu an sınırlayan
+Meldet der NVIDIA-Treiber. Eine Grenze ist normal, die Karte taktet immer so hoch, wie es geht.	Reported by the NVIDIA driver. A limit is normal, the card always clocks as high as it can.	Indiqué par le pilote NVIDIA. Une limite est normale, la carte monte toujours aussi haut que possible.	Lo indica el controlador de NVIDIA. Un límite es normal, la tarjeta siempre sube todo lo que puede.	Lo segnala il driver NVIDIA. Un limite è normale, la scheda sale sempre il più possibile.	NVIDIA sürücüsü bildirir. Bir sınır olması normaldir, kart her zaman olabildiğince hızlı çalışır.
+Grenze der Karte	Board limit	Limite de la carte	Límite de la tarjeta	Limite della scheda	Kart sınırı
+Spannungsgrenze	Voltage limit	Limite de tension	Límite de voltaje	Limite di tensione	Voltaj sınırı
+Takt-Einstellung	Clock setting	Réglage de fréquence	Ajuste de frecuencia	Impostazione frequenza	Saat hızı ayarı
+Leerlauf	Idle	Au repos	En reposo	Inattività	Boşta
+nichts	nothing	rien	nada	niente	hiçbir şey
+Tabelle	Table	Tableau	Tabla	Tabella	Tablo
+Bild	Picture	Image	Imagen	Immagine	Resim
+Als Text kopieren	Copy as text	Copier en texte	Copiar como texto	Copia come testo	Metin olarak kopyala
+Kopiert	Copied	Copié	Copiado	Copiato	Kopyalandı
+Windows meldet keine Grafikkarte.	Windows reports no graphics card.	Windows ne signale aucune carte graphique.	Windows no detecta ninguna tarjeta gráfica.	Windows non segnala alcuna scheda grafica.	Windows ekran kartı bildirmiyor.
+Karte	Card	Carte	Tarjeta	Scheda	Kart
+Hersteller der Karte	Card maker	Fabricant de la carte	Fabricante de la tarjeta	Produttore della scheda	Kart üreticisi
+Grafikchip	Graphics chip	Puce graphique	Chip gráfico	Chip grafico	Grafik yongası
+Bauart	Architecture	Architecture	Arquitectura	Architettura	Mimari
+Recheneinheiten	Shader units	Unités de calcul	Unidades de cálculo	Unità di calcolo	Hesaplama birimleri
+Höchster Takt	Highest clock	Fréquence maximale	Frecuencia máxima	Frequenza massima	En yüksek hız
+Leistungsgrenze ab Werk	Factory power limit	Limite de puissance d’usine	Límite de potencia de fábrica	Limite di potenza di fabbrica	Fabrika güç sınırı
+Bremst ab Temperatur	Slows down from	Ralentit à partir de	Reduce a partir de	Rallenta da	Yavaşlama sıcaklığı
+Kennung	Device ID	Identifiant	Identificador	Identificativo	Aygıt kimliği
+Breite der Anbindung	Bus width	Largeur du bus	Ancho del bus	Larghezza del bus	Veri yolu genişliği
+{0} Bit	{0} bit	{0} bits	{0} bits	{0} bit	{0} bit
+Höchster Speichertakt	Highest memory clock	Fréquence mémoire maximale	Frecuencia máxima de memoria	Frequenza massima memoria	En yüksek bellek hızı
+Durchsatz (gerechnet)	Bandwidth (calculated)	Débit (calculé)	Ancho de banda (calculado)	Banda (calcolata)	Bant genişliği (hesaplanan)
+Anschluss und Treiber	Connection and driver	Connexion et pilote	Conexión y controlador	Collegamento e driver	Bağlantı ve sürücü
+Resizable BAR	Resizable BAR	Resizable BAR	Resizable BAR	Resizable BAR	Resizable BAR
+an	on	activé	activado	attivo	açık
+aus	off	désactivé	desactivado	disattivo	kapalı
+BIOS-Version	BIOS version	Version du BIOS	Versión de BIOS	Versione BIOS	BIOS sürümü
+Treiber vom	Driver date	Date du pilote	Fecha del controlador	Data del driver	Sürücü tarihi
+Im Leerlauf schaltet die Karte herunter, unter Last wieder hoch.	The card steps down when idle and back up under load.	La carte descend au repos et remonte en charge.	La tarjeta baja en reposo y vuelve a subir con carga.	La scheda scende a riposo e risale sotto carico.	Kart boştayken düşer, yük altında yeniden yükselir.
+Leistungsstufe	Performance state	Niveau de performance	Nivel de rendimiento	Livello di prestazioni	Performans seviyesi
+P0 = volle Leistung, P8 = Leerlauf	P0 = full power, P8 = idle	P0 = pleine puissance, P8 = repos	P0 = máxima potencia, P8 = reposo	P0 = piena potenza, P8 = inattività	P0 = tam güç, P8 = boşta
+Leistungsgrenze gerade	Power limit now	Limite de puissance actuelle	Límite de potencia ahora	Limite di potenza ora	Şu anki güç sınırı
+Gerade jetzt	Right now	En ce moment	Ahora mismo	In questo momento	Şu anda
+Kurven	Graphs	Courbes	Curvas	Grafici	Grafikler
+Codename	Code name	Nom de code	Nombre en clave	Nome in codice	Kod adı
+Fertigung	Process	Gravure	Proceso	Processo	Üretim süreci
+Sockel	Socket	Socket	Zócalo	Socket	Soket
+Kerne und Threads	Cores and threads	Cœurs et threads	Núcleos e hilos	Core e thread	Çekirdek ve iş parçacığı
+Grundtakt	Base clock	Fréquence de base	Frecuencia base	Frequenza base	Temel hız
+Zwischenspeicher L1	L1 cache	Cache L1	Caché L1	Cache L1	L1 önbellek
+Zwischenspeicher L2	L2 cache	Cache L2	Caché L2	Cache L2	L2 önbellek
+Zwischenspeicher L3	L3 cache	Cache L3	Caché L3	Cache L3	L3 önbellek
+Familie / Modell / Stepping	Family / model / stepping	Famille / modèle / stepping	Familia / modelo / stepping	Famiglia / modello / stepping	Aile / model / stepping
+Mikrocode	Microcode	Microcode	Microcódigo	Microcodice	Mikrokod
+Befehlssätze	Instruction sets	Jeux d’instructions	Conjuntos de instrucciones	Set di istruzioni	Komut kümeleri
+Virtualisierung	Virtualization	Virtualisation	Virtualización	Virtualizzazione	Sanallaştırma
+Mainboard	Motherboard	Carte mère	Placa base	Scheda madre	Anakart
+Gesamt	Total	Total	Total	Totale	Toplam
+Riegel	Module	Barrette	Módulo	Modulo	Modül
+Kerne gerade	Cores now	Cœurs en ce moment	Núcleos ahora	Core ora	Çekirdekler şu anda
+Anbindung höchstens	Highest connection	Connexion maximale	Conexión máxima	Collegamento massimo	En yüksek bağlantı
+Anbindung gerade	Connection now	Connexion actuelle	Conexión ahora	Collegamento ora	Şu anki bağlantı
+Möglich: {0}. Im Leerlauf schaltet die Karte herunter, unter Last wieder hoch.	Possible: {0}. The card steps down when idle and back up under load.	Possible : {0}. La carte descend au repos et remonte en charge.	Posible: {0}. La tarjeta baja en reposo y vuelve a subir con carga.	Possibile: {0}. La scheda scende a riposo e risale sotto carico.	Mümkün: {0}. Kart boştayken düşer, yük altında yeniden yükselir.
